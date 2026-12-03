@@ -22,3 +22,33 @@ img{max-width:100%}
 .kc-langmenu li a{display:block;padding:8px 16px;color:#F1EDE6;font-size:14px}
 .kc-langmenu li a:hover{background:rgba(241,237,230,.07);color:#F1EDE6}
 .kc-langmenu li a[aria-current]{color:#C89A5A}
+
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#2E1A1D !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#2E1A1D;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
+
+/* German: long compound words break with hyphens on narrow screens */
+:lang(de) :is(h1,h2,h3,h4,p,li,dt,dd,span,a,label){-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+:lang(de) article{min-width:0}

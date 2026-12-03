@@ -43,7 +43,7 @@ h1,h2,.kc-balance{text-wrap:balance}
 @media (max-width:720px){
 .kc-head{padding-top:12px !important;padding-bottom:8px !important;gap:2px 16px !important}
 .kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
-.kc-nav .kc-lang{margin-left:auto;gap:6px !important;font-size:12px !important}
+.kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
 }
 </style>
 <script data-website-id="a63b209c-f846-4ced-9b98-74cbd80c4c00" defer="" src="https://cloud.umami.is/script.js"></script>
@@ -56,18 +56,16 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div aria-hidden="true" class="kc-hero__light"></div>
 <div aria-hidden="true" class="kc-hero__beam"></div>
 <header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
-<div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px;">
-<a href="/hu/" style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6;">
-<img alt="" src="/assets/img/kc-on-dark.png" style="width: 34px; height: 34px;"/>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 18px; letter-spacing: .01em;"><b style="font-weight: 600;">Kantor</b> Communication</span>
-</a>
-<nav aria-label="Főmenü" class="kc-nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; font-size: 15px;">
-<a href="/hu/education.html" style="color: #F1EDE6;">Nyelvi Intézet</a>
-<a href="/hu/consulting.html" style="color: #F1EDE6;">Kommunikációs Tanácsadás</a>
-<a aria-current="page" href="#top" style="color: #C89A5A; border-bottom: 1px solid #C89A5A; padding-bottom: 2px;">Márka &amp; Marketing</a>
-<a href="/hu/about.html" style="color: #F1EDE6;">Rólunk</a>
-<a href="#talk" style="color: #F1EDE6;">Kapcsolat</a>
-<details class="kc-lang kc-langmenu"><summary aria-label="Nyelv kiválasztása">HU</summary><ul><li><a data-kc-lang="en" href="/marketing.html" hreflang="en" lang="en">English</a></li><li><a data-kc-lang="es" href="/es/marketing.html" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/marketing.html" hreflang="de" lang="de">Deutsch</a></li><li><a aria-current="true" data-kc-lang="hu" href="/hu/marketing.html" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
+<div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
+<a href="/hu/" class="kc-logo" aria-label="Kantor Communication" style="display: inline-flex; flex: none;"><img src="/assets/img/kc-lockup-on-dark.png" alt="Kantor Communication" style="height: 46px; width: auto;"></a>
+<button type="button" class="kc-burger" aria-controls="kc-menu" aria-expanded="false" aria-label="Menü megnyitása" data-label-open="Menü megnyitása" data-label-close="Menü bezárása"><span></span><span></span><span></span></button>
+        <nav id="kc-menu" aria-label="Főmenü" class="kc-nav" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a href="/hu/education.html" style="color: #F1EDE6;" class="kc-tab">Nyelvi <br>Intézet</a>
+<a href="/hu/consulting.html" style="color: #F1EDE6;" class="kc-tab">Kommunikációs <br>Tanácsadás</a>
+<a aria-current="page" href="#top" style="color: #C89A5A; border-bottom: 1px solid #C89A5A; padding-bottom: 2px;" class="kc-tab">Márka &amp; <br>Marketing</a>
+<a href="/hu/about.html" style="color: #F1EDE6;" class="kc-tab">Rólunk</a>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" class="kc-book" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Időpontfoglalás</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Nyelv kiválasztása">HU</summary><ul><li><a data-kc-lang="en" href="/marketing.html" hreflang="en" lang="en" class="kc-tab">English</a></li><li><a data-kc-lang="es" href="/es/marketing.html" hreflang="es" lang="es" class="kc-tab">Español</a></li><li><a data-kc-lang="de" href="/de/marketing.html" hreflang="de" lang="de" class="kc-tab">Deutsch</a></li><li><a aria-current="true" data-kc-lang="hu" href="/hu/marketing.html" hreflang="hu" lang="hu" class="kc-tab">Magyar</a></li></ul></details></nav>
 </div>
 </header>
 <div style="position: relative; z-index: 3; text-align: center; padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 48px) clamp(120px, 30vw, 200px);">

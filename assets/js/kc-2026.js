@@ -107,3 +107,16 @@
     if (!alt || !internal) set(lang);
   }
 })();
+
+/* Phone menu: the three lines fold into a triangle and the menu drops down. */
+(function () {
+  var h = document.querySelector('header.kc-bar');
+  var b = h && h.querySelector('.kc-burger');
+  if (!b) return;
+  var openLabel = b.getAttribute('data-label-open') || 'Open menu';
+  var closeLabel = b.getAttribute('data-label-close') || 'Close menu';
+  function set(o) { h.classList.toggle('kc-open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? closeLabel : openLabel); }
+  b.addEventListener('click', function () { set(!h.classList.contains('kc-open')); });
+  h.querySelectorAll('.kc-nav > a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+})();
