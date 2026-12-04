@@ -67,6 +67,13 @@ h1,h2,.kc-balance{text-wrap:balance}
 .kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
 .kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
 }
+/* All reviews: the button below the cards opens the rest in place */
+.kc-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid rgba(61,26,44,.35);border-radius:2px;color:#3D1A2C;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:background-color .3s ease,border-color .3s ease}
+.kc-more>summary::-webkit-details-marker{display:none}
+.kc-more>summary:hover{border-color:#3D1A2C;background:#EFEBE4}
+.kc-more>summary:focus-visible{outline:2px solid #C89A5A;outline-offset:3px}
+.kc-more .kc-more-hide,.kc-more[open] .kc-more-show{display:none}
+.kc-more[open] .kc-more-hide{display:inline}
 /* Clickable cards: a brass tint on hover; cards with one action are clickable as a whole */
 article:not(.kc-sw-card):has(> button:last-child),article:not(.kc-sw-card):has(> a:last-child){position:relative;transition:background-color .25s ease,box-shadow .25s ease,transform .25s ease}
 article:not(.kc-sw-card):has(> button:last-child):hover,article:not(.kc-sw-card):has(> a:last-child):hover{background-color:#F2EADC !important;background-image:none !important;box-shadow:0 12px 28px rgba(60,45,25,.10);transform:translateY(-2px)}

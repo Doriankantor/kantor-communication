@@ -67,6 +67,13 @@ h1,h2,.kc-balance{text-wrap:balance}
 .kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
 .kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
 }
+/* All reviews: the button below the cards opens the rest in place */
+.kc-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid rgba(61,26,44,.35);border-radius:2px;color:#3D1A2C;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:background-color .3s ease,border-color .3s ease}
+.kc-more>summary::-webkit-details-marker{display:none}
+.kc-more>summary:hover{border-color:#3D1A2C;background:#EFEBE4}
+.kc-more>summary:focus-visible{outline:2px solid #C89A5A;outline-offset:3px}
+.kc-more .kc-more-hide,.kc-more[open] .kc-more-show{display:none}
+.kc-more[open] .kc-more-hide{display:inline}
 /* Two-track switcher: the chosen card lifts from the back of the deck and settles in front */
 .kc-sw{position:relative}
 .kc-sw>input{position:absolute;left:0;top:0;width:1px !important;height:1px;margin:0;padding:0 !important;border:0 !important;opacity:0;pointer-events:none}
@@ -257,11 +264,11 @@ section[aria-label="Executive Intensives"] > a:hover{filter:brightness(1.15);tra
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Language Institute reviews</p>
 <h2 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">What learners say</h2>
 </div>
-<p style="margin: 0; font-size: 15px; color: #6E675D;"><span aria-hidden="true" style="color: #8A6531; letter-spacing: .1em;">★★★★★</span> 5-star rated</p>
+<p style="margin: 0; font-size: 15px; color: #6E675D;"><span aria-hidden="true" style="color: #8A6531; letter-spacing: .1em;">★★★★★</span> 5-star rated · <a href="#all-reviews" style="color: #8A6531; font-weight: 500;">Read all reviews ↓</a></p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px;">
 <figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
-<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“He always takes the time to address my questions and focuses on my individual gaps, which helps me improve quickly and efficiently.”</blockquote>
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“[My language trainer] always takes the time to address my questions and focuses on my individual gaps, which helps me improve quickly and efficiently.”</blockquote>
 <figcaption style="font-size: 14px; color: #6E675D;">Nina K. · Insurance services specialist · Germany</figcaption>
 </figure>
 <figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
@@ -269,10 +276,39 @@ section[aria-label="Executive Intensives"] > a:hover{filter:brightness(1.15);tra
 <figcaption style="font-size: 14px; color: #6E675D;">Ahmet S. · University professor · Turkey</figcaption>
 </figure>
 <figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
-<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“He also gives helpful tips and provides great new input through small exercises, whether it's about grammar or improving expression in English.”</blockquote>
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“[My language trainer] also gives helpful tips and provides great new input through small exercises, whether it's about grammar or improving expression in English.”</blockquote>
 <figcaption style="font-size: 14px; color: #6E675D;">Pia M. · Medical specialist · Germany</figcaption>
 </figure>
 </div>
+<details class="kc-more" id="all-reviews" style="margin-top: 32px;">
+<summary><span class="kc-more-show">Show all reviews (9)</span><span class="kc-more-hide">Show fewer reviews</span></summary>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 28px;">
+<figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“Each class is well thought out, varied, and tailored to my needs and goals.”</blockquote>
+<figcaption style="font-size: 14px; color: #6E675D;">Maxi K. · Electrical engineer, sales specialist · Germany</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“Highly professional, and committed to helping students achieve real progress.”</blockquote>
+<figcaption style="font-size: 14px; color: #6E675D;">Romulo F. · Financial services specialist · Argentina</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“Because [my language trainer] has a strong academic background, he is one of the best teachers for anyone who wants to develop their academic English.”</blockquote>
+<figcaption style="font-size: 14px; color: #6E675D;">Kento M. · University professor · Japan</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“[My language trainer] immediately alleviated all my doubts and fears with his open manner from the very first lesson. I look forward to our lessons every time, even if the day has been stressful, and I enjoy the conversations with him about so many interesting topics.”</blockquote>
+<figcaption style="font-size: 14px; color: #6E675D;">Eike G. · Medical doctor · Germany</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“[My language trainer] is very nice, incredibly dedicated, super competent, friendly, and possesses a high level of language teaching.”</blockquote>
+<figcaption style="font-size: 14px; color: #6E675D;">Agnes T. · Nurse · Austria</figcaption>
+</figure>
+<figure style="flex: 1 1 300px; margin: 0; box-sizing: border-box; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“[My language trainer] is an incredibly organized and patient teacher… always making sure I feel comfortable and confident to express myself in English… I also appreciate how he adapts each lesson to my individual needs, making the content relevant in my context.”</blockquote>
+<figcaption style="font-size: 14px; color: #6E675D;">Adriano P. · Sales specialist, Ph.D. student · Brazil</figcaption>
+</figure>
+</div>
+</details>
 </div>
 </section>
 <!-- 10 PRACTICAL QUESTIONS -->
