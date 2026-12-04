@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Language lessons | Kantor Communication</title>
+<meta content="Business language lessons built around your work, one-to-one or in groups, online or on-site, and preparation for IELTS, TOEFL, and other language tests." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Kantor Communication" property="og:site_name"/>
+<meta content="Language lessons | Kantor Communication" property="og:title"/>
+<meta content="Business language lessons built around your work, one-to-one or in groups, online or on-site, and preparation for IELTS, TOEFL, and other language tests." property="og:description"/>
+<link href="assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
+<link href="assets/css/kc-2026.css" rel="stylesheet"/>
+<style>
+body{margin:0;background:#F8F6F2}
+a{color:#8A6531;text-decoration:none}a:hover{color:#6E4F24}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #C89A5A;outline-offset:3px}
+input,select,textarea{font:inherit;color:#F1EDE6;background:#4C2639;border:1px solid rgba(241,237,230,.28);border-radius:2px;padding:12px 14px;width:100%;box-sizing:border-box}
+select option{color:#23201C;background:#F8F6F2}
+textarea{min-height:120px;resize:vertical}
+.kc-hero{position:relative;isolation:isolate;overflow:hidden;background-color:#3D1A2C;background-image:radial-gradient(58% 46% at 50% 8%,rgba(200,154,90,.34) 0%,rgba(168,124,61,.19) 32%,rgba(168,124,61,.06) 58%,transparent 80%)}
+.kc-hero__grid{position:absolute;inset:0;z-index:0;opacity:.5;pointer-events:none;background-image:linear-gradient(to right,rgba(241,237,230,.15) 1px,transparent 1px),linear-gradient(to bottom,rgba(241,237,230,.15) 1px,transparent 1px);background-size:78px 78px;-webkit-mask-image:radial-gradient(62% 52% at 50% 12%,#000,transparent 76%);mask-image:radial-gradient(62% 52% at 50% 12%,#000,transparent 76%)}
+.kc-hero__light{position:absolute;inset:-25% -12% 0 -12%;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(40% 50% at 40% 26%,rgba(200,154,90,.20),transparent 62%);animation:kc-drift 16s ease-in-out infinite alternate;filter:blur(8px)}
+.kc-hero__beam{position:absolute;top:-10%;bottom:0;left:-30%;width:44%;z-index:1;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(105deg,transparent,rgba(214,168,102,.16) 47%,rgba(214,168,102,.22) 50%,rgba(214,168,102,.16) 53%,transparent);filter:blur(30px);animation:kc-sweep 16s ease-in-out infinite}
+.kc-hero__seam{position:absolute;left:0;right:0;bottom:0;z-index:2;pointer-events:none;height:clamp(5rem,12vh,9rem);background:linear-gradient(to bottom,rgba(248,246,242,0) 0%,rgba(248,246,242,.38) 60%,#F8F6F2 100%)}
+.kc-bar{position:relative}
+.kc-bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(200,154,90,.06) 38%,rgba(214,168,102,.85) 49%,rgba(220,180,110,.95) 50%,rgba(214,168,102,.85) 51%,rgba(200,154,90,.06) 62%,transparent 78%,transparent 100%);background-size:240% 100%;opacity:.55;animation:kc-beam 6.5s linear infinite}
+@keyframes kc-drift{0%{transform:translate(-4%,0) scale(1)}100%{transform:translate(10%,-1%) scale(1.06)}}
+@keyframes kc-sweep{0%{transform:translateX(0) skewX(-8deg);opacity:0}18%{opacity:.9}82%{opacity:.9}100%{transform:translateX(320%) skewX(-8deg);opacity:0}}
+@keyframes kc-beam{0%{background-position:130% 0}100%{background-position:-130% 0}}
+@media (prefers-reduced-motion: reduce){.kc-hero__light,.kc-hero__beam,.kc-bar::after{animation:none}}
+h1,h2,.kc-balance{text-wrap:balance}
+.kc-nav a{display:inline-block;padding:6px 0}
+@media (max-width:720px){
+.kc-head{padding-top:12px !important;padding-bottom:8px !important;gap:2px 16px !important}
+.kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
+.kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
+}
+.kc-story::backdrop{background:rgba(40,16,29,.62)}
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#3D1A2C !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#3D1A2C;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
+/* Clickable cards: a brass tint on hover; cards with one action are clickable as a whole */
+article:not(.kc-sw-card):has(> button:last-child),article:not(.kc-sw-card):has(> a:last-child){position:relative;transition:background-color .25s ease,box-shadow .25s ease,transform .25s ease}
+article:not(.kc-sw-card):has(> button:last-child):hover,article:not(.kc-sw-card):has(> a:last-child):hover{background-color:#F2EADC !important;background-image:none !important;box-shadow:0 12px 28px rgba(60,45,25,.10);transform:translateY(-2px)}
+article:not(.kc-sw-card):has(> button:last-child) > button:last-child::after,article:not(.kc-sw-card):has(> a:last-child) > a:last-child::after{content:"";position:absolute;inset:0}
+.kc-sw-card:hover{background-color:#FBF6EE}
+section[aria-label="Executive Intensives"] > a{transition:filter .25s ease,transform .25s ease}
+section[aria-label="Executive Intensives"] > a:hover{filter:brightness(1.15);transform:translateY(-2px)}
+@media (prefers-reduced-motion: reduce){article:hover,section[aria-label="Executive Intensives"] > a:hover{transform:none !important}}
+</style>
+<script data-website-id="a63b209c-f846-4ced-9b98-74cbd80c4c00" defer="" src="https://cloud.umami.is/script.js"></script>
+<link href="https://kantor-communication.com/language-lessons.html" hreflang="en" rel="alternate"/><link href="https://kantor-communication.com/language-lessons.html" hreflang="x-default" rel="alternate"/></head>
+<body>
+<div style="font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #23201C; background: #F8F6F2; font-size: 18px; line-height: 1.6; width: 100%;">
+<!-- 1 HERO with header -->
+<section class="kc-hero" id="top" style="color: #F1EDE6;">
+<div aria-hidden="true" class="kc-hero__grid"></div>
+<div aria-hidden="true" class="kc-hero__light"></div>
+<div aria-hidden="true" class="kc-hero__beam"></div>
+<header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
+<div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
+<a aria-label="Kantor Communication" class="kc-logo" href="index.html" style="display: inline-flex; flex: none;"><img alt="Kantor Communication" src="assets/img/kc-lockup-on-dark.png" style="height: 46px; width: auto;"/></a>
+<button aria-controls="kc-menu" aria-expanded="false" aria-label="Open menu" class="kc-burger" data-label-close="Close menu" data-label-open="Open menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Primary" class="kc-nav" id="kc-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a aria-current="page" class="kc-tab" href="language-institute.html" style="color: #C89A5A; border-bottom: 1px solid #C89A5A; padding-bottom: 2px;">Language <br/>Institute</a>
+<a class="kc-tab" href="communication-consulting.html" style="color: #F1EDE6;">Communication <br/>Consulting</a>
+<a class="kc-tab" href="diplomatic-credentials.html" style="color: #F1EDE6;">Diplomatic <br/>Credentials</a>
+<a class="kc-tab" href="brand-marketing.html" style="color: #F1EDE6;">Brand &amp; <br/>Marketing</a>
+<a class="kc-tab" href="about.html" style="color: #F1EDE6;">About</a>
+<a class="kc-book" href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="padding: 9px 16px; background: #F1EDE6; color: #3D1A2C; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Book a call</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Choose a language">EN</summary><ul><li><a aria-current="true" data-kc-lang="en" href="/language-lessons.html" hreflang="en" lang="en">English</a></li><li><a data-kc-lang="es" href="/es/education.html" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/education.html" hreflang="de" lang="de">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/education.html" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
+</div>
+</header>
+<div style="position: relative; z-index: 3; text-align: center; padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 48px) clamp(120px, 22vw, 170px);">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 26px;">
+<p style="margin: 0; font-size: 13px; color: #C9C1B6;"><a href="language-institute.html" style="color: #C9C1B6;">Language Institute</a> <span aria-hidden="true">/</span> Language lessons</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Language lessons<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
+<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 26ch;">Steady progress, <em style="color: #C89A5A;">week by week.</em></h1>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 46ch;">Business language lessons, one-to-one or in groups, online or on-site, built around your work, and preparation for IELTS, TOEFL, and other language tests.</p>
+<div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 8px;">
+<a href="#prices" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: #F1EDE6; color: #3D1A2C; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">See lessons and prices</a>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Book an introductory call</a>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="kc-hero__seam"></div>
+</section>
+<!-- 2 ESSENTIAL FACTS -->
+<section aria-label="Essential facts" style="padding: 0 clamp(20px, 5vw, 48px) clamp(28px, 3vw, 40px);">
+<dl style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 1px; background: #E4DFD6; border: 1px solid #E4DFD6; border-radius: 4px; overflow: hidden;">
+<div style="flex: 1 1 200px; background: #F8F6F2; box-sizing: border-box; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Format</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">One-to-one or in groups, online or on-site</dd></div>
+<div style="flex: 1 1 200px; background: #F8F6F2; box-sizing: border-box; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Levels</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Beginner to advanced</dd></div>
+<div style="flex: 1 1 200px; background: #F8F6F2; box-sizing: border-box; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Languages</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">English, German, Spanish, Hungarian</dd></div>
+<div style="flex: 1 1 200px; background: #F8F6F2; box-sizing: border-box; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Built around</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Your work and your goals</dd></div>
+<div style="flex: 1 1 200px; background: #F8F6F2; box-sizing: border-box; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Client reviews</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">5-star rated by our clients</dd></div>
+</dl>
+</section>
+<!-- PROFESSIONAL LANGUAGE DEVELOPMENT -->
+<section id="professional" style="padding: clamp(28px, 3vw, 40px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto;">
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Program 1</p>
+<h2 style="margin: 0 0 18px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">Professional Language Development</h2>
+<p style="margin: 0 0 14px; max-width: 70ch; color: #4A443C;">General business English, and business German, Spanish, or Hungarian: ongoing lessons, one-to-one or in groups, built around your role, your sector, and the people you need to convince.</p>
+<p style="margin: 18px 0 12px; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Typical work</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px;"><li style="padding: 6px 12px; background: #EFEBE4; border-radius: 2px;">Meetings and calls</li><li style="padding: 6px 12px; background: #EFEBE4; border-radius: 2px;">Professional correspondence</li><li style="padding: 6px 12px; background: #EFEBE4; border-radius: 2px;">Presentations and negotiations</li></ul>
+<p style="margin: 22px 0 0; font-size: 15px; color: #6E675D;">One-to-one or in groups, 50-minute lessons, online or on-site.</p>
+</div>
+</section>
+<!-- PRICES -->
+<section id="prices" style="padding: clamp(28px, 3vw, 40px) clamp(20px, 5vw, 48px) clamp(52px, 5vw, 72px);">
+<div style="max-width: 1200px; margin: 0 auto;">
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Prices</p>
+<h2 style="margin: 0 0 36px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Clear prices for every lesson</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">With a trainer</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 44px; line-height: 1; color: #23201C;">€60</span><span style="font-size: 15px; color: #6E675D;">per 50-minute lesson</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">€50 per lesson in a 10-lesson package (€500)</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">One-to-one, online or on-site</li></ul>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">With Dr. Dorian Kantor</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 44px; line-height: 1; color: #23201C;">€90</span><span style="font-size: 15px; color: #6E675D;">per 50-minute lesson</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">€75 per lesson in a 10-lesson package (€750)</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">One-to-one, online or on-site</li></ul>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #EFEBE4; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Also at the Language Institute</p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; border-bottom: 1px solid #D6CFC3;">
+<li style="padding: 10px 0; border-top: 1px solid #D6CFC3;"><a href="language-intensives.html" style="display: flex; justify-content: space-between; gap: 12px; color: #23201C;"><span>Language immersion</span><span style="color: #8A6531; white-space: nowrap;">from €625 →</span></a></li>
+<li style="padding: 10px 0; border-top: 1px solid #D6CFC3;"><a href="language-intensives.html#interview" style="display: flex; justify-content: space-between; gap: 12px; color: #23201C;"><span>Interview Ready</span><span style="color: #8A6531; white-space: nowrap;">from €475 →</span></a></li>
+<li style="padding: 10px 0; border-top: 1px solid #D6CFC3;"><a href="diplomatic-credentials.html" style="display: flex; justify-content: space-between; gap: 12px; color: #23201C;"><span>Diplomatic Credentials</span><span style="color: #8A6531; white-space: nowrap;">from €800 →</span></a></li>
+</ul>
+</div>
+</div>
+<p style="margin: 24px 0 0; font-size: 15px; line-height: 1.55; color: #4A443C; max-width: 80ch;">Packages are paid in advance, valid for six months, and lessons can be rescheduled free of charge up to 24 hours before. For group prices, <a href="#contact-education" style="font-weight: 500;">contact us for a quote</a>. On-site lessons depend on the availability of a local trainer.</p>
+</div>
+</section>
+<!-- EXAM PREPARATION -->
+<section id="exams" style="background: #EFEBE4; padding: clamp(52px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto;">
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Program 2 · Exam preparation</p>
+<h2 style="margin: 0 0 10px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">IELTS, TOEFL, and other language tests</h2>
+<p style="margin: 0 0 18px; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.35; color: #8A6531;">The score you need, prepared one to one.</p>
+<p style="margin: 0 0 36px; max-width: 72ch; color: #4A443C;">You may be applying to a university in the United States or elsewhere, or you may need an English score for a visa, a job, or professional registration in the United Kingdom, Canada, or Australia. We prepare you for IELTS, TOEFL, or the standardized language test your application requires, with a plan built around your target score.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px;">
+<div style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Who it is for</p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Applicants to bachelor's, master's, and doctoral programs in the United States and other English-speaking countries</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Professionals who need a score for a visa or residence application in the UK, Canada, or Australia</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Professionals who need a score for a job or professional licence, including healthcare workers seeking certification in the United States</li></ul>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">How it works</p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">A full mock test with scored speaking and writing, then a study plan for your target score</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">One-to-one sessions of 60 minutes, online</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Every essay marked with written feedback; speaking practised under exam timing</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">We help you confirm which test and version your application requires</li></ul>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">With a trainer</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 44px; line-height: 1; color: #23201C;">€70</span><span style="font-size: 15px; color: #6E675D;">per 60-minute session</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Mock test and study plan: €100</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Minimum booking: 5 sessions (€350)</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">10-session package: €650 (€65 per session), second mock test included</li></ul>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">With Dr. Dorian Kantor</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 44px; line-height: 1; color: #23201C;">€100</span><span style="font-size: 15px; color: #6E675D;">per 60-minute session</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Mock test and study plan: €100</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Minimum booking: 5 sessions (€500)</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">10-session package: €950 (€95 per session), second mock test included</li></ul>
+</div>
+</div>
+<p style="margin: 24px 0 0; font-size: 14px; line-height: 1.55; color: #6E675D; max-width: 90ch;">Kantor Communication is an independent provider and is not affiliated with ETS, the British Council, IDP, or Cambridge. Scores depend on each candidate's preparation and performance on the day.</p>
+</div>
+</section>
+<!-- CLIENT STORIES -->
+<section style="background: #F8F6F2; padding: clamp(52px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto;">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: 36px;">
+<div>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Client stories</p>
+<h2 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Where the lessons led</h2>
+</div>
+<p style="margin: 0; font-size: 15px; color: #6E675D;">Clients are described by role only.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<article style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 30px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(61,26,44,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Language Institute</span>
+<h3 class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.18;">C1, and a new position</h3>
+<span style="font-size: 15px; line-height: 1.45; color: #6E675D;">Energy-sector professional</span>
+<button popovertarget="story-s5" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 10px 0 0; background: none; border: 0; font: inherit; font-size: 16px; font-weight: 500; color: #8A6531; cursor: pointer;" type="button">Read the story →</button>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 30px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(61,26,44,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Language Institute</span>
+<h3 class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.18;">English for the international side of medicine</h3>
+<span style="font-size: 15px; line-height: 1.45; color: #6E675D;">Medical doctor, Germany</span>
+<button popovertarget="story-s6" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 10px 0 0; background: none; border: 0; font: inherit; font-size: 16px; font-weight: 500; color: #8A6531; cursor: pointer;" type="button">Read the story →</button>
+</article>
+</div>
+</div>
+<div aria-labelledby="story-s5-title" class="kc-story" id="story-s5" popover="" role="dialog" style="box-sizing: border-box; width: min(640px, calc(100vw - 32px)); max-height: 86vh; overflow: auto; margin: auto; padding: clamp(24px, 5vw, 40px); background: #F8F6F2; color: #23201C; border: 0; border-top: 4px solid #A87C3D; border-radius: 4px; box-shadow: 0 24px 60px rgba(40,16,29,.35); text-align: left; font-size: 17px; line-height: 1.6;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; padding-top: 12px;">Language Institute</span>
+<button aria-label="Close" popovertarget="story-s5" popovertargetaction="hide" style="flex: none; width: 44px; height: 44px; margin: -4px -10px 0 0; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; color: #23201C; cursor: pointer;" type="button"><svg aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round;" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<h3 class="kc-balance" id="story-s5-title" style="margin: 6px 0 8px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.15;">C1, and a new position</h3>
+<p style="margin: 0 0 18px; font-size: 15px; color: #6E675D;">Energy-sector professional</p>
+<dl style="margin: 14px 0 0; border-bottom: 1px solid #E4DFD6;"><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Starting point</dt><dd style="margin: 0; color: #4A443C;">Her goal was to improve her fluency, pronunciation, and accuracy.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">What we worked on</dt><dd style="margin: 0; color: #4A443C;">Fluency, pronunciation, and accuracy, through regular one-to-one lessons.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Result</dt><dd style="margin: 0; color: #4A443C;">She reached C1 and moved into a new position where her language skills made the difference.</dd></div></dl>
+</div>
+<div aria-labelledby="story-s6-title" class="kc-story" id="story-s6" popover="" role="dialog" style="box-sizing: border-box; width: min(640px, calc(100vw - 32px)); max-height: 86vh; overflow: auto; margin: auto; padding: clamp(24px, 5vw, 40px); background: #F8F6F2; color: #23201C; border: 0; border-top: 4px solid #A87C3D; border-radius: 4px; box-shadow: 0 24px 60px rgba(40,16,29,.35); text-align: left; font-size: 17px; line-height: 1.6;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; padding-top: 12px;">Language Institute</span>
+<button aria-label="Close" popovertarget="story-s6" popovertargetaction="hide" style="flex: none; width: 44px; height: 44px; margin: -4px -10px 0 0; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; color: #23201C; cursor: pointer;" type="button"><svg aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round;" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<h3 class="kc-balance" id="story-s6-title" style="margin: 6px 0 8px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.15;">English for the international side of medicine</h3>
+<p style="margin: 0 0 18px; font-size: 15px; color: #6E675D;">Medical doctor, Germany</p>
+<dl style="margin: 14px 0 0; border-bottom: 1px solid #E4DFD6;"><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Starting point</dt><dd style="margin: 0; color: #4A443C;">A physician who trains others on medical equipment, takes part in international settings, and negotiates with providers. His English needed to keep up with that work.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">What we worked on</dt><dd style="margin: 0; color: #4A443C;">English for training sessions, international meetings, and negotiations with providers.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Result</dt><dd style="margin: 0; color: #4A443C;">He works in English in international settings, negotiates with providers, and uses his standing to help change the standard of care.</dd></div></dl>
+</div>
+</section>
+<!-- PRACTICAL QUESTIONS -->
+<section style="background: #F8F6F2; padding: clamp(28px, 3vw, 40px) clamp(20px, 5vw, 48px) clamp(52px, 5vw, 72px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px;">
+<div style="flex: 1 1 300px;">
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Practical questions</h2>
+<p style="margin: 0 0 16px; color: #4A443C; max-width: 34ch;">Have another question? Ask us directly in a short call.</p>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="font-weight: 500;">Book an introductory call →</a>
+</div>
+<dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;">
+<div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">How long is a lesson, and how often do we meet?</dt><dd style="margin: 0; color: #4A443C;">Lessons are one-to-one or in small groups and last 50 minutes. We agree on the frequency around your goals and your schedule.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which levels do you teach?</dt><dd style="margin: 0; color: #4A443C;">All levels, including complete beginners.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Online or on-site?</dt><dd style="margin: 0; color: #4A443C;">Both. Lessons take place online, or on-site at your offices; on-site lessons depend on the availability of a trainer where you are.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">How is it priced?</dt><dd style="margin: 0; color: #4A443C;">Per lesson, or in packages of ten: €60 per lesson with a trainer (€50 in a package) and €90 with Dr. Kantor (€75 in a package). Packages are paid in advance and valid for six months.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">How does exam preparation start?</dt><dd style="margin: 0; color: #4A443C;">With a full mock test with scored speaking and writing, then a study plan for your target score. The mock test and study plan cost €100, whoever runs your sessions. The smallest booking is five sessions.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which test should I take?</dt><dd style="margin: 0; color: #4A443C;">We help you confirm which test and version your application requires. Kantor Communication is not affiliated with any test provider, and no score can be guaranteed.</dd></div>
+</dl>
+</div>
+</section>
+<!-- 11 ENQUIRY -->
+<section id="contact-education" style="background: #3D1A2C; color: #F1EDE6; padding: clamp(56px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px;">
+<div style="flex: 1 1 340px;">
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #B0A79B;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Contact</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Discuss your learning goals</h2>
+<p style="margin: 0 0 32px; color: #E3DDD3;">Tell us the language, where you are starting from, and what you need it for. We will reply with a proposed plan.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px;">
+<a href="mailto:info@kantor-communication.com" style="color: #F1EDE6;"><span style="color: #B0A79B;">Email</span>  info@kantor-communication.com</a>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="color: #C89A5A; font-weight: 500;">Book an introductory call →</a>
+</div>
+</div>
+<form action="/thanks" data-netlify="true" method="POST" name="lessons-contact" netlify-honeypot="bot-field" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 18px; font-size: 15px;">
+<input name="subject" type="hidden" value="KC Language lessons enquiry"/>
+<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Leave this field empty<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
+<input name="practice" type="hidden" value="Language Institute"/>
+<div style="display: flex; flex-wrap: wrap; gap: 18px;">
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Name<input autocomplete="name" name="name" required="" type="text"/></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Email<input autocomplete="email" name="email" required="" type="email"/></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px;">
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Language
+            <select name="language"><option>English</option><option>German</option><option>Spanish</option><option>Hungarian</option></select>
+</label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Current level
+            <select name="level"><option>Beginner</option><option>Some basics</option><option>Intermediate</option><option>Advanced</option><option>Not sure</option></select>
+</label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">What you want to be able to do<textarea name="goals"></textarea></label>
+<button style="flex: 0 0 auto; width: 100%; max-width: 280px; min-height: 48px; padding: 14px 28px; background: #F1EDE6; color: #3D1A2C; border: 1.5px solid #F1EDE6; border-radius: 1px; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; cursor: pointer;" type="submit">Send enquiry</button>
+</form>
+</div>
+</section>
+<!-- FOOTER -->
+<footer style="background: #3D1A2C; color: #F1EDE6; padding: 48px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid rgba(241,237,230,.10);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 14px; color: #B0A79B;">
+<div style="width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 20px; padding: 0 0 26px; margin: 0 0 14px; border-bottom: 1px solid rgba(241,237,230,.10);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C89A5A;">Work with us</span><span style="font-size: 15px; color: #E3DDD3;">We are looking for language trainers and communication specialists at native or bilingual level.</span><a href="jobs.html" style="font-size: 15px; font-weight: 500; color: #C89A5A;">Work with us →</a></div>
+<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
+<span style="color: #E3DDD3;">Based in Spain, with a global reach.</span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;"><a href="mailto:info@kantor-communication.com" style="color: #B0A79B;">info@kantor-communication.com</a><a href="tel:+34711005345" style="color: #B0A79B;">Spain +34 711 005 345</a><a href="tel:+12025006818" style="color: #B0A79B;">US +1 202 500 6818</a></span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="faq.html" style="color: #B0A79B;">FAQ</a><a href="jobs.html" style="color: #B0A79B;">Work with us</a><a href="impressum.html" style="color: #B0A79B;">Legal Notice</a><a href="datenschutz.html" style="color: #B0A79B;">Privacy Policy</a></span>
+</div>
+</footer>
+</div>
+<script defer="" src="assets/js/kc-2026.js"></script>
+</body>
+</html>

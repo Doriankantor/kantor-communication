@@ -116,3 +116,38 @@
   to = "/datenschutz.html"
   status = 302
   force = true
+
+# New structure (December 2026): four services with their own pages. The previous English
+# addresses lead to the new pages. Translated pages under /es/ /de/ /hu/ keep their addresses.
+[[redirects]]
+  from = "/education.html"
+  to = "/language-institute.html"
+  status = 301
+[[redirects]]
+  from = "/education"
+  to = "/language-institute.html"
+  status = 301
+[[redirects]]
+  from = "/consulting.html"
+  to = "/communication-consulting.html"
+  status = 301
+[[redirects]]
+  from = "/consulting"
+  to = "/communication-consulting.html"
+  status = 301
+[[redirects]]
+  from = "/marketing.html"
+  to = "/brand-marketing.html"
+  status = 301
+[[redirects]]
+  from = "/marketing"
+  to = "/brand-marketing.html"
+  status = 301
+[[redirects]]
+  from = "/language-immersion.html"
+  to = "/language-intensives.html"
+  status = 301
+[[redirects]]
+  from = "/language-immersion"
+  to = "/language-intensives.html"
+  status = 301
