@@ -1,0 +1,99 @@
+# Kantor Communication: client reviews
+#
+# All reviews shown on the website live in this file. To add one, copy a block below,
+# fill it in, and run:  python3 scripts/build_reviews.py
+# Full instructions: content/README-reviews.md
+#
+# Fields
+#   name      First name and the initial of the surname, e.g. "Nina K."
+#   role      Their job, as they would describe it
+#   country   Where they are based
+#   page      The page it appears on (for now: language-institute)
+#   featured  true = one of the three cards always visible; false = behind "Show all reviews"
+#   quote     The review text, without quotation marks. Anonymized: write
+#             [My language trainer] wherever the review names or refers to Dorian.
+#             Shortened text is marked with … (an ellipsis).
+#
+# The order in this file is the order on the page.
+
+- name: Nina K.
+  role: Insurance services specialist
+  country: Germany
+  page: language-institute
+  featured: true
+  quote: >
+    [My language trainer] always takes the time to address my questions and focuses
+    on my individual gaps, which helps me improve quickly and efficiently.
+
+- name: Ahmet S.
+  role: University professor
+  country: Turkey
+  page: language-institute
+  featured: true
+  quote: >
+    We have very enjoyable conversations in both legal language and everyday English.
+
+- name: Pia M.
+  role: Medical specialist
+  country: Germany
+  page: language-institute
+  featured: true
+  quote: >
+    [My language trainer] also gives helpful tips and provides great new input through
+    small exercises, whether it's about grammar or improving expression in English.
+
+- name: Maxi K.
+  role: Electrical engineer, sales specialist
+  country: Germany
+  page: language-institute
+  featured: false
+  quote: >
+    Each class is well thought out, varied, and tailored to my needs and goals.
+
+- name: Romulo F.
+  role: Financial services specialist
+  country: Argentina
+  page: language-institute
+  featured: false
+  quote: >
+    Highly professional, and committed to helping students achieve real progress.
+
+- name: Kento M.
+  role: University professor
+  country: Japan
+  page: language-institute
+  featured: false
+  quote: >
+    Because [my language trainer] has a strong academic background, he is one of the
+    best teachers for anyone who wants to develop their academic English.
+
+- name: Eike G.
+  role: Medical doctor
+  country: Germany
+  page: language-institute
+  featured: false
+  quote: >
+    [My language trainer] immediately alleviated all my doubts and fears with his open
+    manner from the very first lesson. I look forward to our lessons every time, even if
+    the day has been stressful, and I enjoy the conversations with him about so many
+    interesting topics.
+
+- name: Agnes T.
+  role: Nurse
+  country: Austria
+  page: language-institute
+  featured: false
+  quote: >
+    [My language trainer] is very nice, incredibly dedicated, super competent, friendly,
+    and possesses a high level of language teaching.
+
+- name: Adriano P.
+  role: Sales specialist, Ph.D. student
+  country: Brazil
+  page: language-institute
+  featured: false
+  quote: >
+    [My language trainer] is an incredibly organized and patient teacher… always making
+    sure I feel comfortable and confident to express myself in English… I also appreciate
+    how he adapts each lesson to my individual needs, making the content relevant in my
+    context.
