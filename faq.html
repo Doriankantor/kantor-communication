@@ -1,149 +1,165 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FAQ — Kantor Communication</title>
-  <meta name="description" content="Frequently asked questions about KC's communication consulting and language education — pricing, getting started, languages, levels, scheduling, and confidentiality." />
-  <link rel="icon" href="assets/img/favicon.svg?v=3" type="image/svg+xml" />
-  <link rel="icon" href="assets/img/favicon-32.png?v=3" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=3" />  <link rel="stylesheet" href="assets/css/styles.css" />
-<script defer src="https://cloud.umami.is/script.js" data-website-id="a63b209c-f846-4ced-9b98-74cbd80c4c00"></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>FAQ | Kantor Communication</title>
+<meta content="Answers to common questions about Kantor Communication: how to start, languages, locations, prices, and each of our four services." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Kantor Communication" property="og:site_name"/>
+<meta content="FAQ | Kantor Communication" property="og:title"/>
+<meta content="Answers to common questions about Kantor Communication: how to start, languages, locations, prices, and each of our four services." property="og:description"/>
+<link href="assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
+<link href="assets/css/kc-2026.css" rel="stylesheet"/>
+<style>
+body{margin:0;background:#F8F6F2}
+a{color:#8A6531;text-decoration:none}a:hover{color:#6E4F24}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #C89A5A;outline-offset:3px}
+input,select,textarea{font:inherit;color:#F1EDE6;background:#3A2226;border:1px solid rgba(241,237,230,.28);border-radius:2px;padding:12px 14px;width:100%;box-sizing:border-box}
+select option{color:#23201C;background:#F8F6F2}
+textarea{min-height:120px;resize:vertical}
+.kc-hero{position:relative;isolation:isolate;overflow:hidden;background-color:#2E1A1D;background-image:radial-gradient(58% 46% at 50% 8%,rgba(200,154,90,.34) 0%,rgba(168,124,61,.19) 32%,rgba(168,124,61,.06) 58%,transparent 80%)}
+.kc-hero__grid{position:absolute;inset:0;z-index:0;opacity:.5;pointer-events:none;background-image:linear-gradient(to right,rgba(241,237,230,.15) 1px,transparent 1px),linear-gradient(to bottom,rgba(241,237,230,.15) 1px,transparent 1px);background-size:78px 78px;-webkit-mask-image:radial-gradient(62% 52% at 50% 12%,#000,transparent 76%);mask-image:radial-gradient(62% 52% at 50% 12%,#000,transparent 76%)}
+.kc-hero__light{position:absolute;inset:-25% -12% 0 -12%;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(40% 50% at 40% 26%,rgba(200,154,90,.20),transparent 62%);animation:kc-drift 16s ease-in-out infinite alternate;filter:blur(8px)}
+.kc-hero__beam{position:absolute;top:-10%;bottom:0;left:-30%;width:44%;z-index:1;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(105deg,transparent,rgba(214,168,102,.16) 47%,rgba(214,168,102,.22) 50%,rgba(214,168,102,.16) 53%,transparent);filter:blur(30px);animation:kc-sweep 16s ease-in-out infinite}
+.kc-hero__seam{position:absolute;left:0;right:0;bottom:0;z-index:2;pointer-events:none;height:clamp(5rem,12vh,9rem);background:linear-gradient(to bottom,rgba(248,246,242,0) 0%,rgba(248,246,242,.38) 60%,#F8F6F2 100%)}
+.kc-bar{position:relative}
+.kc-bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(200,154,90,.06) 38%,rgba(214,168,102,.85) 49%,rgba(220,180,110,.95) 50%,rgba(214,168,102,.85) 51%,rgba(200,154,90,.06) 62%,transparent 78%,transparent 100%);background-size:240% 100%;opacity:.55;animation:kc-beam 6.5s linear infinite}
+@keyframes kc-drift{0%{transform:translate(-4%,0) scale(1)}100%{transform:translate(10%,-1%) scale(1.06)}}
+@keyframes kc-sweep{0%{transform:translateX(0) skewX(-8deg);opacity:0}18%{opacity:.9}82%{opacity:.9}100%{transform:translateX(320%) skewX(-8deg);opacity:0}}
+@keyframes kc-beam{0%{background-position:130% 0}100%{background-position:-130% 0}}
+@media (prefers-reduced-motion: reduce){.kc-hero__light,.kc-hero__beam,.kc-bar::after{animation:none}}
+h1,h2,.kc-balance{text-wrap:balance}
+.kc-nav a{display:inline-block;padding:6px 0}
+@media (max-width:720px){
+.kc-head{padding-top:12px !important;padding-bottom:8px !important;gap:2px 16px !important}
+.kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
+.kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
+}
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#2E1A1D !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#2E1A1D;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
+</style>
+<script data-website-id="a63b209c-f846-4ced-9b98-74cbd80c4c00" defer="" src="https://cloud.umami.is/script.js"></script>
+<link href="https://kantor-communication.com/faq.html" hreflang="en" rel="alternate"/><link href="https://kantor-communication.com/faq.html" hreflang="x-default" rel="alternate"/></head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ============================ HEADER ============================ -->
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="wordmark" href="index.html" aria-label="Kantor Communication — home">
-        <img class="wordmark__mono wm--dark" src="assets/img/kc-on-dark.png" alt="" aria-hidden="true" /><img class="wordmark__mono wm--light" src="assets/img/kc-on-light.png" alt="" aria-hidden="true" />
-        <span class="wordmark__name"><b>Kantor</b> Communication</span>
-      </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <ul class="site-nav__links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="language-institute.html">Language Institute</a></li>
-          <li><a href="communication-consulting.html">Consulting</a></li>
-          <li><a href="brand-marketing.html">Brand &amp; Communication</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <div class="lang-switcher" aria-label="Language">
-          <a href="faq.html" aria-current="true" hreflang="en">EN</a><span class="sep">/</span>
-          <a href="de/faq.html" hreflang="de">DE</a><span class="sep">/</span>
-          <a href="hu/faq.html" hreflang="hu">HU</a><span class="sep">/</span>
-          <a href="es/faq.html" hreflang="es">ES</a>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="page-intro">
-      <div class="page-intro__light" aria-hidden="true"></div>
-      <div class="container">
-        <p class="eyebrow">FAQ</p>
-        <h1>Frequently asked questions</h1>
-        <p class="lead measure">Answers for both tracks — choose Consulting or Language Institute above.</p>
-      </div>
-    </section>
-
-    <section class="section--tight" aria-label="Questions and answers">
-      <div class="container">
-        <div class="faq__filter" aria-label="Filter questions by track">
-          <button class="faq__filter-btn active" data-filter="consulting">Consulting</button>
-          <button class="faq__filter-btn" data-filter="education">Language Institute</button>
-        </div>
-        <div class="faq">
-          <details class="faq__item" data-track="consulting" open>
-            <summary>What does it cost? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Because every engagement is scoped to your goals, audience, and format, we propose pricing as a tailored package rather than a fixed list. We recommend the right package after a short discovery call, so the work stays focused on what you actually need.</p>
-          </details>
-
-          <details class="faq__item" data-track="education">
-            <summary>What does it cost? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Because every course is scoped to your goals, level, and format, we propose pricing as a tailored package rather than a fixed list. We suggest the right package in your free first consultation, so the work stays focused on what you actually need.</p>
-          </details>
-
-          <details class="faq__item" data-track="both">
-            <summary>How do we get started? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">With a free, no-obligation first conversation — about 15–20 minutes — to understand your level, your goals, and your timeline. From there we propose how we'd work together.</p>
-          </details>
-
-          <details class="faq__item" data-track="both">
-            <summary>Which languages do you offer? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">English, German, Hungarian, Spanish, and Italian.</p>
-          </details>
-
-          <details class="faq__item" data-track="consulting">
-            <summary>What levels do you work with? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Our consulting work is designed for professionals, executives, institutions, and researchers who already work in the language and want to communicate in it with more precision and authority.</p>
-          </details>
-
-          <details class="faq__item" data-track="education">
-            <summary>What levels do you work with? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">All levels, from beginner to advanced. We find the right starting point together in the first consultation.</p>
-          </details>
-
-          <details class="faq__item" data-track="consulting">
-            <summary>How long is a session? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Consulting sessions are scoped to the engagement.</p>
-          </details>
-
-          <details class="faq__item" data-track="education">
-            <summary>How long is a lesson? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Lessons are 50 minutes.</p>
-          </details>
-
-          <details class="faq__item" data-track="both">
-            <summary>How flexible is scheduling? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Very. We work around your calendar — early mornings, evenings, or weekends — and arrange times directly with your trainer.</p>
-          </details>
-
-          <details class="faq__item" data-track="both">
-            <summary>Is it online or in person? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Primarily online, which lets us work with you wherever you are; specific arrangements are discussed in the first conversation.</p>
-          </details>
-
-          <details class="faq__item" data-track="consulting">
-            <summary>Is everything confidential? <span class="chev" aria-hidden="true">›</span></summary>
-            <p class="faq__answer">Yes. Consulting engagements are confidential throughout.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============================ FOOTER ============================ -->
-    <!-- ============================ FOOTER ============================ -->
-  <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <div class="footer__brand-row">
-        <img src="assets/img/kc-on-dark.png" alt="" aria-hidden="true" />
-        <span>Kantor Communication</span>
-      </div>
-      <div class="footer__domain">kantor-communication.com</div>
-      <div class="footer__contact"><span data-i18n="email-label">Email</span>: <a href="mailto:info@kantor-communication.com">info@kantor-communication.com</a> · <span data-i18n="phone-label">Phone</span>: <a href="tel:+491707070045">+49 170 7070045</a> · <span data-i18n="location">Location</span>: Düsseldorf / Berlin · Budapest · Bogotá · Washington, DC</div>
-      <div class="footer__legal">
-        <a href="jobs.html">Careers</a> ·
-        <a href="faq.html">FAQ</a> ·
-        <a href="impressum.html" data-i18n="legal">Legal Notice</a> ·
-        <a href="datenschutz.html" data-i18n="privacy">Privacy Policy</a>
-      </div>
-      <ul class="site-footer__nav">
-        <li><a href="about.html" data-i18n="nav-about">About</a></li>
-        <li><a href="language-institute.html" data-i18n="nav-education">Language Institute</a></li>
-        <li><a href="communication-consulting.html" data-i18n="nav-consulting">Consulting</a></li>
-        <li><a href="brand-marketing.html">Brand &amp; Communication</a></li>
-        <li><a href="jobs.html" data-i18n="nav-jobs">Careers</a></li>
-        <li><a href="faq.html" data-i18n="nav-faq">FAQ</a></li>
-        <li><a href="index.html#contact" data-i18n="nav-contact">Contact</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js"></script>
+<div style="font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #23201C; background: #F8F6F2; font-size: 18px; line-height: 1.6; width: 100%;">
+<!-- HERO with header -->
+<section class="kc-hero" id="top" style="color: #F1EDE6;">
+<div aria-hidden="true" class="kc-hero__grid"></div>
+<div aria-hidden="true" class="kc-hero__light"></div>
+<div aria-hidden="true" class="kc-hero__beam"></div>
+<header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
+<div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
+<a aria-label="Kantor Communication" class="kc-logo" href="index.html" style="display: inline-flex; flex: none;"><img alt="Kantor Communication" src="assets/img/kc-lockup-on-dark.png" style="height: 46px; width: auto;"/></a>
+<button aria-controls="kc-menu" aria-expanded="false" aria-label="Open menu" class="kc-burger" data-label-close="Close menu" data-label-open="Open menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Primary" class="kc-nav" id="kc-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a class="kc-tab" href="language-institute.html" style="color: #F1EDE6;">Language <br/>Institute</a>
+<a class="kc-tab" href="communication-consulting.html" style="color: #F1EDE6;">Communication <br/>Consulting</a>
+<a class="kc-tab" href="diplomatic-credentials.html" style="color: #F1EDE6;">Diplomatic <br/>Credentials</a>
+<a class="kc-tab" href="brand-marketing.html" style="color: #F1EDE6;">Brand &amp; <br/>Marketing</a>
+<a class="kc-tab" href="about.html" style="color: #F1EDE6;">About</a>
+<a class="kc-book" href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Book a call</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Choose a language">EN</summary><ul><li><a aria-current="true" data-kc-lang="en" href="/faq.html" hreflang="en" lang="en">English</a></li><li><a data-kc-lang="es" href="/es/" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
+</div>
+</header>
+<div style="position: relative; z-index: 3; text-align: center; padding: clamp(48px, 6vw, 80px) clamp(20px, 5vw, 48px) clamp(96px, 18vw, 140px);">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 26px;">
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>FAQ<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
+<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 17ch;">Questions, <em style="color: #C89A5A;">answered.</em></h1>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 46ch;">How we work, where, in which languages, and what each of our four services involves.</p>
+<div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 8px;"><a href="#general" style="display: inline-block; padding: 10px 18px; color: #F1EDE6; border: 1px solid rgba(241,237,230,.5); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">General</a><a href="#institute" style="display: inline-block; padding: 10px 18px; color: #F1EDE6; border: 1px solid rgba(241,237,230,.5); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Language Institute</a><a href="#consulting" style="display: inline-block; padding: 10px 18px; color: #F1EDE6; border: 1px solid rgba(241,237,230,.5); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Communication Consulting</a><a href="#diplomatic" style="display: inline-block; padding: 10px 18px; color: #F1EDE6; border: 1px solid rgba(241,237,230,.5); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Diplomatic Credentials</a><a href="#brand" style="display: inline-block; padding: 10px 18px; color: #F1EDE6; border: 1px solid rgba(241,237,230,.5); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Brand &amp; Marketing</a></div>
+</div>
+</div>
+<div aria-hidden="true" class="kc-hero__seam"></div>
+</section>
+<!-- FAQ GENERAL -->
+<section id="general" style="background: #F8F6F2; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px;">
+<div style="flex: 1 1 300px;">
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">General</h2>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="font-weight: 500;">Book an introductory call →</a>
+</div>
+<dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;"><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">How do we get started?</dt><dd style="margin: 0; color: #4A443C;">With a short, free first conversation of about 15 to 20 minutes. We look at your goals, your timeline, and where you are starting from, and then suggest the right service and format.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which languages do you work in?</dt><dd style="margin: 0; color: #4A443C;">English, German, Spanish, and Hungarian.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Where are you based?</dt><dd style="margin: 0; color: #4A443C;">Our base is Valencia, Spain. We work online with clients worldwide, and arrange in-person sessions on request in Berlin, Budapest, Bogotá, Washington, DC, or anywhere in Europe.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Online or in person?</dt><dd style="margin: 0; color: #4A443C;">Most work takes place online. In-person lessons and sessions can be arranged on request in Valencia, Berlin, Budapest, Bogotá, Washington, DC, or any other European city. Executive Intensives and team days for institutions can also be held at your offices.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Where can I see the prices?</dt><dd style="margin: 0; color: #4A443C;">Each service page lists its programs, packages, and prices. For larger or custom projects, we confirm the fee after a first conversation, once we know the scope.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Who will I work with?</dt><dd style="margin: 0; color: #4A443C;">Dr. Dorian Kantor leads Diplomatic Credentials and the Communication Consulting programs personally, with specialists involved where needed. Language lessons are taught by Dr. Kantor or by trainers at native or bilingual level, all trained in the Kantor Method. Brand projects are delivered by a team of specialists in branding, communication, and design.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Is what I share confidential?</dt><dd style="margin: 0; color: #4A443C;">Yes. Arrangements for sharing material are agreed at the outset, and we sign a confidentiality agreement, or your organization’s NDA, on request.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Can my employer pay?</dt><dd style="margin: 0; color: #4A443C;">Yes. Employers can book and pay directly, and receive agreed progress updates with the participant’s knowledge and consent.</dd></div></dl>
+</div>
+</section>
+<!-- FAQ LANGUAGE INSTITUTE -->
+<section id="institute" style="background: #EFEBE4; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px;">
+<div style="flex: 1 1 300px;">
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Language Institute</h2>
+<a href="language-institute.html" style="font-weight: 500;">Explore Language Institute →</a>
+</div>
+<dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;"><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which levels do you teach?</dt><dd style="margin: 0; color: #4A443C;">All levels, from complete beginners to advanced.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">How long is a lesson, and how often do we meet?</dt><dd style="margin: 0; color: #4A443C;">Lessons last 50 minutes, one-to-one or in small groups. We agree on the frequency around your goals and your schedule.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Do you teach academic language too?</dt><dd style="margin: 0; color: #4A443C;">Yes. Alongside Professional Language Development, Academic Language is for academics and researchers who work in a second language.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">How does exam preparation start?</dt><dd style="margin: 0; color: #4A443C;">With a full mock test with scored speaking and writing, then a study plan for your target score. Kantor Communication is not affiliated with any test provider, and no score can be guaranteed.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">What is the difference between lessons and intensives?</dt><dd style="margin: 0; color: #4A443C;">Language lessons build your language steadily, week by week. Language intensives are for a fixed date: Language immersion before a new role or a move, and Interview Ready before an interview or a selection panel.</dd></div></dl>
+</div>
+</section>
+<!-- FAQ COMMUNICATION CONSULTING -->
+<section id="consulting" style="background: #F8F6F2; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px;">
+<div style="flex: 1 1 300px;">
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Communication Consulting</h2>
+<a href="communication-consulting.html" style="font-weight: 500;">Explore Communication Consulting →</a>
+</div>
+<dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;"><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Do I need to be fluent already?</dt><dd style="margin: 0; color: #4A443C;">Communication Consulting is for people who already work in the language. If you are still building it, start at the Language Institute.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which program do I need?</dt><dd style="margin: 0; color: #4A443C;">Does It Land? prepares one decisive moment. Making the Case develops your persuasive communication over three months. Sounding Board is an adviser on call, month by month. Day One Ready prepares you for a senior role in another language. Academics and researchers start with the Academic track: Conference Ready, Academia Ready, and document review.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Can our university or company book a workshop?</dt><dd style="margin: 0; color: #4A443C;">Yes. Universities can book Your Academic Voice workshops, and companies can book Executive Intensives for one to five executives.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Can you help with my thesis?</dt><dd style="margin: 0; color: #4A443C;">Thesis supervision stays with your university. For one-to-one support with your thesis, visit <a href="https://thesisready.eu">thesisready.eu</a>.</dd></div></dl>
+</div>
+</section>
+<!-- FAQ DIPLOMATIC CREDENTIALS -->
+<section id="diplomatic" style="background: #EFEBE4; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px;">
+<div style="flex: 1 1 300px;">
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Diplomatic Credentials</h2>
+<a href="diplomatic-credentials.html" style="font-weight: 500;">Explore Diplomatic Credentials →</a>
+</div>
+<dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;"><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">What is Diplomatic Credentials?</dt><dd style="margin: 0; color: #4A443C;">Preparation for foreign service exams and selection panels, and English for diplomats and international staff already in post. It is a preparation program, not a formal accreditation.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which track is for me?</dt><dd style="margin: 0; color: #4A443C;">Preparing for a foreign service exam or a selection panel: Before the panel. Already in post at a ministry, an embassy, or an international organization: In the role.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Which exams do you prepare for?</dt><dd style="margin: 0; color: #4A443C;">Foreign service exams in Europe and Latin America, and selection processes at international organizations.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Do you work with teams?</dt><dd style="margin: 0; color: #4A443C;">Yes. In the role includes team days for ministries, embassies, international organizations, and NGOs.</dd></div></dl>
+</div>
+</section>
+<!-- FAQ BRAND &AMP; MARKETING -->
+<section id="brand" style="background: #F8F6F2; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px;">
+<div style="flex: 1 1 300px;">
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Brand &amp; Marketing</h2>
+<a href="brand-marketing.html" style="font-weight: 500;">Explore Brand &amp; Marketing →</a>
+</div>
+<dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;"><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Where do we start?</dt><dd style="margin: 0; color: #4A443C;">Most clients start with a Positioning Sprint: a half-day workshop, a message framework of two to four pages, and a written recommendation, in about two weeks.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Do you also produce websites and materials?</dt><dd style="margin: 0; color: #4A443C;">Yes. Strategic projects can include your website, presentations, and editorial and launch materials, with design as scoped.</dd></div><div style="padding: 20px 0; border-bottom: 1px solid #D6CFC3;"><dt style="font-weight: 600; margin-bottom: 6px;">Can you adapt our message for another country?</dt><dd style="margin: 0; color: #4A443C;">Yes. We adapt your position, wording, and priority materials for each market, in English, German, Spanish, and Hungarian.</dd></div></dl>
+</div>
+</section>
+<!-- FOOTER -->
+<footer style="background: #2E1A1D; color: #F1EDE6; padding: 48px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid rgba(241,237,230,.10);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 14px; color: #B0A79B;">
+<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
+<span style="color: #E3DDD3;">Based in Spain, with a global reach.</span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;"><a href="mailto:info@kantor-communication.com" style="color: #B0A79B;">info@kantor-communication.com</a><a href="tel:+34711005345" style="color: #B0A79B;">Spain +34 711 005 345</a><a href="tel:+12025006818" style="color: #B0A79B;">US +1 202 500 6818</a></span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="faq.html" style="color: #B0A79B;">FAQ</a><a href="jobs.html" style="color: #B0A79B;">Work with us</a><a href="impressum.html" style="color: #B0A79B;">Legal Notice</a><a href="datenschutz.html" style="color: #B0A79B;">Privacy Policy</a></span>
+</div>
+</footer>
+</div>
+<script defer="" src="assets/js/kc-2026.js"></script>
 </body>
 </html>
