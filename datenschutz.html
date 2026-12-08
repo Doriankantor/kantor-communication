@@ -1,221 +1,118 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — Kantor Communication Consulting</title>
-  <meta name="description" content="Privacy Policy of Kantor Communication Consulting." />
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />  <link rel="stylesheet" href="assets/css/styles.css" />
-<script defer src="https://cloud.umami.is/script.js" data-website-id="a63b209c-f846-4ced-9b98-74cbd80c4c00"></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Privacy Policy | Kantor Communication</title>
+<meta content="How kantor-communication.com processes personal data: hosting, forms, visitor statistics, booking, and your rights under the GDPR." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Kantor Communication" property="og:site_name"/>
+<meta content="Privacy Policy | Kantor Communication" property="og:title"/>
+<meta content="How kantor-communication.com processes personal data: hosting, forms, visitor statistics, booking, and your rights under the GDPR." property="og:description"/>
+<link href="assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
+<link href="assets/css/kc-2026.css" rel="stylesheet"/>
+<style>
+body{margin:0;background:#F8F6F2}
+a{color:#8A6531;text-decoration:none}a:hover{color:#6E4F24}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #C89A5A;outline-offset:3px}
+input,select,textarea{font:inherit;color:#F1EDE6;background:#3A2226;border:1px solid rgba(241,237,230,.28);border-radius:2px;padding:12px 14px;width:100%;box-sizing:border-box}
+select option{color:#23201C;background:#F8F6F2}
+textarea{min-height:120px;resize:vertical}
+.kc-hero{position:relative;isolation:isolate;overflow:hidden;background-color:#2E1A1D;background-image:radial-gradient(58% 46% at 50% 8%,rgba(200,154,90,.34) 0%,rgba(168,124,61,.19) 32%,rgba(168,124,61,.06) 58%,transparent 80%)}
+.kc-hero__grid{position:absolute;inset:0;z-index:0;opacity:.5;pointer-events:none;background-image:linear-gradient(to right,rgba(241,237,230,.15) 1px,transparent 1px),linear-gradient(to bottom,rgba(241,237,230,.15) 1px,transparent 1px);background-size:78px 78px;-webkit-mask-image:radial-gradient(62% 52% at 50% 12%,#000,transparent 76%);mask-image:radial-gradient(62% 52% at 50% 12%,#000,transparent 76%)}
+.kc-hero__light{position:absolute;inset:-25% -12% 0 -12%;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(40% 50% at 40% 26%,rgba(200,154,90,.20),transparent 62%);animation:kc-drift 16s ease-in-out infinite alternate;filter:blur(8px)}
+.kc-hero__beam{position:absolute;top:-10%;bottom:0;left:-30%;width:44%;z-index:1;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(105deg,transparent,rgba(214,168,102,.16) 47%,rgba(214,168,102,.22) 50%,rgba(214,168,102,.16) 53%,transparent);filter:blur(30px);animation:kc-sweep 16s ease-in-out infinite}
+.kc-hero__seam{position:absolute;left:0;right:0;bottom:0;z-index:2;pointer-events:none;height:clamp(5rem,12vh,9rem);background:linear-gradient(to bottom,rgba(248,246,242,0) 0%,rgba(248,246,242,.38) 60%,#F8F6F2 100%)}
+.kc-bar{position:relative}
+.kc-bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent 0%,transparent 22%,rgba(200,154,90,.06) 38%,rgba(214,168,102,.85) 49%,rgba(220,180,110,.95) 50%,rgba(214,168,102,.85) 51%,rgba(200,154,90,.06) 62%,transparent 78%,transparent 100%);background-size:240% 100%;opacity:.55;animation:kc-beam 6.5s linear infinite}
+@keyframes kc-drift{0%{transform:translate(-4%,0) scale(1)}100%{transform:translate(10%,-1%) scale(1.06)}}
+@keyframes kc-sweep{0%{transform:translateX(0) skewX(-8deg);opacity:0}18%{opacity:.9}82%{opacity:.9}100%{transform:translateX(320%) skewX(-8deg);opacity:0}}
+@keyframes kc-beam{0%{background-position:130% 0}100%{background-position:-130% 0}}
+@media (prefers-reduced-motion: reduce){.kc-hero__light,.kc-hero__beam,.kc-bar::after{animation:none}}
+h1,h2,.kc-balance{text-wrap:balance}
+.kc-nav a{display:inline-block;padding:6px 0}
+@media (max-width:720px){
+.kc-head{padding-top:12px !important;padding-bottom:8px !important;gap:2px 16px !important}
+.kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
+.kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
+}
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#2E1A1D !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#2E1A1D;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
+</style>
+<script data-website-id="a63b209c-f846-4ced-9b98-74cbd80c4c00" defer="" src="https://cloud.umami.is/script.js"></script>
+<link href="https://kantor-communication.com/datenschutz.html" hreflang="en" rel="alternate"/><link href="https://kantor-communication.com/datenschutz.html" hreflang="x-default" rel="alternate"/></head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ============================ HEADER ============================ -->
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="wordmark" href="index.html" aria-label="Kantor Communication Consulting — home">
-        <img class="wordmark__mono" src="assets/img/kcc-logo.svg" alt="" aria-hidden="true" />
-        <span class="wordmark__name"><b>Kantor</b> Communication Consulting</span>
-      </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <ul class="site-nav__links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="communication-consulting.html">Communication Consulting</a></li>
-          <li><a href="language-institute.html">Language School</a></li>
-          <li><a href="jobs.html">Jobs</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-        <div class="lang-switcher" aria-label="Language">
-          <a href="datenschutz.html" aria-current="true" hreflang="en">EN</a><span class="sep">/</span>
-          <a href="de/datenschutz.html" hreflang="de">DE</a><span class="sep">/</span>
-          <a href="hu/datenschutz.html" hreflang="hu">HU</a><span class="sep">/</span>
-          <a href="es/datenschutz.html" hreflang="es">ES</a>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="section">
-      <div class="container measure">
-
-        <h1>Privacy Policy</h1>
-        <p>This is a convenience translation. The legally binding version is the German version (<em>Datenschutzerklärung</em>).</p>
-
-        <h2>1. Controller</h2>
-        <p>The controller within the meaning of the General Data Protection Regulation (GDPR) is:</p>
-        <p>
-          Dorian Kantor<br />
-          Kantor Communication Consulting<br />
-          Schadowstraße 29, 45147 Essen, Germany<br />
-          Phone: +49 170 7070045<br />
-          Email: <a href="mailto:contact@kantor-communication.com">contact@kantor-communication.com</a>
-        </p>
-        <p>We are not legally required to appoint a data protection officer. For any data protection
-           questions, please use the contact details above.</p>
-
-        <h2>2. General information</h2>
-        <p>The protection of your personal data is important to us. We process your data exclusively on
-           the basis of the statutory provisions (GDPR, German Federal Data Protection Act / BDSG). This
-           privacy policy informs you about the most important aspects of data processing on our
-           website.</p>
-
-        <h2>3. Hosting</h2>
-        <p>This website is hosted by an external service provider (processor): Netlify, Inc., 512 2nd
-           Street, Suite 200, San Francisco, CA 94107, USA.</p>
-        <p>The personal data collected on this website is processed on the provider's servers. This may
-           include, in particular, IP addresses, contact requests, meta and communication data, and
-           other data generated via a website.</p>
-        <p><strong>Legal basis:</strong> Art. 6 (1) (f) GDPR (legitimate interest in the reliable and
-           secure provision of our website).</p>
-        <p><strong>Data processing agreement:</strong> We have concluded a data processing agreement
-           (DPA) with the provider pursuant to Art. 28 GDPR.</p>
-        <p><strong>Data transfer to the USA:</strong> As the provider is based in the USA, personal data
-           may be transferred to the USA. The provider is certified under the EU-U.S. Data Privacy
-           Framework (DPF). Insofar as a transfer is not covered by the DPF, it takes place on the basis
-           of the European Commission's Standard Contractual Clauses (Art. 46 (2) (c) GDPR).</p>
-        <p>The domain of this website is managed via the registrar Porkbun LLC (USA).</p>
-
-        <h2>4. Server log files</h2>
-        <p>The provider of this website automatically collects and stores information in so-called
-           server log files, which your browser automatically transmits to us. These are:</p>
-        <ul>
-          <li>browser type and version</li>
-          <li>operating system used</li>
-          <li>referrer URL</li>
-          <li>host name of the accessing computer</li>
-          <li>time of the server request</li>
-          <li>IP address</li>
-        </ul>
-        <p>This data is not merged with other data sources. Collection is based on Art. 6 (1) (f) GDPR;
-           we have a legitimate interest in the technically error-free presentation and security of our
-           website. The data is deleted as soon as it is no longer required for the stated purpose.</p>
-
-        <h2>5. SSL / TLS encryption</h2>
-        <p>For security reasons and to protect the transmission of confidential content, this site uses
-           SSL / TLS encryption. You can recognise an encrypted connection by the change in the
-           browser's address line from "http://" to "https://" and by the lock symbol in your browser
-           bar. When encryption is active, the data you transmit to us cannot be read by third parties.</p>
-
-        <h2>6. Contact by email</h2>
-        <p>If you contact us by email, your details, including the contact data you provide, will be
-           stored by us for the purpose of processing your enquiry and in case of follow-up questions.
-           The legal basis is Art. 6 (1) (b) GDPR where your enquiry relates to the performance of a
-           contract or the implementation of pre-contractual measures. In all other cases, processing is
-           based on our legitimate interest in the effective handling of enquiries addressed to us
-           (Art. 6 (1) (f) GDPR). We do not pass on this data without your consent.</p>
-
-                <h2>7. Contact and application forms</h2>
-        <p>Our website offers forms through which you can contact us: enquiry for Communication
-           Consulting, enquiry for the Language School, and job application (Jobs).</p>
-        <p>When you use one of these forms, we process the data you enter — in particular your name,
-           email address and any further contact and enquiry data you provide voluntarily. In the
-           application form you may additionally upload a CV; we process the personal data it contains
-           for the purpose of conducting the application procedure.</p>
-        <p>The forms are technically provided via the service <strong>Formspree</strong> (Formspree, USA).
-           The form data you submit — including documents uploaded via the application form — is processed
-           by this provider on our behalf and forwarded to us. A data processing agreement pursuant to
-           Art. 28 GDPR is in place with the provider. Processing takes place on servers in the USA
-           (Amazon Web Services). As personal data is thereby transferred to the USA, the transfer is
-           carried out on the basis of the European Commission's Standard Contractual Clauses
-           (Art. 46 (2) (c) GDPR).</p>
-        <p><strong>Legal basis:</strong> Art. 6 (1) (b) GDPR (pre-contractual measures or handling of
-           your enquiry); for applications additionally § 26 (1) BDSG. Where you consent beyond this
-           (e.g. inclusion in a talent pool), Art. 6 (1) (a) GDPR, revocable with effect for the
-           future.</p>
-        <p><strong>Retention period:</strong> We store your data for as long as necessary to handle
-           your request, then delete it. Application documents are deleted no later than six months
-           after conclusion of the procedure, unless longer storage has been agreed and no statutory
-           retention obligations apply.</p>
-
-        <h2>8. Cookies</h2>
-        <p>Our website uses only technically necessary cookies that are required for the operation of
-           the website. No consent is required for these (§ 25 (2) TDDDG). We do not use any analytics,
-           tracking or marketing cookies. The legal basis for the associated processing is Art. 6 (1)
-           (f) GDPR (legitimate interest in a technically flawless provision of the website).</p>
-
-        <h2>9. Fonts</h2>
-        <p>To display fonts consistently, this website uses locally embedded fonts. The fonts used are
-           stored on the hosting provider's server and loaded locally. No connection to third-party
-           servers (e.g. Google) takes place in this respect.</p>
-
-        <h2>10. Your rights</h2>
-        <p>You have the following rights regarding your personal data:</p>
-        <ul>
-          <li>right of access (Art. 15 GDPR)</li>
-          <li>right to rectification (Art. 16 GDPR)</li>
-          <li>right to erasure (Art. 17 GDPR)</li>
-          <li>right to restriction of processing (Art. 18 GDPR)</li>
-          <li>right to data portability (Art. 20 GDPR)</li>
-          <li>right to object to processing (Art. 21 GDPR)</li>
-        </ul>
-        <p>If you have consented to processing, you may withdraw that consent at any time with effect for
-           the future (Art. 7 (3) GDPR). The lawfulness of processing carried out until withdrawal
-           remains unaffected. To exercise your rights, an informal message to the contact details in
-           section 1 is sufficient.</p>
-
-        <h2>11. Right to object (Art. 21 GDPR)</h2>
-        <p>Where your personal data is processed on the basis of legitimate interests pursuant to Art. 6
-           (1) (f) GDPR, you have the right to object at any time, on grounds relating to your particular
-           situation, to such processing. We will then no longer process the personal data unless we can
-           demonstrate compelling legitimate grounds for the processing that override your interests,
-           rights and freedoms, or the processing serves to assert, exercise or defend legal claims.</p>
-
-        <h2>12. Right to lodge a complaint with a supervisory authority</h2>
-        <p>In the event of breaches of data protection law, you have the right to lodge a complaint with
-           the competent supervisory authority. The competent authority is:</p>
-        <p>
-          State Commissioner for Data Protection and Freedom of Information North Rhine-Westphalia
-          (LDI NRW)<br />
-          Kavalleriestraße 2–4, 40213 Düsseldorf, Germany<br />
-          Phone: +49 211 38424-0<br />
-          Email: <a href="mailto:poststelle@ldi.nrw.de">poststelle@ldi.nrw.de</a><br />
-          <a href="https://www.ldi.nrw.de">www.ldi.nrw.de</a>
-        </p>
-
-        <h2>13. Obligation to provide data</h2>
-        <p>The provision of your data is voluntary. Insofar as certain details are required to process an
-           enquiry or application, we may be unable to process your request, or unable to process it in
-           full, without them.</p>
-
-        <h2>14. Currency of and changes to this privacy policy</h2>
-        <p>As our website develops or due to changed legal or regulatory requirements, it may become
-           necessary to amend this privacy policy.</p>
-
-        <p><strong>Last updated:</strong> July 2026</p>
-
-      </div>
-    </section>
-  </main>
-
-  <!-- ============================ FOOTER ============================ -->
-  <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <div class="footer__brand-row">
-        <img src="assets/img/kcc-logo.svg" alt="" aria-hidden="true" />
-        <span>Kantor Communication Consulting</span>
-      </div>
-      <div class="footer__domain">kantor-communication.com</div>
-      <div class="footer__contact"><span data-i18n="email-label">Email</span>: <a href="mailto:info@kantor-communication.com">info@kantor-communication.com</a> · <span data-i18n="phone-label">Phone</span>: <a href="tel:+491707070045">+49 170 7070045</a> · <span data-i18n="location">Location</span>: Düsseldorf / Berlin · Budapest · Bogotá · Washington, DC</div>
-      <div class="footer__legal">
-        <a href="impressum.html" data-i18n="legal">Legal Notice</a> ·
-        <a href="datenschutz.html" data-i18n="privacy">Privacy Policy</a>
-      </div>
-      <ul class="site-footer__nav">
-        <li><a href="index.html#principal" data-i18n="nav-about">About</a></li>
-        <li><a href="communication-consulting.html" data-i18n="nav-consulting">Consulting</a></li>
-        <li><a href="language-institute.html" data-i18n="nav-education">Language School</a></li>
-        <li><a href="jobs.html" data-i18n="nav-jobs">Jobs</a></li>
-        <li><a href="faq.html" data-i18n="nav-faq">FAQ</a></li>
-        <li><a href="index.html#contact" data-i18n="nav-contact">Contact</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js"></script>
+<div style="font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #23201C; background: #F8F6F2; font-size: 18px; line-height: 1.6; width: 100%;">
+<!-- HERO with header -->
+<section class="kc-hero" id="top" style="color: #F1EDE6;">
+<div aria-hidden="true" class="kc-hero__grid"></div>
+<div aria-hidden="true" class="kc-hero__light"></div>
+<div aria-hidden="true" class="kc-hero__beam"></div>
+<header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
+<div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
+<a aria-label="Kantor Communication" class="kc-logo" href="index.html" style="display: inline-flex; flex: none;"><img alt="Kantor Communication" src="assets/img/kc-lockup-on-dark.png" style="height: 46px; width: auto;"/></a>
+<button aria-controls="kc-menu" aria-expanded="false" aria-label="Open menu" class="kc-burger" data-label-close="Close menu" data-label-open="Open menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Primary" class="kc-nav" id="kc-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a class="kc-tab" href="language-institute.html" style="color: #F1EDE6;">Language <br/>Institute</a>
+<a class="kc-tab" href="communication-consulting.html" style="color: #F1EDE6;">Communication <br/>Consulting</a>
+<a class="kc-tab" href="diplomatic-credentials.html" style="color: #F1EDE6;">Diplomatic <br/>Credentials</a>
+<a class="kc-tab" href="brand-marketing.html" style="color: #F1EDE6;">Brand &amp; <br/>Marketing</a>
+<a class="kc-tab" href="about.html" style="color: #F1EDE6;">About</a>
+<a class="kc-book" href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Book a call</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Choose a language">EN</summary><ul><li><a aria-current="true" data-kc-lang="en" href="/datenschutz.html" hreflang="en" lang="en">English</a></li><li><a data-kc-lang="es" href="/es/" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
+</div>
+</header>
+<div style="position: relative; z-index: 3; text-align: center; padding: clamp(48px, 6vw, 80px) clamp(20px, 5vw, 48px) clamp(96px, 18vw, 140px);">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 26px;">
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Privacy policy<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
+<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 17ch;">Privacy <em style="color: #C89A5A;">policy.</em></h1>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 46ch;">What data this website processes, why, and what rights you have.</p>
+</div>
+</div>
+<div aria-hidden="true" class="kc-hero__seam"></div>
+</section>
+<!-- LEGAL TEXT -->
+<section style="padding: clamp(48px, 6vw, 80px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 760px; margin: 0 auto; font-size: 17px; line-height: 1.6;"><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">1. Controller</h2><p style="margin: 0 0 12px; color: #4A443C;">The controller under the General Data Protection Regulation (GDPR) is:</p><ul style="margin: 0 0 12px; padding-left: 22px; color: #4A443C;"><li>Dr. Dorian B. Kantor, trading as Kantor Communication</li><li>Carrer de Lluís Oliag 3, 46006 Valencia, Spain</li><li>Email: <a href="mailto:info@kantor-communication.com">info@kantor-communication.com</a></li><li>Phone: <a href="tel:+34711005345">+34 711 005 345</a></li></ul><p style="margin: 0 0 12px; color: #4A443C;">We are not required to appoint a data protection officer. For any question about your data, write to the address above.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">2. Hosting</h2><p style="margin: 0 0 12px; color: #4A443C;">This website is hosted by Netlify, Inc. (San Francisco, USA), acting as our processor under a data processing agreement (Art. 28 GDPR). Netlify processes the data needed to deliver the website, including IP addresses and the content of forms you send. Transfers to the USA are covered by the EU-U.S. Data Privacy Framework and, where it does not apply, by the European Commission’s Standard Contractual Clauses (Art. 46 (2) (c) GDPR). Legal basis: Art. 6 (1) (f) GDPR, our legitimate interest in a secure and reliable website.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">3. Server log files</h2><p style="margin: 0 0 12px; color: #4A443C;">When you visit the website, the server automatically records technical data your browser sends:</p><ul style="margin: 0 0 12px; padding-left: 22px; color: #4A443C;"><li>browser type and version</li><li>operating system</li><li>referring page</li><li>time of the request</li><li>IP address</li></ul><p style="margin: 0 0 12px; color: #4A443C;">This data is used only to run the website securely, is not combined with other data, and is deleted when no longer needed. Legal basis: Art. 6 (1) (f) GDPR.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">4. Encryption</h2><p style="margin: 0 0 12px; color: #4A443C;">This website uses TLS encryption, shown by “https://” and the lock symbol in your browser. Data you send to us cannot be read by third parties in transit.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">5. Visitor statistics</h2><p style="margin: 0 0 12px; color: #4A443C;">To understand how the website is used, we use Umami Cloud, a cookie-free analytics service. Our Umami data is stored on servers in the European Union (Frankfurt, Germany). Umami does not set cookies, does not store your IP address, and does not build profiles of individual visitors. It records anonymous data such as pages viewed, referring site, device type, and country. Legal basis: Art. 6 (1) (f) GDPR, our legitimate interest in improving the website.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">6. Contact by email or phone</h2><p style="margin: 0 0 12px; color: #4A443C;">If you contact us by email or phone, we store the details you give us to handle your enquiry and any follow-up. Legal basis: Art. 6 (1) (b) GDPR where your enquiry concerns a contract or steps before one, otherwise Art. 6 (1) (f) GDPR.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">7. Enquiry and application forms</h2><p style="margin: 0 0 12px; color: #4A443C;">The enquiry forms on our service pages and the application form on the Work with us page are processed by Netlify Forms, part of our hosting service (see section 2). We process the details you enter, and for applications the CV you upload, to handle your enquiry or application.</p><p style="margin: 0 0 12px; color: #4A443C;">Legal basis: Art. 6 (1) (b) GDPR. For applications, also Art. 88 GDPR together with Spanish Organic Law 3/2018 (LOPDGDD). Where you agree to more, for example to being kept on file for future openings, Art. 6 (1) (a) GDPR; you can withdraw that consent at any time.</p><p style="margin: 0 0 12px; color: #4A443C;">We delete enquiry data once it is no longer needed, unless we must keep it by law. Application documents are deleted no later than six months after the process ends, unless you agree to a longer period.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">8. Booking a call</h2><p style="margin: 0 0 12px; color: #4A443C;">The “Book a call” links take you to a booking page run by Google (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). The details you enter there are processed by Google to schedule the call and are passed to us. Google’s privacy policy applies to that page. Legal basis: Art. 6 (1) (b) GDPR.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">9. Cookies</h2><p style="margin: 0 0 12px; color: #4A443C;">This website does not use cookies for analytics, tracking, or advertising. Any storage on your device is limited to what is technically necessary to display the website (Art. 22.2 LSSI-CE).</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">10. Fonts</h2><p style="margin: 0 0 12px; color: #4A443C;">The fonts on this website are served from our own hosting. Your browser does not connect to Google or other font providers.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">11. Your rights</h2><p style="margin: 0 0 12px; color: #4A443C;">You have the right to:</p><ul style="margin: 0 0 12px; padding-left: 22px; color: #4A443C;"><li>access your data (Art. 15 GDPR)</li><li>have it corrected (Art. 16 GDPR)</li><li>have it deleted (Art. 17 GDPR)</li><li>restrict its processing (Art. 18 GDPR)</li><li>receive it in a portable format (Art. 20 GDPR)</li><li>object to its processing (Art. 21 GDPR)</li></ul><p style="margin: 0 0 12px; color: #4A443C;">Where processing is based on your consent, you may withdraw it at any time with effect for the future (Art. 7 (3) GDPR). A short email to the address in section 1 is enough.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">12. Right to object</h2><p style="margin: 0 0 12px; color: #4A443C;">Where we process your data on the basis of our legitimate interests (Art. 6 (1) (f) GDPR), you may object at any time on grounds relating to your particular situation. We will then stop, unless we can show compelling legitimate grounds that override your interests, rights, and freedoms, or the processing serves legal claims.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">13. Right to complain</h2><p style="margin: 0 0 12px; color: #4A443C;">You may lodge a complaint with a data protection supervisory authority, in particular in the EU country where you live or work. Our competent authority is the Agencia Española de Protección de Datos (AEPD), C/ Jorge Juan 6, 28001 Madrid, Spain, <a href="https://www.aepd.es">www.aepd.es</a>.</p><h2 style="margin: 40px 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.2;">14. Changes</h2><p style="margin: 0 0 12px; color: #4A443C;">We update this policy when the website or the law changes. The current version is always published on this page.</p><p style="margin: 40px 0 0; font-size: 14px; color: #6E675D;">Last updated: December 2026</p></div>
+</section>
+<!-- FOOTER -->
+<footer style="background: #2E1A1D; color: #F1EDE6; padding: 48px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid rgba(241,237,230,.10);">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 14px; color: #B0A79B;">
+<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
+<span style="color: #E3DDD3;">Based in Spain, with a global reach.</span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;"><a href="mailto:info@kantor-communication.com" style="color: #B0A79B;">info@kantor-communication.com</a><a href="tel:+34711005345" style="color: #B0A79B;">Spain +34 711 005 345</a><a href="tel:+12025006818" style="color: #B0A79B;">US +1 202 500 6818</a></span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="faq.html" style="color: #B0A79B;">FAQ</a><a href="jobs.html" style="color: #B0A79B;">Work with us</a><a href="impressum.html" style="color: #B0A79B;">Legal Notice</a><a href="datenschutz.html" style="color: #B0A79B;">Privacy Policy</a></span>
+</div>
+</footer>
+</div>
+<script defer="" src="assets/js/kc-2026.js"></script>
 </body>
 </html>

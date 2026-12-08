@@ -151,3 +151,65 @@
   from = "/language-immersion"
   to = "/language-intensives.html"
   status = 301
+
+# Legal pages (December 2026): the translated legal pages lead to the current English versions
+[[redirects]]
+  from = "/de/impressum.html"
+  to = "/impressum.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/impressum"
+  to = "/impressum.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/datenschutz.html"
+  to = "/datenschutz.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/datenschutz"
+  to = "/datenschutz.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/impressum.html"
+  to = "/impressum.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/impressum"
+  to = "/impressum.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/datenschutz.html"
+  to = "/datenschutz.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/datenschutz"
+  to = "/datenschutz.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hu/impressum.html"
+  to = "/impressum.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hu/impressum"
+  to = "/impressum.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hu/datenschutz.html"
+  to = "/datenschutz.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hu/datenschutz"
+  to = "/datenschutz.html"
+  status = 301
+  force = true
