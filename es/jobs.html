@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Trabaje con nosotros | Kantor Communication</title>
-<meta content="Únase a Kantor Communication como formador/a de idiomas o consultor/a de comunicación. Contratamos profesionales con nivel nativo o bilingüe y formamos a cada formador en el Método Kantor." name="description"/>
+<title>Trabaja con nosotros | Kantor Communication</title>
+<meta content="Únete a Kantor Communication como docente de idiomas o especialista en consultoría de comunicación, con dominio nativo o bilingüe. Formamos a todas las personas del equipo en el Método Kantor." name="description"/>
 <meta content="website" property="og:type"/>
 <meta content="Kantor Communication" property="og:site_name"/>
-<meta content="Trabaje con nosotros | Kantor Communication" property="og:title"/>
-<meta content="Únase a Kantor Communication como formador/a de idiomas o consultor/a de comunicación. Contratamos profesionales con nivel nativo o bilingüe y formamos a cada formador en el Método Kantor." property="og:description"/>
-<link href="/assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
-<link href="/assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
-<link href="/assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
-<link as="font" crossorigin="" href="/assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
-<link as="font" crossorigin="" href="/assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
-<link href="/assets/css/kc-2026.css" rel="stylesheet"/>
+<meta content="Trabaja con nosotros | Kantor Communication" property="og:title"/>
+<meta content="Únete a Kantor Communication como docente de idiomas o especialista en consultoría de comunicación, con dominio nativo o bilingüe. Formamos a todas las personas del equipo en el Método Kantor." property="og:description"/>
+<link href="../assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="../assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="../assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/kc-2026.css" rel="stylesheet"/>
 <style>
 body{margin:0;background:#F8F6F2}
 a{color:#8A6531;text-decoration:none}a:hover{color:#6E4F24}
@@ -41,8 +41,33 @@ h1,h2,.kc-balance{text-wrap:balance}
 .kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
 .kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
 }
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#2E1A1D !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#2E1A1D;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
 </style>
-<script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="p12xK3JhYdDTeqM5qtKQkLvqAt2keHTy"></script>
+<script data-code="p12xK3JhYdDTeqM5qtKQkLvqAt2keHTy" defer="" id="pianjs" src="https://api.pirsch.io/pa.js"></script>
 <link href="https://kantor-communication.com/jobs.html" hreflang="en" rel="alternate"/><link href="https://kantor-communication.com/es/jobs.html" hreflang="es" rel="alternate"/><link href="https://kantor-communication.com/de/jobs.html" hreflang="de" rel="alternate"/><link href="https://kantor-communication.com/hu/jobs.html" hreflang="hu" rel="alternate"/><link href="https://kantor-communication.com/jobs.html" hreflang="x-default" rel="alternate"/></head>
 <body>
 <div style="font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #23201C; background: #F8F6F2; font-size: 18px; line-height: 1.6; width: 100%;">
@@ -53,25 +78,26 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div aria-hidden="true" class="kc-hero__beam"></div>
 <header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
 <div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
-<a href="/es/" class="kc-logo" aria-label="Kantor Communication" style="display: inline-flex; flex: none;"><img src="/assets/img/kc-lockup-on-dark.png" alt="Kantor Communication" style="height: 46px; width: auto;"></a>
-<button type="button" class="kc-burger" aria-controls="kc-menu" aria-expanded="false" aria-label="Abrir menú" data-label-open="Abrir menú" data-label-close="Cerrar menú"><span></span><span></span><span></span></button>
-        <nav id="kc-menu" aria-label="Menú principal" class="kc-nav" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
-<a href="/es/education.html" style="color: #F1EDE6;" class="kc-tab">Instituto <br>de Idiomas</a>
-<a href="/es/consulting.html" style="color: #F1EDE6;" class="kc-tab">Consultoría de <br>Comunicación</a>
-<a href="/es/marketing.html" style="color: #F1EDE6;" class="kc-tab">Marca &amp; <br>Marketing</a>
-<a href="/es/about.html" style="color: #F1EDE6;" class="kc-tab">Sobre <br>nosotros</a>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" class="kc-book" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Reservar una llamada</a>
-<details class="kc-lang kc-langmenu"><summary aria-label="Elegir idioma">ES</summary><ul><li><a data-kc-lang="en" href="/jobs.html" hreflang="en" lang="en" class="kc-tab">English</a></li><li><a aria-current="true" data-kc-lang="es" href="/es/jobs.html" hreflang="es" lang="es" class="kc-tab">Español</a></li><li><a data-kc-lang="de" href="/de/jobs.html" hreflang="de" lang="de" class="kc-tab">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/jobs.html" hreflang="hu" lang="hu" class="kc-tab">Magyar</a></li></ul></details></nav>
+<a aria-label="Kantor Communication" class="kc-logo" href="index.html" style="display: inline-flex; flex: none;"><img alt="Kantor Communication" src="../assets/img/kc-lockup-on-dark.png" style="height: 46px; width: auto;"/></a>
+<button aria-controls="kc-menu" aria-expanded="false" aria-label="Abrir menú" class="kc-burger" data-label-close="Close menu" data-label-open="Open menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Menú principal" class="kc-nav" id="kc-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a class="kc-tab" href="language-institute.html" style="color: #F1EDE6;">Instituto <br/>de Idiomas</a>
+<a class="kc-tab" href="communication-consulting.html" style="color: #F1EDE6;">Consultoría <br/>de Comunicación</a>
+<a class="kc-tab" href="diplomatic-credentials.html" style="color: #F1EDE6;">Diplomatic <br/>Credentials</a>
+<a class="kc-tab" href="brand-marketing.html" style="color: #F1EDE6;">Marca &amp; <br/>Marketing</a>
+<a class="kc-tab" href="about.html" style="color: #F1EDE6;">Sobre nosotros</a>
+<a class="kc-book" href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Reservar una llamada</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Elegir idioma">ES</summary><ul><li><a data-kc-lang="en" href="/jobs.html" hreflang="en" lang="en">English</a></li><li><a aria-current="true" data-kc-lang="es" href="/es/jobs.html" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/jobs.html" hreflang="de" lang="de">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/jobs.html" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
 </div>
 </header>
 <div style="position: relative; z-index: 3; text-align: center; padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 48px) clamp(120px, 26vw, 180px);">
 <div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 26px;">
-<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Trabaje con nosotros<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
-<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 17ch;">Venga a trabajar <em style="color: #C89A5A;">con nosotros.</em></h1>
-<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 46ch;">Un equipo en crecimiento de formadores de idiomas y especialistas en comunicación que trabaja con profesionales, directivos e investigadores en momentos decisivos de sus carreras.</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Trabaja con nosotros<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
+<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 17ch;">Únete <em style="color: #C89A5A;">a nuestro equipo.</em></h1>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 46ch;">Un equipo en crecimiento de docentes de idiomas y especialistas en comunicación que prepara a profesionales, directivos e investigadores para momentos decisivos de su trayectoria.</p>
 <div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 8px;">
-<a href="#positions" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Ver puestos vacantes</a>
-<a href="#apply" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Solicitar ahora</a>
+<a href="#positions" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Conoce los perfiles que buscamos</a>
+<a href="#apply" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Enviar candidatura</a>
 </div>
 </div>
 </div>
@@ -80,11 +106,11 @@ h1,h2,.kc-balance{text-wrap:balance}
 <!-- FOUNDER NOTE -->
 <section style="padding: clamp(24px, 3vw, 40px) clamp(20px, 5vw, 48px) clamp(56px, 6vw, 80px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center;">
-<img alt="Dr. Dorian Kantor" decoding="async" loading="lazy" src="/assets/img/dorian-kantor.jpg" style="flex: 0 1 264px; width: 264px; max-width: 100%; box-sizing: border-box; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0 4px 4px 0; border-left: 6px solid #A87C3D; box-shadow: 0 14px 34px rgba(46,26,29,.12);"/>
+<img alt="Dr. Dorian Kantor" decoding="async" loading="lazy" src="../assets/img/dorian-kantor.jpg" style="flex: 0 1 264px; width: 264px; max-width: 100%; box-sizing: border-box; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0 4px 4px 0; border-left: 6px solid #A87C3D; box-shadow: 0 14px 34px rgba(46,26,29,.12);"/>
 <figure style="flex: 1 1 520px; margin: 0;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Un mensaje del fundador</p>
-<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(21px, 1.9vw, 26px); line-height: 1.45; color: #23201C;">“El dominio de un idioma es un activo estratégico, y los buenos docentes saben cómo desarrollarlo. Influye en la credibilidad, amplía la capacidad de influencia y abre oportunidades para nuestros clientes. He trabajado en inglés, alemán, español y húngaro en seis países, y he comprobado el impacto de una verdadera competencia lingüística profesional. Por eso no contratamos a simples instructores de gramática. Buscamos profesionales de la comunicación capaces de desarrollar la inteligencia intercultural, mejorar el rendimiento bajo presión y dar a las personas la confianza necesaria para responder cuando más importa. Si cree que puede aportar ese valor, aquí encontrará su lugar”.</blockquote>
-<figcaption style="margin: 20px 0 0; font-size: 15px; color: #6E675D;"><b style="font-weight: 600; color: #23201C;">Dr. Dorian Kantor</b> · Fundador y director de Kantor Communication · <a href="/es/about.html">Leer su biografía →</a></figcaption>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Una nota del fundador</p>
+<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(21px, 1.9vw, 26px); line-height: 1.45; color: #23201C;">«Dominar un idioma es una ventaja estratégica. Quien sabe enseñarlo también sabe transformar ese dominio en credibilidad, influencia y oportunidades para nuestros clientes. He trabajado en inglés, alemán, español y húngaro en seis países y he visto lo que cambia cuando se alcanza verdadera fluidez profesional. Por eso buscamos profesionales de la comunicación que vayan más allá de la gramática. Personas que desarrollen el criterio intercultural, mejoren el desempeño bajo presión y ayuden a nuestros clientes a actuar con confianza cuando más importa. Si crees que puedes contribuir de esa manera, aquí podrás crecer».</blockquote>
+<figcaption style="margin: 20px 0 0; font-size: 15px; color: #6E675D;"><b style="font-weight: 600; color: #23201C;">Dr. Dorian Kantor</b> · Fundador y director de Kantor Communication · <a href="about.html">Leer su biografía completa →</a></figcaption>
 </figure>
 </div>
 </section>
@@ -92,31 +118,31 @@ h1,h2,.kc-balance{text-wrap:balance}
 <section style="background: #EFEBE4; padding: clamp(56px, 6vw, 88px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start;">
 <div style="flex: 1 1 380px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>A quién buscamos</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Formadores que utilizan el idioma en su trabajo</h2>
-<p style="margin: 0 0 16px; color: #23201C;">Todos los formadores de Kantor Communication son contratados con nivel nativo o bilingüe y reciben formación para aplicar el Método Kantor en sus clases.</p>
-<p style="margin: 0; color: #4A443C;">Nuestros alumnos son profesionales: necesitan el idioma para reuniones, negociaciones, presentaciones e investigación. Buscamos formadores capaces de trabajar a ese nivel.</p>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Qué perfiles buscamos</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Docentes que usan el idioma en su trabajo</h2>
+<p style="margin: 0 0 16px; color: #23201C;">Todos los docentes de Kantor Communication dominan el idioma a nivel nativo o bilingüe y se forman para aplicar el Método Kantor en sus clases.</p>
+<p style="margin: 0; color: #4A443C;">Quienes estudian con nosotros son profesionales que necesitan el idioma para reuniones, negociaciones, presentaciones e investigación. Buscamos docentes capaces de trabajar a ese nivel.</p>
 </div>
-<ul style="flex: 1 1 480px; margin: 0; padding: 0; list-style: none; border-top: 1px solid #D6CFC3;"><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Docentes de idiomas y especialistas en comunicación con experiencia y cualificación.</li><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Soltura para trabajar con alumnos avanzados (C1 o superior), profesionales, directivos y académicos.</li><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Nivel nativo o bilingüe en el idioma que imparte.</li><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Se valorará especialmente la experiencia en docencia, formación, traducción o comunicación profesional.</li></ul>
+<ul style="flex: 1 1 480px; margin: 0; padding: 0; list-style: none; border-top: 1px solid #D6CFC3;"><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Docentes de idiomas y especialistas en preparación de la comunicación con formación y experiencia.</li><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Soltura para trabajar con personas de nivel avanzado (C1 o superior) y con perfiles profesionales, directivos y académicos.</li><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Dominio nativo o bilingüe del idioma que enseñas.</li><li style="padding: 14px 0; border-bottom: 1px solid #D6CFC3;">Valoramos especialmente la experiencia en docencia, preparación individual, traducción o comunicación profesional.</li></ul>
 </div>
 </section>
 <!-- TWO TRACKS -->
 <section style="padding: clamp(56px, 6vw, 88px) clamp(20px, 5vw, 48px) 0;">
 <div style="max-width: 1200px; margin: 0 auto;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Dos formas de incorporarse</p>
-<h2 style="margin: 0 0 36px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Elija su área</h2>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Dos formas de sumarte</p>
+<h2 style="margin: 0 0 36px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Elige tu modalidad</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 24px;">
 <article style="flex: 1 1 440px; box-sizing: border-box; background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); padding: clamp(24px, 6vw, 36px) clamp(20px, 5vw, 32px); display: flex; flex-direction: column; gap: 14px;">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Instituto de Idiomas</span>
-<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.15;">Formador/a de idiomas</h3>
-<p style="margin: 0; flex: 1 1 auto; color: #4A443C;">Imparta programas individuales y para grupos reducidos dirigidos a profesionales y académicos, desde cursos intensivos de inmersión hasta programas de larga duración. Utilizará el Método Kantor y materiales preparados para cada cliente.</p>
-<a href="/es/education.html" style="font-weight: 500;">Sobre el Instituto de Idiomas →</a>
+<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.15;">Docencia de idiomas</h3>
+<p style="margin: 0; flex: 1 1 auto; color: #4A443C;">Imparte programas individuales y en grupos reducidos para profesionales y personal académico, desde inmersiones intensivas hasta cursos de larga duración. Trabaja con el Método Kantor y con materiales preparados para cada cliente.</p>
+<a href="language-institute.html" style="font-weight: 500;">Conoce el Instituto de Idiomas →</a>
 </article>
 <article style="flex: 1 1 440px; box-sizing: border-box; background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); padding: clamp(24px, 6vw, 36px) clamp(20px, 5vw, 32px); display: flex; flex-direction: column; gap: 14px;">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Consultoría de Comunicación</span>
-<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.15;">Consultor/a de comunicación</h3>
-<p style="margin: 0; flex: 1 1 auto; color: #4A443C;">Prepare a profesionales para presentaciones, negociaciones y discursos en congresos en una lengua extranjera. Trabaje sobre los argumentos, la formulación y la exposición.</p>
-<a href="/es/consulting.html" style="font-weight: 500;">Sobre la Consultoría de Comunicación →</a>
+<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.15;">Consultoría de comunicación</h3>
+<p style="margin: 0; flex: 1 1 auto; color: #4A443C;">Prepara a profesionales para presentaciones, negociaciones y ponencias en otro idioma. Trabaja con ellos el argumento, la formulación y la exposición.</p>
+<a href="communication-consulting.html" style="font-weight: 500;">Conoce la Consultoría de Comunicación →</a>
 </article>
 </div>
 </div>
@@ -125,54 +151,54 @@ h1,h2,.kc-balance{text-wrap:balance}
 <section style="padding: clamp(56px, 6vw, 88px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Por qué trabajar con nosotros</p>
-<h2 style="margin: 0 0 28px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Qué puede esperar</h2>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; column-gap: 56px; border-top: 1px solid #D6CFC3;"><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">01</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Flexibilidad</b><span style="color: #4A443C;">Organice su propia disponibilidad. Trabajamos principalmente en línea, por lo que puede hacerlo desde cualquier lugar.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">02</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Remuneración justa</b><span style="color: #4A443C;">Tarifas claras y transparentes por sesión.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">03</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Un método propio</b><span style="color: #4A443C;">Formación en el Método Kantor para que nunca tenga que improvisar sin apoyo.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">04</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Materiales proporcionados</b><span style="color: #4A443C;">Impartirá las clases con materiales desarrollados por nuestro equipo y adaptados a cada cliente.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">05</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Alumnos comprometidos</b><span style="color: #4A443C;">Alumnos avanzados, profesionales, directivos e investigadores.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">06</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Un equipo internacional</b><span style="color: #4A443C;">Colegas y clientes en distintos países e idiomas.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">07</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Oportunidades de crecimiento</b><span style="color: #4A443C;">Una empresa joven y en expansión, en la que las personas con talento asumen nuevas responsabilidades.</span></span></li></ol>
+<h2 style="margin: 0 0 28px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Qué puedes esperar</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; column-gap: 56px; border-top: 1px solid #D6CFC3;"><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">01</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Flexibilidad</b><span style="color: #4A443C;">Tú defines tu disponibilidad. Trabajamos principalmente en línea, así que puedes trabajar desde donde estés.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">02</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Retribución justa</b><span style="color: #4A443C;">Tarifas claras por sesión, acordes con tu experiencia y desempeño.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">03</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Un método de trabajo</b><span style="color: #4A443C;">Formación en el Método Kantor, con una estructura de trabajo que te orienta desde el principio.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">04</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Materiales incluidos</b><span style="color: #4A443C;">Enseñas con materiales propios, adaptados a cada cliente.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">05</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Personas comprometidas con su aprendizaje</b><span style="color: #4A443C;">Personas de nivel avanzado, profesionales, directivos e investigadores.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">06</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Un equipo internacional</b><span style="color: #4A443C;">Colaboradores y clientes en varios países y en distintos idiomas.</span></span></li><li style="flex: 1 1 320px; display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 26px; color: #A87C3D; width: 40px; flex: none;">07</span><span><b style="display: block; font-weight: 600; margin-bottom: 4px;">Oportunidades de crecimiento</b><span style="color: #4A443C;">Una firma joven y en crecimiento, con oportunidades para asumir más responsabilidades.</span></span></li></ol>
 </div>
 </section>
 <!-- OPEN POSITIONS -->
 <section id="positions" style="background: #EFEBE4; padding: clamp(56px, 6vw, 88px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start;">
 <div style="flex: 1 1 340px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Puestos vacantes</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Vacantes actuales</h2>
-<p style="margin: 0 0 16px; color: #4A443C;">Buscamos profesionales en nuestros cuatro idiomas de trabajo y para ambas áreas.</p>
-<p style="margin: 0 0 12px; font-size: 16px; color: #4A443C;">También aceptamos candidaturas de formadores de los siguientes idiomas:</p>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>A quién buscamos</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Vacantes</h2>
+<p style="margin: 0 0 16px; color: #4A443C;">Buscamos docentes y especialistas en nuestros cuatro idiomas de trabajo, para ambas áreas.</p>
+<p style="margin: 0 0 12px; font-size: 16px; color: #4A443C;">También recibimos candidaturas de docentes de:</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;"><li style="padding: 6px 14px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 3px solid #A87C3D; border-radius: 0 2px 2px 0; font-family: 'Spectral', Georgia, serif; font-size: 20px; line-height: 1.3;">Italiano</li><li style="padding: 6px 14px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 3px solid #A87C3D; border-radius: 0 2px 2px 0; font-family: 'Spectral', Georgia, serif; font-size: 20px; line-height: 1.3;">Árabe</li><li style="padding: 6px 14px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 3px solid #A87C3D; border-radius: 0 2px 2px 0; font-family: 'Spectral', Georgia, serif; font-size: 20px; line-height: 1.3;">Chino</li><li style="padding: 6px 14px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 3px solid #A87C3D; border-radius: 0 2px 2px 0; font-family: 'Spectral', Georgia, serif; font-size: 20px; line-height: 1.3;">Turco</li></ul>
 </div>
-<div style="flex: 1 1 560px; border-top: 1px solid #D6CFC3;"><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Inglés</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Formador/a de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultor/a de comunicación</span></span></div><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Alemán</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Formador/a de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultor/a de comunicación</span></span></div><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Español</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Formador/a de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultor/a de comunicación</span></span></div><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Húngaro</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Formador/a de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultor/a de comunicación</span></span></div></div>
+<div style="flex: 1 1 560px; border-top: 1px solid #D6CFC3;"><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">English</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Docencia de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultoría de comunicación</span></span></div><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Alemán</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Docencia de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultoría de comunicación</span></span></div><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Español</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Docencia de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultoría de comunicación</span></span></div><div style="display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid #E4DFD6;"><span style="flex: 0 0 150px; font-family: 'Spectral', Georgia, serif; font-size: 24px;">Húngaro</span><span style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px;"><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Docencia de idiomas</span><span style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px; font-size: 15px;">Consultoría de comunicación</span></span></div></div>
 </div>
 </section>
 <!-- APPLY -->
 <section id="apply" style="background: #2E1A1D; color: #F1EDE6; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px;">
 <div style="flex: 1 1 340px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #B0A79B;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Cómo presentar su candidatura</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Presente su candidatura para unirse a Kantor Communication</h2>
-<p style="margin: 0 0 28px; color: #E3DDD3;">Indíquenos qué idiomas imparte, cuál es su experiencia y qué área le interesa.</p>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #B0A79B;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Cómo presentar tu candidatura</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Presenta tu candidatura a Kantor Communication</h2>
+<p style="margin: 0 0 28px; color: #E3DDD3;">Cuéntanos qué idiomas enseñas, qué experiencia tienes y qué área te interesa.</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; color: #E3DDD3;">
 <li><span style="color: #C89A5A;">—</span> Leemos todas las candidaturas.</li>
-<li><span style="color: #C89A5A;">—</span> Respondemos en el plazo de una semana laborable.</li>
+<li><span style="color: #C89A5A;">—</span> Respondemos en un plazo de una semana hábil.</li>
 </ul>
 </div>
 <form action="/es/thanks" data-netlify="true" enctype="multipart/form-data" method="POST" name="careers" netlify-honeypot="bot-field" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 18px; font-size: 15px;">
-<input name="subject" type="hidden" value="KC job application (ES)"/>
-<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Deje este campo vacío<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
+<input name="subject" type="hidden" value="KC job application"/>
+<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Deja este campo vacío<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
 <input name="practice" type="hidden" value="Work with us"/>
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Nombre<input autocomplete="name" name="name" required="" type="text"/></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Correo electrónico<input autocomplete="email" name="email" required="" type="email"/></label>
 </div>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3; flex: none;">Idiomas que imparte y nivel en cada uno (nativo, bilingüe, C2…)<input name="languages" type="text"/></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3; flex: none;">Idiomas que enseñas y nivel en cada uno (nativo, bilingüe, C2…)<input name="languages" type="text"/></label>
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">¿Qué área le interesa?<select name="track" required=""><option value="">Seleccione…</option><option>Instituto de Idiomas</option><option>Consultoría de Comunicación</option><option>Ambas</option></select></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">¿Qué área te interesa?<select name="track" required=""><option value="">Selecciona una opción…</option><option>Instituto de Idiomas</option><option>Consultoría de Comunicación</option><option>Ambas</option></select></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Disponibilidad general<input name="availability" type="text"/></label>
 </div>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3; flex: none;">Cualificaciones y experiencia relevante<textarea name="experience"></textarea></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3; flex: none;">Formación y experiencia relevante<textarea name="experience"></textarea></label>
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Enlace a su CV o LinkedIn<input name="cv_link" type="url"/></label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Adjunte su CV (PDF o Word, opcional)<input accept=".pdf,.doc,.docx" name="cv_file" style="padding: 9px 10px;" type="file"/></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Enlace a tu currículum o perfil de LinkedIn<input name="cv_link" type="url"/></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Sube tu currículum (PDF o Word, opcional)<input accept=".pdf,.doc,.docx" name="cv_file" style="padding: 9px 10px;" type="file"/></label>
 </div>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3; flex: none;">Una breve presentación personal (opcional)<textarea name="note" style="min-height: 90px;"></textarea></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3; flex: none;">Una breve presentación (opcional)<textarea name="note" style="min-height: 90px;"></textarea></label>
 <button style="flex: 0 0 auto; width: 100%; max-width: 280px; min-height: 48px; padding: 14px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; border-radius: 1px; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; cursor: pointer;" type="submit">Enviar candidatura</button>
 </form>
 </div>
@@ -180,13 +206,13 @@ h1,h2,.kc-balance{text-wrap:balance}
 <!-- FOOTER -->
 <footer style="background: #2E1A1D; color: #F1EDE6; padding: 48px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid rgba(241,237,230,.10);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 14px; color: #B0A79B;">
-<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="/assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
-<span style="color: #E3DDD3;">Con sede en España y alcance global.</span>
+<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="../assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
+<span style="color: #E3DDD3;">Con sede en España y alcance internacional.</span>
 <span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;"><a href="mailto:info@kantor-communication.com" style="color: #B0A79B;">info@kantor-communication.com</a><a href="tel:+34711005345" style="color: #B0A79B;">España +34 711 005 345</a><a href="tel:+12025006818" style="color: #B0A79B;">EE. UU. +1 202 500 6818</a></span>
-<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="/faq.html" style="color: #B0A79B;">Preguntas frecuentes</a><a href="/es/jobs.html" style="color: #B0A79B;">Trabaje con nosotros</a><a href="/impressum.html" style="color: #B0A79B;">Aviso legal</a><a href="/datenschutz.html" style="color: #B0A79B;">Política de privacidad</a></span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="faq.html" style="color: #B0A79B;">Preguntas frecuentes</a><a href="jobs.html" style="color: #B0A79B;">Trabaja con nosotros</a><a href="impressum.html" style="color: #B0A79B;">Aviso legal</a><a href="datenschutz.html" style="color: #B0A79B;">Política de privacidad</a></span>
 </div>
 </footer>
 </div>
-<script defer="" src="/assets/js/kc-2026.js"></script>
+<script defer="" src="../assets/js/kc-2026.js"></script>
 </body>
 </html>

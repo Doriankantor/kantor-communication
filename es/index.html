@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Kantor Communication | Idiomas, comunicación y marca para mercados internacionales</title>
-<meta content="Kantor Communication ayuda a profesionales y organizaciones a desarrollar el dominio del idioma, los argumentos y los mensajes que necesitan para tener éxito en distintas culturas: Instituto de Idiomas, Consultoría de Comunicación y Marca &amp; Marketing." name="description"/>
+<title>Kantor Communication | Idiomas, comunicación y marca en distintos idiomas y mercados</title>
+<meta content="Kantor Communication ayuda a profesionales y organizaciones a desarrollar el dominio del idioma, los argumentos y los mensajes que necesitan para comunicar en distintos contextos culturales. Instituto de Idiomas, Consultoría de Comunicación, Diplomatic Credentials y Marca &amp; Marketing." name="description"/>
 <meta content="website" property="og:type"/>
 <meta content="Kantor Communication" property="og:site_name"/>
-<meta content="Kantor Communication | Idiomas, comunicación y marca para mercados internacionales" property="og:title"/>
-<meta content="Kantor Communication ayuda a profesionales y organizaciones a desarrollar el dominio del idioma, los argumentos y los mensajes que necesitan para tener éxito en distintas culturas: Instituto de Idiomas, Consultoría de Comunicación y Marca &amp; Marketing." property="og:description"/>
-<link href="/assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
-<link href="/assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
-<link href="/assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
-<link as="font" crossorigin="" href="/assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
-<link as="font" crossorigin="" href="/assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
-<link href="/assets/css/kc-2026.css" rel="stylesheet"/>
+<meta content="Kantor Communication | Idiomas, comunicación y marca en distintos idiomas y mercados" property="og:title"/>
+<meta content="Kantor Communication ayuda a profesionales y organizaciones a desarrollar el dominio del idioma, los argumentos y los mensajes que necesitan para comunicar en distintos contextos culturales. Instituto de Idiomas, Consultoría de Comunicación, Diplomatic Credentials y Marca &amp; Marketing." property="og:description"/>
+<link href="../assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="../assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="../assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/kc-2026.css" rel="stylesheet"/>
 <style>
 body{margin:0;background:#F8F6F2}
 a{color:#8A6531;text-decoration:none}a:hover{color:#6E4F24}
@@ -35,7 +35,7 @@ textarea{min-height:120px;resize:vertical}
 @keyframes kc-beam{0%{background-position:130% 0}100%{background-position:-130% 0}}
 .kc-card{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s cubic-bezier(.2,.7,.2,1),border-color .3s}
 .kc-card:hover{transform:translateY(-3px);border-left-color:#2E1A1D !important;box-shadow:0 14px 34px rgba(46,26,29,.16) !important}
-.kc-programs{background-color:#2E1A1D;background-image:linear-gradient(rgba(46,26,29,.80),rgba(46,26,29,.92)),url("/assets/img/expertise.jpg");background-size:cover;background-position:center}
+.kc-programs{background-color:#2E1A1D;background-image:linear-gradient(rgba(46,26,29,.80),rgba(46,26,29,.92)),url("../assets/img/expertise.jpg");background-size:cover;background-position:center}
 .kc-float{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .kc-float__track{display:flex;width:max-content;gap:16px}
 .kc-float--rtl .kc-float__track{animation:kc-rtl 44s linear infinite}
@@ -56,238 +56,196 @@ h1,h2,.kc-balance{text-wrap:balance}
 .kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
 .kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
 }
+.kc-story::backdrop{background:rgba(28,18,20,.62)}
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#2E1A1D !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#2E1A1D;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
+/* Clickable cards: a brass tint on hover; cards with one action are clickable as a whole */
+article:not(.kc-sw-card):has(> button:last-child),article:not(.kc-sw-card):has(> a:last-child){position:relative;transition:background-color .25s ease,box-shadow .25s ease,transform .25s ease}
+article:not(.kc-sw-card):has(> button:last-child):hover,article:not(.kc-sw-card):has(> a:last-child):hover{background-color:#F2EADC !important;background-image:none !important;box-shadow:0 12px 28px rgba(60,45,25,.10);transform:translateY(-2px)}
+article:not(.kc-sw-card):has(> button:last-child) > button:last-child::after,article:not(.kc-sw-card):has(> a:last-child) > a:last-child::after{content:"";position:absolute;inset:0}
+.kc-sw-card:hover{background-color:#FBF6EE}
+section[aria-label="Executive Intensives"] > a{transition:filter .25s ease,transform .25s ease}
+section[aria-label="Executive Intensives"] > a:hover{filter:brightness(1.15);transform:translateY(-2px)}
+@media (prefers-reduced-motion: reduce){article:hover,section[aria-label="Executive Intensives"] > a:hover{transform:none !important}}
 </style>
-<script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="p12xK3JhYdDTeqM5qtKQkLvqAt2keHTy"></script>
+<script data-code="p12xK3JhYdDTeqM5qtKQkLvqAt2keHTy" defer="" id="pianjs" src="https://api.pirsch.io/pa.js"></script>
 <link href="https://kantor-communication.com/" hreflang="en" rel="alternate"/><link href="https://kantor-communication.com/es/" hreflang="es" rel="alternate"/><link href="https://kantor-communication.com/de/" hreflang="de" rel="alternate"/><link href="https://kantor-communication.com/hu/" hreflang="hu" rel="alternate"/><link href="https://kantor-communication.com/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <div style="font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #23201C; background: #F8F6F2; font-size: 18px; line-height: 1.6; width: 100%;">
 <!-- 1 HERO with header -->
-<!-- 1b WHO WE WORK WITH (routing) -->
 <section class="kc-hero" id="top" style="color: #F1EDE6;">
 <div aria-hidden="true" class="kc-hero__grid"></div>
 <div aria-hidden="true" class="kc-hero__light"></div>
 <div aria-hidden="true" class="kc-hero__beam"></div>
 <header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
 <div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
-<a href="#top" class="kc-logo" aria-label="Kantor Communication" style="display: inline-flex; flex: none;"><img src="/assets/img/kc-lockup-on-dark.png" alt="Kantor Communication" style="height: 46px; width: auto;"></a>
-<button type="button" class="kc-burger" aria-controls="kc-menu" aria-expanded="false" aria-label="Abrir menú" data-label-open="Abrir menú" data-label-close="Cerrar menú"><span></span><span></span><span></span></button>
-        <nav id="kc-menu" aria-label="Menú principal" class="kc-nav" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
-<a href="/es/education.html" style="color: #F1EDE6;" class="kc-tab">Instituto <br>de Idiomas</a>
-<a href="/es/consulting.html" style="color: #F1EDE6;" class="kc-tab">Consultoría de <br>Comunicación</a>
-<a href="/es/marketing.html" style="color: #F1EDE6;" class="kc-tab">Marca &amp; <br>Marketing</a>
-<a href="/es/about.html" style="color: #F1EDE6;" class="kc-tab">Sobre <br>nosotros</a>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" class="kc-book" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Reservar una llamada</a>
-<details class="kc-lang kc-langmenu"><summary aria-label="Elegir idioma">ES</summary><ul><li><a data-kc-lang="en" href="/" hreflang="en" lang="en" class="kc-tab">English</a></li><li><a aria-current="true" data-kc-lang="es" href="/es/" hreflang="es" lang="es" class="kc-tab">Español</a></li><li><a data-kc-lang="de" href="/de/" hreflang="de" lang="de" class="kc-tab">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/" hreflang="hu" lang="hu" class="kc-tab">Magyar</a></li></ul></details></nav>
+<a aria-label="Kantor Communication" class="kc-logo" href="#top" style="display: inline-flex; flex: none;"><img alt="Kantor Communication" src="../assets/img/kc-lockup-on-dark.png" style="height: 46px; width: auto;"/></a>
+<button aria-controls="kc-menu" aria-expanded="false" aria-label="Abrir menú" class="kc-burger" data-label-close="Close menu" data-label-open="Open menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Menú principal" class="kc-nav" id="kc-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a class="kc-tab" href="language-institute.html" style="color: #F1EDE6;">Instituto <br/>de Idiomas</a>
+<a class="kc-tab" href="communication-consulting.html" style="color: #F1EDE6;">Consultoría <br/>de Comunicación</a>
+<a class="kc-tab" href="diplomatic-credentials.html" style="color: #F1EDE6;">Diplomatic <br/>Credentials</a>
+<a class="kc-tab" href="brand-marketing.html" style="color: #F1EDE6;">Marca &amp; <br/>Marketing</a>
+<a class="kc-tab" href="about.html" style="color: #F1EDE6;">Sobre nosotros</a>
+<a class="kc-book" href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Reservar una llamada</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Elegir idioma">ES</summary><ul><li><a data-kc-lang="en" href="/" hreflang="en" lang="en">English</a></li><li><a aria-current="true" data-kc-lang="es" href="/es/" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
 </div>
 </header>
 <div style="position: relative; z-index: 3; text-align: center; padding: clamp(44px, 6.5vw, 92px) clamp(20px, 5vw, 48px) clamp(84px, 6vw, 86px);">
 <div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 22px;">
 <p class="kc-balance" style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #C9C1B6;"><span style="flex: none; width: 24px; height: 1px; background: #C89A5A;"></span>Idiomas. Comunicación. Marca.<span style="flex: none; width: 24px; height: 1px; background: #C89A5A;"></span></p>
-<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.6vw, 76px); line-height: 1.08; letter-spacing: -.02em; max-width: 18ch;">Haga que su mensaje funcione <em style="color: #C89A5A; font-style: italic;">en todos los idiomas y mercados.</em></h1>
-<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.35; color: #E3DDD3; max-width: 44ch;">Ayudamos a profesionales y organizaciones a desarrollar el dominio del idioma, los argumentos y los mensajes que necesitan para tener éxito en distintas culturas.</p>
+<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5.6vw, 76px); line-height: 1.08; letter-spacing: -.02em; max-width: 18ch;">Haz que tu mensaje funcione <em style="color: #C89A5A; font-style: italic;">en otros idiomas y mercados.</em></h1>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.35; color: #E3DDD3; max-width: 44ch;">Ayudamos a profesionales y organizaciones a desarrollar el idioma, los argumentos y los mensajes que necesitan para tener éxito en distintas culturas.</p>
 <div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 12px;">
-<a href="#who" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Encuentre su servicio</a>
-<a href="#contact" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: transparent; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Hablemos de sus necesidades</a>
+<a href="#flagships" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Encuentra el servicio adecuado</a>
+<a href="#contact" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 28px; background: transparent; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Cuéntanos qué necesitas</a>
 </div>
-<p style="margin: 6px 0 0; font-size: 15px; color: #C9C1B6;">Dirigido por el Dr. Dorian Kantor: 20 años de experiencia docente y 15 años de experiencia profesional en cuatro idiomas. <a href="#founder" style="color: #C89A5A; white-space: nowrap;">Por qué Dorian Kantor →</a></p>
+<p style="margin: 6px 0 0; font-size: 15px; color: #C9C1B6;">Dirigido por el Dr. Dorian Kantor: 20 años de experiencia en docencia y 15 de ejercicio profesional en cuatro idiomas. <a href="#founder" style="color: #C89A5A; white-space: nowrap;">Por qué Dorian Kantor →</a></p>
 </div>
 </div>
 <div aria-hidden="true" class="kc-hero__seam"></div>
-</section><section id="who" style="padding: clamp(20px, 2.8vw, 40px) clamp(20px, 5vw, 48px) clamp(48px, 3.9vw, 56px);">
-<div style="max-width: 880px; margin: 0 auto;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>A quién nos dirigimos<span style="width: 42px; height: 1px; background: #A87C3D;"></span></p>
-<h2 style="margin: 0 0 36px; text-align: center; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -.02em;">¿Cuál de estas situaciones describe <em style="color: #A87C3D;">la suya?</em></h2>
-<ul style="margin: 0; padding: 0; list-style: none; border-top: 1px solid #E4DFD6;">
-<li style="border-bottom: 1px solid #E4DFD6;">
-<a href="/es/education.html" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 18px 0; min-height: 44px; color: #23201C;">
-<span style="flex: 1 1 380px; font-family: 'Spectral', Georgia, serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.3;">“Necesito un idioma para mi trabajo”.</span>
-<span style="flex: 0 0 auto; text-align: right; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8A6531;">Instituto de Idiomas →</span>
-</a>
-</li>
-<li style="border-bottom: 1px solid #E4DFD6;">
-<a href="/es/language-immersion.html" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 18px 0; min-height: 44px; color: #23201C;">
-<span style="flex: 1 1 380px; font-family: 'Spectral', Georgia, serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.3;">“Voy a incorporarme a una nueva empresa o trasladarme al extranjero próximamente”.</span>
-<span style="flex: 0 0 auto; text-align: right; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8A6531;">Inmersión Lingüística →</span>
-</a>
-</li>
-<li style="border-bottom: 1px solid #E4DFD6;">
-<a href="/es/consulting.html#engage" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 18px 0; min-height: 44px; color: #23201C;">
-<span style="flex: 1 1 380px; font-family: 'Spectral', Georgia, serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.3;">“Necesito prepararme para una presentación, un discurso o una negociación importante”.</span>
-<span style="flex: 0 0 auto; text-align: right; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8A6531;">Consultoría de Comunicación →</span>
-</a>
-</li>
-<li style="border-bottom: 1px solid #E4DFD6;">
-<a href="/es/consulting.html#academic" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 18px 0; min-height: 44px; color: #23201C;">
-<span style="flex: 1 1 380px; font-family: 'Spectral', Georgia, serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.3;">“Soy investigador o estudiante de doctorado y necesito presentar, publicar o redactar una propuesta”.</span>
-<span style="flex: 0 0 auto; text-align: right; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8A6531;">Comunicación académica →</span>
-</a>
-</li>
-<li style="border-bottom: 1px solid #E4DFD6;">
-<a href="/es/executive-intensives.html" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 18px 0; min-height: 44px; color: #23201C;">
-<span style="flex: 1 1 380px; font-family: 'Spectral', Georgia, serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.3;">“Nuestros directivos negocian y hacen presentaciones a escala internacional”.</span>
-<span style="flex: 0 0 auto; text-align: right; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8A6531;">Intensivos para Directivos →</span>
-</a>
-</li>
-<li style="border-bottom: 1px solid #E4DFD6;">
-<a href="/es/marketing.html" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 18px 0; min-height: 44px; color: #23201C;">
-<span style="flex: 1 1 380px; font-family: 'Spectral', Georgia, serif; font-size: clamp(20px, 2vw, 24px); line-height: 1.3;">“Vamos a entrar en un nuevo mercado o necesitamos definir mejor nuestra marca y nuestro mensaje”.</span>
-<span style="flex: 0 0 auto; text-align: right; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8A6531;">Marca &amp; Marketing →</span>
-</a>
-</li>
-</ul>
-<p style="margin: 28px 0 0; text-align: center; font-size: 16px; color: #6E675D;">¿Ninguna de estas situaciones encaja con la suya? <a href="#contact" style="font-weight: 500;">Cuéntenos cuál es su punto de partida →</a></p>
+</section>
+<!-- FLAGSHIPS -->
+<section id="flagships" style="background: #EFEBE4; padding: clamp(52px, 6vw, 80px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto;">
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Lo que hacemos</p>
+<h2 style="margin: 0 0 12px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">Encuentra el servicio que encaja con tu situación</h2>
+<p style="margin: 0 0 36px; max-width: 70ch; color: #4A443C;">Cada servicio tiene sus propias modalidades, paquetes y tarifas. Empieza por el que responda a tu situación. Si tienes dudas, podemos orientarte en una breve llamada.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch;">
+<article style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(26px, 5vw, 38px) clamp(20px, 5vw, 36px); background: #FCFAF6; border: 1px solid #E4DFD6; border-top: 4px solid #3D1A2C; border-radius: 2px; box-shadow: 0 2px 12px rgba(60,45,25,.06);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">01</span>
+<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 38px); line-height: 1.1; color: #3D1A2C;">Instituto de Idiomas</h3>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.35; color: #8A6531;">Domina el idioma que necesitas para dar el siguiente paso.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; border-bottom: 1px solid #E4DFD6;"><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #3D1A2C;">Clases de idiomas</span><span style="font-size: 16px; color: #4A443C;">Dominio profesional del idioma · Preparación de exámenes</span></li><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #3D1A2C;">Intensivos de idiomas</span><span style="font-size: 16px; color: #4A443C;">Inmersión lingüística · Interview Ready</span></li></ul>
+<a href="language-institute.html" style="margin-top: auto; padding-top: 6px; font-weight: 500; color: #3D1A2C;">Conoce el Instituto de Idiomas →</a>
+</article>
+<article style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(26px, 5vw, 38px) clamp(20px, 5vw, 36px); background: #FCFAF6; border: 1px solid #E4DFD6; border-top: 4px solid #4E1C27; border-radius: 2px; box-shadow: 0 2px 12px rgba(60,45,25,.06);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">02</span>
+<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 38px); line-height: 1.1; color: #4E1C27;">Consultoría de Comunicación</h3>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.35; color: #8A6531;">Un buen argumento necesita las palabras adecuadas.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; border-bottom: 1px solid #E4DFD6;"><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #4E1C27;">Área profesional</span><span style="font-size: 16px; color: #4A443C;">Does It Land? · Making the Case · Sounding Board (los tres, por ahora solo en inglés) · Day One Ready (en inglés y en español) · Intensivos para Directivos</span></li><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #4E1C27;">Área académica</span><span style="font-size: 16px; color: #4A443C;">Conference Ready · Academia Ready · Your Academic Voice (estos dos últimos, solo en inglés)</span></li></ul>
+<a href="communication-consulting.html" style="margin-top: auto; padding-top: 6px; font-weight: 500; color: #4E1C27;">Conoce la Consultoría de Comunicación →</a>
+</article>
+<article style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(26px, 5vw, 38px) clamp(20px, 5vw, 36px); background: #FCFAF6; border: 1px solid #E4DFD6; border-top: 4px solid #262C33; border-radius: 2px; box-shadow: 0 2px 12px rgba(60,45,25,.06);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">03</span>
+<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 38px); line-height: 1.1; color: #262C33;">Diplomatic Credentials</h3>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.35; color: #8A6531;">Preparación para el ingreso al servicio exterior y comunicación diplomática. Por ahora, solo en inglés.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; border-bottom: 1px solid #E4DFD6;"><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #262C33;">Preparación para el panel</span><span style="font-size: 16px; color: #4A443C;">Exámenes de ingreso al servicio exterior y paneles de selección</span></li><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #262C33;">En el cargo</span><span style="font-size: 16px; color: #4A443C;">Para diplomáticos y personal de organismos internacionales, en sesiones individuales o en equipo</span></li></ul>
+<a href="diplomatic-credentials.html" style="margin-top: auto; padding-top: 6px; font-weight: 500; color: #262C33;">Conoce Diplomatic Credentials →</a>
+</article>
+<article style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(26px, 5vw, 38px) clamp(20px, 5vw, 36px); background: #FCFAF6; border: 1px solid #E4DFD6; border-top: 4px solid #4A2B1F; border-radius: 2px; box-shadow: 0 2px 12px rgba(60,45,25,.06);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">04</span>
+<h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 38px); line-height: 1.1; color: #4A2B1F;">Marca &amp; Marketing</h3>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.35; color: #8A6531;">Dale a tu mercado una razón clara para elegirte.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; border-bottom: 1px solid #E4DFD6;"><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #4A2B1F;">Intensivo de posicionamiento</span><span style="font-size: 16px; color: #4A443C;">Una guía de mensajes en unas dos semanas</span></li><li style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #E4DFD6;"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #4A2B1F;">Encargos estratégicos</span><span style="font-size: 16px; color: #4A443C;">Posicionamiento, nuevos mercados y producción</span></li></ul>
+<a href="brand-marketing.html" style="margin-top: auto; padding-top: 6px; font-weight: 500; color: #4A2B1F;">Conoce Marca &amp; Marketing →</a>
+</article>
+</div>
 </div>
 </section>
-<!-- 2 PRACTICES -->
-<section id="practices" style="background: #EFEBE4; padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px) clamp(48px, 3.9vw, 56px);">
+<!-- CLIENT STORIES -->
+<section style="background: #F8F6F2; padding: clamp(52px, 5vw, 72px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Áreas de trabajo<span style="width: 42px; height: 1px; background: #A87C3D;"></span></p>
-<h2 style="margin: 0 0 48px; text-align: center; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -.02em;">Tres formas de <em style="color: #A87C3D;">trabajar con nosotros</em></h2>
-<div style="display: flex; flex-wrap: wrap; gap: 24px;">
-<a class="kc-card" href="/es/education.html" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 6vw, 40px) clamp(20px, 5vw, 34px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); color: #23201C; min-height: 380px; box-sizing: border-box;">
-<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">01 · El idioma</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 32px; line-height: 1.12;">Instituto de Idiomas</span>
-<span style="color: #6E675D; flex: 1 1 auto;">Formación lingüística adaptada a su vida profesional: programas personalizados para profesionales, académicos y personas que estudian por cuenta propia con objetivos exigentes, desde el nivel inicial hasta el avanzado.</span>
-<span style="font-weight: 500; color: #8A6531;">Descubra el Instituto de Idiomas →</span>
-</a>
-<a class="kc-card" href="/es/consulting.html" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 6vw, 40px) clamp(20px, 5vw, 34px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); color: #23201C; min-height: 380px; box-sizing: border-box;">
-<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">02 · El mensaje</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 32px; line-height: 1.12;">Consultoría de Comunicación</span>
-<span style="color: #6E675D; flex: 1 1 auto;">Perfeccione su comunicación: los argumentos, la redacción, la estructura, el registro cultural y la exposición. Encargue la preparación de un discurso, una presentación, una negociación, un mensaje público o una campaña, con preparación individual cuando la tarea lo requiera.</span>
-<span style="font-weight: 500; color: #8A6531;">Descubra la Consultoría de Comunicación →</span>
-</a>
-<a class="kc-card" href="/es/marketing.html" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 6vw, 40px) clamp(20px, 5vw, 34px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); color: #23201C; min-height: 380px; box-sizing: border-box;">
-<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">03 · La marca</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 32px; line-height: 1.12;">Marca &amp; Marketing</span>
-<span style="color: #6E675D; flex: 1 1 auto;">Defina una posición y un mensaje claros para su mercado y trasládelos al lenguaje y a la identidad visual con los que conecta su público. Incluye la adaptación a nuevos idiomas y mercados.</span>
-<span style="font-weight: 500; color: #8A6531;">Descubra Marca &amp; Marketing →</span>
-</a>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: 36px;">
+<div>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Casos de clientes</p>
+<h2 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Lo que han logrado nuestros clientes</h2>
 </div>
+<p style="margin: 0; font-size: 15px; color: #6E675D;">Identificamos a los clientes únicamente por su cargo o función.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<article style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 30px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Consultoría de Comunicación · Sounding Board</span>
+<h3 class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.18;">De B1 a C1 en un año</h3>
+<span style="font-size: 15px; line-height: 1.45; color: #6E675D;">Alta directiva de una empresa industrial alemana</span>
+<button popovertarget="story-s2" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 10px 0 0; background: none; border: 0; font: inherit; font-size: 16px; font-weight: 500; color: #8A6531; cursor: pointer;" type="button">Leer el caso →</button>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 30px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Consultoría de Comunicación · Conference Ready</span>
+<h3 class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.18;">Una primera ponencia en inglés y nuevas invitaciones</h3>
+<span style="font-size: 15px; line-height: 1.45; color: #6E675D;">Psicólogo y académico, Austria</span>
+<button popovertarget="story-s1" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 10px 0 0; background: none; border: 0; font: inherit; font-size: 16px; font-weight: 500; color: #8A6531; cursor: pointer;" type="button">Leer el caso →</button>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 30px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Diplomatic Credentials · Preparación para el panel</span>
+<h3 class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.18;">Examen aprobado y destino en el extranjero</h3>
+<span style="font-size: 15px; line-height: 1.45; color: #6E675D;">Diplomáticos y aspirantes al servicio exterior, Europa y América Latina</span>
+<button popovertarget="story-s7" style="align-self: flex-start; margin-top: auto; min-height: 44px; padding: 10px 0 0; background: none; border: 0; font: inherit; font-size: 16px; font-weight: 500; color: #8A6531; cursor: pointer;" type="button">Leer el caso →</button>
+</article>
+</div>
+</div>
+<div aria-labelledby="story-s2-title" class="kc-story" id="story-s2" popover="" role="dialog" style="box-sizing: border-box; width: min(640px, calc(100vw - 32px)); max-height: 86vh; overflow: auto; margin: auto; padding: clamp(24px, 5vw, 40px); background: #F8F6F2; color: #23201C; border: 0; border-top: 4px solid #A87C3D; border-radius: 4px; box-shadow: 0 24px 60px rgba(28,18,20,.35); text-align: left; font-size: 17px; line-height: 1.6;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; padding-top: 12px;">Consultoría de Comunicación · Sounding Board</span>
+<button aria-label="Cerrar" popovertarget="story-s2" popovertargetaction="hide" style="flex: none; width: 44px; height: 44px; margin: -4px -10px 0 0; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; color: #23201C; cursor: pointer;" type="button"><svg aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round;" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<h3 class="kc-balance" id="story-s2-title" style="margin: 6px 0 8px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.15;">De B1 a C1 en un año</h3>
+<p style="margin: 0 0 18px; font-size: 15px; color: #6E675D;">Alta directiva de una empresa industrial alemana</p>
+<dl style="margin: 14px 0 0; border-bottom: 1px solid #E4DFD6;"><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Punto de partida</dt><dd style="margin: 0; color: #4A443C;">Una alta directiva necesitaba el inglés para trabajar a diario con socios internacionales.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Foco</dt><dd style="margin: 0; color: #4A443C;">En varias sesiones semanales trae sus encargos, cuestiones de trabajo y temas cotidianos. También preparamos juntos sus presentaciones y discursos.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Resultado</dt><dd style="margin: 0; color: #4A443C;">Alcanzó el nivel C1 en un año y ahora trabaja con seguridad con socios internacionales. Según su propia valoración, las sesiones fueron más eficaces que un curso específico de oratoria.</dd></div></dl>
+</div>
+<div aria-labelledby="story-s1-title" class="kc-story" id="story-s1" popover="" role="dialog" style="box-sizing: border-box; width: min(640px, calc(100vw - 32px)); max-height: 86vh; overflow: auto; margin: auto; padding: clamp(24px, 5vw, 40px); background: #F8F6F2; color: #23201C; border: 0; border-top: 4px solid #A87C3D; border-radius: 4px; box-shadow: 0 24px 60px rgba(28,18,20,.35); text-align: left; font-size: 17px; line-height: 1.6;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; padding-top: 12px;">Consultoría de Comunicación · Conference Ready</span>
+<button aria-label="Cerrar" popovertarget="story-s1" popovertargetaction="hide" style="flex: none; width: 44px; height: 44px; margin: -4px -10px 0 0; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; color: #23201C; cursor: pointer;" type="button"><svg aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round;" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<h3 class="kc-balance" id="story-s1-title" style="margin: 6px 0 8px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.15;">Una primera ponencia en inglés y nuevas invitaciones</h3>
+<p style="margin: 0 0 18px; font-size: 15px; color: #6E675D;">Psicólogo y académico, Austria</p>
+<dl style="margin: 14px 0 0; border-bottom: 1px solid #E4DFD6;"><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Punto de partida</dt><dd style="margin: 0; color: #4A443C;">Estaba preparando su primera ponencia en inglés.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Foco</dt><dd style="margin: 0; color: #4A443C;">Revisamos la presentación de principio a fin. Después de cada ensayo recibió observaciones sobre el idioma, el contenido y la estructura.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Resultado</dt><dd style="margin: 0; color: #4A443C;">Presentó la ponencia y recibió comentarios favorables. Desde entonces lo han invitado a presentar su trabajo en otros congresos.</dd></div></dl>
+</div>
+<div aria-labelledby="story-s7-title" class="kc-story" id="story-s7" popover="" role="dialog" style="box-sizing: border-box; width: min(640px, calc(100vw - 32px)); max-height: 86vh; overflow: auto; margin: auto; padding: clamp(24px, 5vw, 40px); background: #F8F6F2; color: #23201C; border: 0; border-top: 4px solid #A87C3D; border-radius: 4px; box-shadow: 0 24px 60px rgba(28,18,20,.35); text-align: left; font-size: 17px; line-height: 1.6;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; padding-top: 12px;">Diplomatic Credentials · Preparación para el panel</span>
+<button aria-label="Cerrar" popovertarget="story-s7" popovertargetaction="hide" style="flex: none; width: 44px; height: 44px; margin: -4px -10px 0 0; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; color: #23201C; cursor: pointer;" type="button"><svg aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round;" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<h3 class="kc-balance" id="story-s7-title" style="margin: 6px 0 8px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(26px, 3vw, 32px); line-height: 1.15;">Examen aprobado y destino en el extranjero</h3>
+<p style="margin: 0 0 18px; font-size: 15px; color: #6E675D;">Diplomáticos y aspirantes al servicio exterior, Europa y América Latina</p>
+<dl style="margin: 14px 0 0; border-bottom: 1px solid #E4DFD6;"><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Punto de partida</dt><dd style="margin: 0; color: #4A443C;">Aspirantes que preparaban la prueba oral de ingreso al servicio exterior en inglés y diplomáticos que ya trabajaban en ese idioma.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Foco</dt><dd style="margin: 0; color: #4A443C;">La preparación de la prueba oral combinó asuntos internacionales y temas de actualidad con el trabajo sobre la precisión, el registro y las respuestas bajo presión.</dd></div><div style="padding: 16px 0; border-top: 1px solid #E4DFD6;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Resultado</dt><dd style="margin: 0; color: #4A443C;">Aprobaron el examen y ahora están destinados en el extranjero o trabajan en inglés con sus homólogos.</dd></div></dl>
 </div>
 </section>
 <!-- 3 FOUNDER: why Dorian Kantor (short bio; full bio on the About page) -->
 <section id="founder" style="background: #F8F6F2; padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center;">
-<img alt="Dr. Dorian Kantor" decoding="async" loading="lazy" src="/assets/img/dorian-kantor.jpg" style="flex: 0 1 264px; width: 264px; max-width: 100%; box-sizing: border-box; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0 4px 4px 0; border-left: 6px solid #A87C3D; box-shadow: 0 14px 34px rgba(46,26,29,.12);"/>
+<img alt="Dr. Dorian Kantor" decoding="async" loading="lazy" src="../assets/img/dorian-kantor.jpg" style="flex: 0 1 264px; width: 264px; max-width: 100%; box-sizing: border-box; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0 4px 4px 0; border-left: 6px solid #A87C3D; box-shadow: 0 14px 34px rgba(46,26,29,.12);"/>
 <div style="flex: 1 1 460px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Por qué Dorian Kantor</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">Argumentar es <em style="color: #A87C3D;">su oficio</em></h2>
-<p style="margin: 0; max-width: 62ch;">El Dr. Dorian Kantor lleva 15 años haciendo que las ideas complejas sean claras, convincentes y difíciles de rebatir. Ha asesorado a las Fuerzas Armadas de Estados Unidos y Colombia en materia de seguridad y defensa, a embajadores sobre política exterior y a jueces en asuntos jurídicos. Fundó y dirigió Kantor Consulting, una firma de análisis y consultoría política, y es socio fundador de Talveris Security and Defense. Ha escrito para El Espectador, uno de los principales periódicos de Colombia, y ha aportado comentarios y análisis especializados a medios internacionales. Su trayectoria académica abarca universidades de cinco países. Aporta esa experiencia, junto con un profundo conocimiento del lenguaje, los públicos y la persuasión, a cada proyecto.</p>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Por qué elegir la Consultoría de Comunicación de Kantor Communication</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">Se dedica a <em style="color: #A87C3D;">construir y defender argumentos</em></h2>
+<p style="margin: 0; max-width: 62ch;">El Dr. Dorian Kantor lleva 15 años formulando ideas complejas con claridad y construyendo argumentos convincentes y difíciles de rebatir. Ha asesorado a las Fuerzas Armadas de Estados Unidos y de Colombia en seguridad y defensa, a embajadores en política exterior y a jueces en cuestiones jurídicas. Fundó y dirigió Kantor Consulting, firma de análisis y consultoría política, y es socio fundador de Talveris Security and Defense. Ha escrito para El Espectador, uno de los principales periódicos de Colombia, y ha aportado análisis y comentarios especializados a medios internacionales. Su trayectoria académica abarca universidades de cinco países. Aporta a cada encargo esa experiencia y un conocimiento preciso del idioma, los públicos y la persuasión.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 16px 28px; margin-top: 28px;">
 <div style="flex: 1 1 150px; padding: 14px 0 0; border-top: 1px solid #D6CFC3;"><span style="display: block; font-family: 'Spectral', Georgia, serif; font-size: 34px; line-height: 1.1; color: #23201C;">20 años</span><span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: #6E675D;">de docencia</span></div>
-<div style="flex: 1 1 150px; padding: 14px 0 0; border-top: 1px solid #D6CFC3;"><span style="display: block; font-family: 'Spectral', Georgia, serif; font-size: 34px; line-height: 1.1; color: #23201C;">31</span><span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: #6E675D;">conferencias y ponencias</span></div>
+<div style="flex: 1 1 150px; padding: 14px 0 0; border-top: 1px solid #D6CFC3;"><span style="display: block; font-family: 'Spectral', Georgia, serif; font-size: 34px; line-height: 1.1; color: #23201C;">31</span><span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: #6E675D;">ponencias y conferencias</span></div>
 <div style="flex: 1 1 150px; padding: 14px 0 0; border-top: 1px solid #D6CFC3;"><span style="display: block; font-family: 'Spectral', Georgia, serif; font-size: 34px; line-height: 1.1; color: #23201C;">68</span><span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: #6E675D;">citas y entrevistas en medios</span></div>
 <div style="flex: 1 1 150px; padding: 14px 0 0; border-top: 1px solid #D6CFC3;"><span style="display: block; font-family: 'Spectral', Georgia, serif; font-size: 34px; line-height: 1.1; color: #23201C;">4</span><span style="display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: #6E675D;">idiomas de trabajo</span></div>
 </div>
-<a href="/es/about.html" style="display: inline-block; margin-top: 24px; font-weight: 500;">Leer su biografía →</a>
-</div>
-</div>
-</section>
-<!-- 2b SIGNATURE PROGRAMS (each belongs to a practice) -->
-<section aria-label="Programas insignia" class="kc-programs" style="color: #F1EDE6; padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px);">
-<div style="max-width: 1200px; margin: 0 auto;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Programas insignia<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
-<h2 style="margin: 0 auto 48px; max-width: 34ch; text-align: center; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -.02em; color: #F1EDE6;">Trabajo intensivo <em style="color: #C89A5A;">para momentos decisivos</em></h2>
-<div style="display: flex; flex-wrap: wrap; gap: 24px;">
-<a class="kc-card" href="/es/executive-intensives.html" style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 6vw, 40px) clamp(20px, 5vw, 36px); background: rgba(46,26,29,.88); border: 1px solid rgba(241,237,230,.16); border-left: 6px solid #C89A5A; border-radius: 0 4px 4px 0; color: #F1EDE6; box-sizing: border-box;">
-<span style="align-self: flex-start; padding: 4px 10px; border: 1px solid rgba(200,154,90,.6); border-radius: 2px; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #C89A5A;">Consultoría de Comunicación</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 32px; line-height: 1.12;">Intensivos para Directivos</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 20px; color: #E3DDD3;">Negociación, persuasión y comunicación bajo presión.</span>
-<span style="font-size: 14px; font-weight: 600; letter-spacing: .04em; color: #C89A5A;">2–3 días · Hasta cinco directivos · Dirigido por el Dr. Dorian Kantor</span>
-<span style="color: #E3DDD3; flex: 1 1 auto;">Desarrolle las habilidades que su equipo necesita para defender una postura, responder a objeciones y presentar argumentos convincentes, mediante simulaciones realistas y comentarios directos.</span>
-<span style="font-weight: 500; color: #C89A5A;">Descubra los Intensivos para Directivos →</span>
-</a>
-<a class="kc-card" href="/es/language-immersion.html" style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 6vw, 40px) clamp(20px, 5vw, 36px); background: rgba(46,26,29,.88); border: 1px solid rgba(241,237,230,.16); border-left: 6px solid #C89A5A; border-radius: 0 4px 4px 0; color: #F1EDE6; box-sizing: border-box;">
-<span style="align-self: flex-start; padding: 4px 10px; border: 1px solid rgba(200,154,90,.6); border-radius: 2px; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #C89A5A;">Instituto de Idiomas</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 32px; line-height: 1.12;">Inmersión Lingüística</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 20px; color: #E3DDD3;">Llegue preparado para trabajar en el idioma.</span>
-<span style="font-size: 14px; font-weight: 600; letter-spacing: .04em; color: #C89A5A;">Clases individuales diarias · 2–12 semanas · Antes de incorporarse a un nuevo puesto o trasladarse, o durante los primeros 90 días</span>
-<span style="color: #E3DDD3; flex: 1 1 auto;">Formación individual intensiva para profesionales que se incorporan a una nueva empresa o se trasladan a otro país. Se centra en las situaciones que encontrarán desde el primer momento.</span>
-<span style="font-weight: 500; color: #C89A5A;">Descubra la Inmersión Lingüística →</span>
-</a>
-</div>
-<p style="margin: 32px 0 0; text-align: center; font-size: 16px; color: #E3DDD3;">¿Busca preparación individual en comunicación? <a href="/es/consulting.html#engage" style="color: #C89A5A; font-weight: 500;">Descubra nuestros programas de consultoría →</a></p>
-</div>
-</section>
-<!-- 4 CUSTOMER JOURNEY (illustration) -->
-<section style="padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px);">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start;">
-<div style="flex: 1 1 340px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Cómo se conectan las áreas</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">De la primera clase a un nuevo mercado</h2>
-<p style="margin: 0 0 16px; color: #23201C;">Un cliente puede comenzar en una de las áreas y recurrir a las demás a medida que surjan nuevas necesidades.</p>
-<p style="margin: 0; font-size: 14px; color: #6E675D;">Ejemplo ilustrativo de cómo los clientes pueden pasar de un área a otra. No se trata de un caso real.</p>
-</div>
-<ol style="flex: 1 1 520px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;">
-<li style="display: flex; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 28px; color: #A87C3D; width: 40px; flex: none;">1</span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px;"><span style="flex: 1 1 240px;"><b style="font-weight: 600;">Inmersión Lingüística</b><br/><span style="color: #6E675D;">Un profesional se prepara para asumir un nuevo puesto en el extranjero.</span></span><span style="font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #8A6531; flex: none;">Instituto de Idiomas</span></span></li>
-<li style="display: flex; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 28px; color: #A87C3D; width: 40px; flex: none;">2</span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px;"><span style="flex: 1 1 240px;"><b style="font-weight: 600;">Making the Case</b><br/><span style="color: #6E675D;">Ese mismo profesional aprende a argumentar y persuadir en el nuevo idioma.</span></span><span style="font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #8A6531; flex: none;">Instituto + Consultoría</span></span></li>
-<li style="display: flex; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 28px; color: #A87C3D; width: 40px; flex: none;">3</span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px;"><span style="flex: 1 1 240px;"><b style="font-weight: 600;">Intensivo para Directivos</b><br/><span style="color: #6E675D;">Su empresa contrata un intensivo para el equipo directivo.</span></span><span style="font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #8A6531; flex: none;">Consultoría de Comunicación</span></span></li>
-<li style="display: flex; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 28px; color: #A87C3D; width: 40px; flex: none;">4</span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px;"><span style="flex: 1 1 240px;"><b style="font-weight: 600;">Marca &amp; Marketing</b><br/><span style="color: #6E675D;">La empresa encarga el posicionamiento y los mensajes para su expansión internacional.</span></span><span style="font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #8A6531; flex: none;">Marca &amp; Marketing</span></span></li>
-</ol>
-</div>
-</section>
-<!-- 5a WHY KC (statistics) -->
-<section style="background: #EFEBE4; padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px);">
-<div style="max-width: 1200px; margin: 0 auto;">
-<p style="margin: 0 0 40px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>¿Por qué KC?<span style="width: 42px; height: 1px; background: #A87C3D;"></span></p>
-<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #E4DFD6; border: 1px solid #E4DFD6; border-radius: 4px; overflow: hidden;">
-<div style="flex: 1 1 320px; background: #F8F6F2; padding: clamp(24px, 4vw, 30px) clamp(20px, 5vw, 32px); box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
-<span style="font-family: 'Spectral', Georgia, serif; font-size: clamp(44px, 9vw, 64px); line-height: .95; letter-spacing: -.03em; color: #8A6531;">11+</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.2;">Países de origen de nuestros clientes</span>
-<span style="font-size: 15px; color: #6E675D; line-height: 1.5;">Directivos, académicos y estudiantes independientes en cuatro continentes.</span>
-</div>
-<div style="flex: 1 1 320px; background: #F8F6F2; padding: clamp(24px, 4vw, 30px) clamp(20px, 5vw, 32px); box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
-<span style="font-family: 'Spectral', Georgia, serif; font-size: clamp(44px, 9vw, 64px); line-height: .95; letter-spacing: -.03em; color: #8A6531;">4</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.2;">Idiomas principales</span>
-<span style="font-size: 15px; color: #6E675D; line-height: 1.5;">Inglés · Alemán · Español · Húngaro.</span>
-</div>
-<div style="flex: 1 1 320px; background: #F8F6F2; padding: clamp(24px, 4vw, 30px) clamp(20px, 5vw, 32px); box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
-<span style="font-family: 'Spectral', Georgia, serif; font-size: clamp(44px, 9vw, 64px); line-height: .95; letter-spacing: -.03em; color: #8A6531;">20</span>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.2;">Años de docencia</span>
-<span style="font-size: 15px; color: #6E675D; line-height: 1.5;">La experiencia docente del fundador, junto con 15 años de trayectoria profesional. Cada formador aporta años de experiencia en ambos ámbitos.</span>
-</div>
-<div style="flex: 1 1 320px; background: #F8F6F2; padding: clamp(24px, 4vw, 30px) clamp(20px, 5vw, 32px); box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
-<svg aria-hidden="true" style="width: 44px; height: 44px; margin-bottom: 8px; fill: none; stroke: #8A6531; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round;" viewbox="0 0 24 24"><rect height="10" rx="1.5" width="14" x="5" y="11"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path><path d="M12 15v2"></path></svg>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.2;">Confidencialidad</span>
-<span style="font-size: 15px; color: #6E675D; line-height: 1.5;">Discreción en cada proyecto. El tratamiento de la información se acuerda desde el principio.</span>
-</div>
-<div style="flex: 1 1 320px; background: #F8F6F2; padding: clamp(24px, 4vw, 30px) clamp(20px, 5vw, 32px); box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;">
-<svg aria-hidden="true" style="width: 44px; height: 44px; margin-bottom: 8px; fill: none; stroke: #8A6531; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round;" viewbox="0 0 24 24"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17" cy="9" r="2.6"></circle><path d="M16 14.2c2.8.3 5 2.7 5 5.8"></path></svg>
-<span style="font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.2;">Especialistas con nivel nativo o bilingüe</span>
-<span style="font-size: 15px; color: #6E675D; line-height: 1.5;">Profesionales con experiencia en distintos sectores.</span>
-</div>
-</div>
-</div>
-</section>
-<!-- 5b REVIEWS (Institute) -->
-<section style="padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px) clamp(40px, 3.6vw, 52px);">
-<div style="max-width: 1200px; margin: 0 auto;">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: 40px;">
-<div>
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Opiniones sobre el Instituto de Idiomas</p>
-<h2 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Lo que dicen nuestros alumnos</h2>
-</div>
-<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; font-size: 15px; color: #6E675D;"><span><span aria-hidden="true" style="color: #8A6531; letter-spacing: .1em;">★★★★★</span> 5,0 · 10 opiniones</span><a href="/es/education.html">Más opiniones del Instituto de Idiomas →</a></p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px;">
-<figure style="flex: 1 1 300px; margin: 0; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); box-sizing: border-box; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
-<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“Gracias a su sólida formación académica, es uno de los mejores profesores para quienes desean mejorar su inglés académico”.</blockquote>
-<figcaption style="font-size: 14px; color: #6E675D;">Kento M. · Profesor universitario · Japón</figcaption>
-</figure>
-<figure style="flex: 1 1 300px; margin: 0; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); box-sizing: border-box; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
-<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“Cada clase está bien preparada, es variada y se adapta a mis necesidades y objetivos”.</blockquote>
-<figcaption style="font-size: 14px; color: #6E675D;">Maxi K. · Ingeniero eléctrico y especialista en ventas · Alemania</figcaption>
-</figure>
-<figure style="flex: 1 1 300px; margin: 0; padding: clamp(24px, 6vw, 32px) clamp(20px, 5vw, 32px); box-sizing: border-box; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05); display: flex; flex-direction: column; gap: 20px;">
-<blockquote style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.45; flex: 1 1 auto;">“Gran profesionalidad y compromiso con el progreso real de sus alumnos”.</blockquote>
-<figcaption style="font-size: 14px; color: #6E675D;">Romulo F. · Especialista en servicios financieros · Argentina</figcaption>
-</figure>
+<a href="about.html" style="display: inline-block; margin-top: 24px; font-weight: 500;">Leer su biografía completa →</a>
 </div>
 </div>
 </section>
 <!-- 6 ORGANIZATIONS -->
 <section aria-label="Experiencia en distintos sectores" style="background: #F8F6F2; border-top: 1px solid #E4DFD6; border-bottom: 1px solid #E4DFD6; padding: clamp(36px, 3vw, 44px) 0;">
-<p style="margin: 0 0 28px; padding: 0 20px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;">Experiencia de trabajo con profesionales de organizaciones como</p>
+<p style="margin: 0 0 28px; padding: 0 20px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;">Hemos trabajado con profesionales de organizaciones como</p>
 <div class="kc-float kc-float--rtl">
 <div class="kc-float__track">
 <span class="kc-cblock" style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; height: 96px; width: 280px; padding: 0 20px; border: 1px solid #E4DFD6; background: #F8F6F2; border-radius: 3px; box-shadow: 0 2px 10px rgba(60,45,25,.05); font-family: 'Spectral', Georgia, serif; font-size: 21px; line-height: 1.2; color: #23201C;">George Mason University</span>
@@ -338,9 +296,9 @@ h1,h2,.kc-balance{text-wrap:balance}
 <!-- 7 REACH + GLOBE + CLAIM (original gradient band to ink) -->
 <section class="kc-finale" style="text-align: center;">
 <div style="position: relative; z-index: 1; background: #EFEBE4; padding: clamp(48px, 3.9vw, 56px) clamp(20px, 5vw, 48px) 32px;"><div style="max-width: 720px; margin: 0 auto;">
-<p class="kc-balance" style="margin: 0 0 16px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #6E675D;"><span style="flex: none; width: 24px; height: 1px; background: #A87C3D;"></span>Nuestros clientes y expertos lingüísticos<span style="flex: none; width: 24px; height: 1px; background: #A87C3D;"></span></p>
-<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.12; letter-spacing: -.02em;">Con sede en España <em style="color: #A87C3D;">y alcance global</em></h2>
-<p style="margin: 0; color: #4A443C;">Tenemos nuestra sede en España y presencia en Alemania, Hungría, Colombia y Estados Unidos. Trabajamos con clientes y expertos lingüísticos de todo el mundo. Adaptamos cada proyecto al país, al público y al contexto.</p>
+<p class="kc-balance" style="margin: 0 0 16px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #6E675D;"><span style="flex: none; width: 24px; height: 1px; background: #A87C3D;"></span>Nuestros clientes y especialistas en idiomas<span style="flex: none; width: 24px; height: 1px; background: #A87C3D;"></span></p>
+<h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.12; letter-spacing: -.02em;">Con sede en España <em style="color: #A87C3D;">y alcance internacional</em></h2>
+<p style="margin: 0; color: #4A443C;">Tenemos nuestra sede en España y presencia en Alemania, Hungría, Colombia y Estados Unidos. Trabajamos con clientes y especialistas en idiomas de todo el mundo. Cada encargo se adapta al país, al público y a la situación.</p>
 </div></div>
 <div style="position: relative; z-index: 1; padding: 0 clamp(20px, 5vw, 48px); background: linear-gradient(to bottom, #EFEBE4 0%, #EFEBE4 62%, color-mix(in srgb, #2E1A1D 42%, #EFEBE4) 75%, color-mix(in srgb, #2E1A1D 93%, #EFEBE4) 85%, #2E1A1D 91%, #2E1A1D 100%);">
 <div class="kc-globe-stage" style="position: relative; z-index: 1; width: 100%; max-width: 408px; margin: 0 auto;">
@@ -358,16 +316,17 @@ h1,h2,.kc-balance{text-wrap:balance}
 </div>
 </div>
 <div style="position: relative; z-index: 3; margin-top: -12px; padding: 0 clamp(20px, 5vw, 48px);">
-<button aria-pressed="false" data-globe-toggle="" data-label-pause="Pausar globo" data-label-play="Reanudar globo" style="min-height: 44px; padding: 6px 18px; background: transparent; color: #C9C1B6; border: 1px solid rgba(241,237,230,.3); border-radius: 22px; font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; cursor: pointer;" type="button">Pausar globo</button>
+<button aria-pressed="false" data-globe-toggle="" data-label-pause="Pause globe" data-label-play="Play globe" style="min-height: 44px; padding: 6px 18px; background: transparent; color: #C9C1B6; border: 1px solid rgba(241,237,230,.3); border-radius: 22px; font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; cursor: pointer;" type="button">Pausar el globo</button>
 </div>
 <div style="padding: 36px clamp(20px, 5vw, 48px) clamp(54px, 4.5vw, 64px);">
 <div style="position: relative; z-index: 2; color: #F1EDE6; max-width: 1000px; margin: 0 auto;">
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1px; background: rgba(241,237,230,.15); border: 1px solid rgba(241,237,230,.15); margin: 0 0 clamp(48px, 3.9vw, 56px);">
-<div style="flex: 1 1 560px; background: #2E1A1D; padding: 22px 20px;"><span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #C89A5A;">Dónde estamos</span><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px;">Valencia · Berlín · Budapest · Bogotá · Washington D. C.</span></div>
-<div style="flex: 1 1 320px; background: #2E1A1D; padding: 22px 20px;"><span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #C89A5A;">Trabajamos en</span><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px;">Europa · América · Asia</span></div>
+<div style="flex: 1 1 240px; background: #2E1A1D; padding: 22px 20px;"><span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #C89A5A;">Nuestra sede</span><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px;">Valencia, España</span></div>
+<div style="flex: 1 1 320px; background: #2E1A1D; padding: 22px 20px;"><span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #C89A5A;">Presencial, previa solicitud</span><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px;">Berlin · Budapest · Bogotá · Washington, DC · en toda Europa</span></div>
+<div style="flex: 1 1 320px; background: #2E1A1D; padding: 22px 20px;"><span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #C89A5A;">Dónde trabajamos</span><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px;">Europa · América · Asia</span></div>
 </div>
-<p class="kc-balance" style="margin: 0 0 20px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #C9C1B6;"><span style="flex: none; width: 24px; height: 1px; background: #C89A5A;"></span>En cualquier entorno, en cualquier idioma<span style="flex: none; width: 24px; height: 1px; background: #C89A5A;"></span></p>
-<p style="margin: 0 auto; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -.02em;"><span style="display: block;">Hágase entender.</span><span style="display: block;">Convenza.</span><span style="display: block;"><em style="color: #C89A5A;">Deje huella.</em></span></p>
+<p class="kc-balance" style="margin: 0 0 20px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #C9C1B6;"><span style="flex: none; width: 24px; height: 1px; background: #C89A5A;"></span>En cualquier sala, en cualquier idioma<span style="flex: none; width: 24px; height: 1px; background: #C89A5A;"></span></p>
+<p style="margin: 0 auto; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -.02em;"><span style="display: block;">Hazte entender.</span><span style="display: block;">Convence.</span><span style="display: block;"><em style="color: #C89A5A;">Deja huella.</em></span></p>
 </div>
 </div>
 </section>
@@ -376,21 +335,21 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px;">
 <div style="flex: 1 1 340px;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #B0A79B;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Contacto</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Cuéntenos qué quiere conseguir</h2>
-<p style="margin: 0 0 32px; color: #E3DDD3;">¿Quiere desarrollar un idioma, preparar una intervención o trabajar en un proyecto de marca? Cuéntenos cuál es su punto de partida. Analizaremos sus necesidades y le propondremos el siguiente paso adecuado.</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Cuéntanos qué quieres lograr</h2>
+<p style="margin: 0 0 32px; color: #E3DDD3;">Si quieres mejorar tu dominio de un idioma, preparar una intervención o trabajar en tu marca, cuéntanos de dónde partes. Hablaremos de lo que necesitas y te propondremos el siguiente paso.</p>
 <div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px;">
 <a href="mailto:info@kantor-communication.com" style="color: #F1EDE6;"><span style="color: #B0A79B;">Correo electrónico</span> info@kantor-communication.com</a>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="color: #C89A5A; font-weight: 500;">Reservar una llamada inicial →</a>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="color: #C89A5A; font-weight: 500;">Reservar una primera llamada →</a>
 </div>
 </div>
 <form action="/es/thanks" data-netlify="true" method="POST" name="home-contact" netlify-honeypot="bot-field" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 18px; font-size: 15px;">
-<input name="subject" type="hidden" value="KC website enquiry (homepage) (ES)"/>
-<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Deje este campo vacío<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
+<input name="subject" type="hidden" value="KC website enquiry (homepage)"/>
+<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Deja este campo vacío<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Nombre<input autocomplete="name" name="name" required="" type="text"/></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Correo electrónico<input autocomplete="email" name="email" required="" type="email"/></label>
 </div>
-<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">¿En qué podemos ayudarle?
+<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">¿En qué podemos ayudarte?
           <select name="practice" required="">
 <option>Aún no lo sé</option>
 <option>Instituto de Idiomas</option>
@@ -402,7 +361,7 @@ h1,h2,.kc-balance{text-wrap:balance}
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Organización (opcional)<input name="organization" type="text"/></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Idioma o mercado (opcional)<input name="language_market" type="text"/></label>
 </div>
-<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Describa brevemente su objetivo o proyecto<textarea name="situation"></textarea></label>
+<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Describe brevemente tu objetivo o encargo<textarea name="situation"></textarea></label>
 <button style="flex: 0 0 auto; width: 100%; max-width: 280px; min-height: 48px; padding: 14px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; border-radius: 1px; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; cursor: pointer;" type="submit">Enviar consulta</button>
 </form>
 </div>
@@ -410,14 +369,14 @@ h1,h2,.kc-balance{text-wrap:balance}
 <!-- FOOTER -->
 <footer style="background: #2E1A1D; color: #F1EDE6; padding: 48px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid rgba(241,237,230,.10);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 14px; color: #B0A79B;">
-<div style="width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 20px; padding: 0 0 26px; margin: 0 0 14px; border-bottom: 1px solid rgba(241,237,230,.10);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C89A5A;">Trabaje con nosotros</span><span style="font-size: 15px; color: #E3DDD3;">Incorporamos formadores de idiomas y especialistas en comunicación con nivel nativo o bilingüe.</span><a href="/es/jobs.html" style="font-size: 15px; font-weight: 500; color: #C89A5A;">Ver puestos vacantes →</a></div>
-<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="/assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
-<span style="color: #E3DDD3;">Con sede en España y alcance global.</span>
+<div style="width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 20px; padding: 0 0 26px; margin: 0 0 14px; border-bottom: 1px solid rgba(241,237,230,.10);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C89A5A;">Trabaja con nosotros</span><span style="font-size: 15px; color: #E3DDD3;">Buscamos docentes de idiomas y especialistas en comunicación con dominio nativo o bilingüe.</span><a href="jobs.html" style="font-size: 15px; font-weight: 500; color: #C89A5A;">Trabaja con nosotros →</a></div>
+<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="../assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
+<span style="color: #E3DDD3;">Con sede en España y alcance internacional.</span>
 <span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;"><a href="mailto:info@kantor-communication.com" style="color: #B0A79B;">info@kantor-communication.com</a><a href="tel:+34711005345" style="color: #B0A79B;">España +34 711 005 345</a><a href="tel:+12025006818" style="color: #B0A79B;">EE. UU. +1 202 500 6818</a></span>
-<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="/faq.html" style="color: #B0A79B;">Preguntas frecuentes</a><a href="/es/jobs.html" style="color: #B0A79B;">Trabaje con nosotros</a><a href="/impressum.html" style="color: #B0A79B;">Aviso legal</a><a href="/datenschutz.html" style="color: #B0A79B;">Política de privacidad</a></span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="faq.html" style="color: #B0A79B;">Preguntas frecuentes</a><a href="jobs.html" style="color: #B0A79B;">Trabaja con nosotros</a><a href="impressum.html" style="color: #B0A79B;">Aviso legal</a><a href="datenschutz.html" style="color: #B0A79B;">Política de privacidad</a></span>
 </div>
 </footer>
 </div>
-<script defer="" src="/assets/js/kc-2026.js"></script>
+<script defer="" src="../assets/js/kc-2026.js"></script>
 </body>
 </html>

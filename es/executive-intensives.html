@@ -5,17 +5,17 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Intensivos para Directivos | Kantor Communication</title>
-<meta content="Programas intensivos de dos a tres días sobre negociación, persuasión y comunicación bajo presión para grupos reducidos de directivos, dirigidos por el Dr. Dorian Kantor." name="description"/>
+<meta content="Intensivos de dos a tres días en negociación, persuasión y comunicación bajo presión para grupos reducidos de directivos, dirigidos por el Dr. Dorian Kantor." name="description"/>
 <meta content="website" property="og:type"/>
 <meta content="Kantor Communication" property="og:site_name"/>
 <meta content="Intensivos para Directivos | Kantor Communication" property="og:title"/>
-<meta content="Programas intensivos de dos a tres días sobre negociación, persuasión y comunicación bajo presión para grupos reducidos de directivos, dirigidos por el Dr. Dorian Kantor." property="og:description"/>
-<link href="/assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
-<link href="/assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
-<link href="/assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
-<link as="font" crossorigin="" href="/assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
-<link as="font" crossorigin="" href="/assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
-<link href="/assets/css/kc-2026.css" rel="stylesheet"/>
+<meta content="Intensivos de dos a tres días en negociación, persuasión y comunicación bajo presión para grupos reducidos de directivos, dirigidos por el Dr. Dorian Kantor." property="og:description"/>
+<link href="../assets/img/favicon.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="../assets/img/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../assets/img/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
+<link as="font" crossorigin="" href="../assets/fonts/spectral-v15-latin_latin-ext-300.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../assets/fonts/inter-v20-latin_latin-ext-regular.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/kc-2026.css" rel="stylesheet"/>
 <style>
 body{margin:0;background:#F8F6F2}
 a{color:#8A6531;text-decoration:none}a:hover{color:#6E4F24}
@@ -41,8 +41,33 @@ h1,h2,.kc-balance{text-wrap:balance}
 .kc-nav{width:100%;gap:0 13px !important;font-size:14px !important}
 .kc-nav .kc-lang{gap:6px !important;font-size:12px !important}
 }
+/* Header: two-line tabs, gold hover, Book a call, phone menu (three lines fold into a triangle) */
+.kc-nav > a.kc-tab{display:inline-block;padding:6px 4px !important;line-height:1.2;text-align:center;transition:color .2s ease}
+.kc-nav > a.kc-tab:not([aria-current]):hover{color:#C89A5A !important}
+.kc-nav > a.kc-book{transition:background-color .2s ease,color .2s ease}
+.kc-nav > a.kc-book:hover{background:#C89A5A !important;color:#2E1A1D !important}
+.kc-burger{display:none}
+@media (max-width:1100px){
+.kc-head{flex-wrap:nowrap !important;justify-content:space-between !important;align-items:center !important}
+.kc-head .kc-logo img{height:40px !important}
+.kc-burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-8px;padding:0;background:none;border:0;cursor:pointer;color:#F1EDE6;position:relative;flex:none}
+.kc-burger span{position:absolute;left:13px;width:22px;height:2px;background:currentColor;border-radius:1px;transition:transform .35s cubic-bezier(.65,0,.35,1)}
+.kc-burger span:nth-child(1){top:16px}
+.kc-burger span:nth-child(2){top:23px}
+.kc-burger span:nth-child(3){top:30px}
+.kc-open .kc-burger{color:#C89A5A}
+.kc-open .kc-burger span:nth-child(1){transform:translateY(-2.5px)}
+.kc-open .kc-burger span:nth-child(2){transform:translateX(-5.5px) rotate(60deg)}
+.kc-open .kc-burger span:nth-child(3){transform:translate(5.5px,-7px) rotate(-60deg)}
+.kc-bar .kc-nav{position:absolute !important;left:0;right:0;top:100%;z-index:20;width:auto !important;margin:0;display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:6px 20px 22px;background:#2E1A1D;border-top:1px solid rgba(200,154,90,.45);box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:17px !important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.kc-open .kc-nav{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease}
+.kc-nav > a.kc-tab{text-align:left;padding:14px 2px !important;border-bottom:1px solid rgba(241,237,230,.12) !important}
+.kc-nav > a.kc-tab br{display:none}
+.kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
+.kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+}
 </style>
-<script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="p12xK3JhYdDTeqM5qtKQkLvqAt2keHTy"></script>
+<script data-code="p12xK3JhYdDTeqM5qtKQkLvqAt2keHTy" defer="" id="pianjs" src="https://api.pirsch.io/pa.js"></script>
 <link href="https://kantor-communication.com/executive-intensives.html" hreflang="en" rel="alternate"/><link href="https://kantor-communication.com/es/executive-intensives.html" hreflang="es" rel="alternate"/><link href="https://kantor-communication.com/de/executive-intensives.html" hreflang="de" rel="alternate"/><link href="https://kantor-communication.com/hu/executive-intensives.html" hreflang="hu" rel="alternate"/><link href="https://kantor-communication.com/executive-intensives.html" hreflang="x-default" rel="alternate"/></head>
 <body>
 <div style="font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #23201C; background: #F8F6F2; font-size: 18px; line-height: 1.6; width: 100%;">
@@ -53,38 +78,40 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div aria-hidden="true" class="kc-hero__beam"></div>
 <header class="kc-bar" style="position: relative; z-index: 4; color: #F1EDE6;">
 <div class="kc-head" style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;">
-<a href="/es/" class="kc-logo" aria-label="Kantor Communication" style="display: inline-flex; flex: none;"><img src="/assets/img/kc-lockup-on-dark.png" alt="Kantor Communication" style="height: 46px; width: auto;"></a>
-<button type="button" class="kc-burger" aria-controls="kc-menu" aria-expanded="false" aria-label="Abrir menú" data-label-open="Abrir menú" data-label-close="Cerrar menú"><span></span><span></span><span></span></button>
-        <nav id="kc-menu" aria-label="Menú principal" class="kc-nav" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
-<a href="/es/education.html" style="color: #F1EDE6;" class="kc-tab">Instituto <br>de Idiomas</a>
-<a aria-current="page" href="/es/consulting.html" style="color: #C89A5A; border-bottom: 1px solid #C89A5A; padding-bottom: 2px; margin-bottom: 3px;" class="kc-tab">Consultoría de <br>Comunicación</a>
-<a href="/es/marketing.html" style="color: #F1EDE6;" class="kc-tab">Marca &amp; <br>Marketing</a>
-<a href="/es/about.html" style="color: #F1EDE6;" class="kc-tab">Sobre <br>nosotros</a>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" class="kc-book" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Reservar una llamada</a>
-<details class="kc-lang kc-langmenu"><summary aria-label="Elegir idioma">ES</summary><ul><li><a data-kc-lang="en" href="/executive-intensives.html" hreflang="en" lang="en" class="kc-tab">English</a></li><li><a aria-current="true" data-kc-lang="es" href="/es/executive-intensives.html" hreflang="es" lang="es" class="kc-tab">Español</a></li><li><a data-kc-lang="de" href="/de/executive-intensives.html" hreflang="de" lang="de" class="kc-tab">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/executive-intensives.html" hreflang="hu" lang="hu" class="kc-tab">Magyar</a></li></ul></details></nav>
+<a aria-label="Kantor Communication" class="kc-logo" href="index.html" style="display: inline-flex; flex: none;"><img alt="Kantor Communication" src="../assets/img/kc-lockup-on-dark.png" style="height: 46px; width: auto;"/></a>
+<button aria-controls="kc-menu" aria-expanded="false" aria-label="Abrir menú" class="kc-burger" data-label-close="Close menu" data-label-open="Open menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Menú principal" class="kc-nav" id="kc-menu" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 26px; font-size: 15px;">
+<a class="kc-tab" href="language-institute.html" style="color: #F1EDE6;">Instituto <br/>de Idiomas</a>
+<a aria-current="page" class="kc-tab" href="communication-consulting.html" style="color: #C89A5A; border-bottom: 1px solid #C89A5A; padding-bottom: 2px; margin-bottom: 3px;">Consultoría <br/>de Comunicación</a>
+<a class="kc-tab" href="diplomatic-credentials.html" style="color: #F1EDE6;">Diplomatic <br/>Credentials</a>
+<a class="kc-tab" href="brand-marketing.html" style="color: #F1EDE6;">Marca &amp; <br/>Marketing</a>
+<a class="kc-tab" href="about.html" style="color: #F1EDE6;">Sobre nosotros</a>
+<a class="kc-book" href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="padding: 9px 16px; background: #F1EDE6; color: #2E1A1D; border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;">Reservar una llamada</a>
+<details class="kc-lang kc-langmenu"><summary aria-label="Elegir idioma">ES</summary><ul><li><a data-kc-lang="en" href="/executive-intensives.html" hreflang="en" lang="en">English</a></li><li><a aria-current="true" data-kc-lang="es" href="/es/executive-intensives.html" hreflang="es" lang="es">Español</a></li><li><a data-kc-lang="de" href="/de/executive-intensives.html" hreflang="de" lang="de">Deutsch</a></li><li><a data-kc-lang="hu" href="/hu/executive-intensives.html" hreflang="hu" lang="hu">Magyar</a></li></ul></details></nav>
 </div>
 </header>
 <div style="position: relative; z-index: 3; text-align: center; padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 48px) clamp(120px, 30vw, 200px);">
 <div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 26px;">
-<p style="margin: 0; font-size: 13px; color: #C9C1B6;"><a href="/es/consulting.html" style="color: #C9C1B6;">Consultoría de Comunicación</a> <span aria-hidden="true">/</span> Intensivos para Directivos</p>
+<p style="margin: 0; font-size: 13px; color: #C9C1B6;"><a href="communication-consulting.html" style="color: #C9C1B6;">Consultoría de Comunicación</a> <span aria-hidden="true">/</span> Intensivos para Directivos</p>
 <p style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C9C1B6;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Intensivos para Directivos<span style="width: 42px; height: 1px; background: #C89A5A;"></span></p>
-<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 19ch;">Defienda mejor sus argumentos. <em style="display: block; color: #C89A5A;">Negocie con mayor control.</em></h1>
-<p class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 58ch;">Programas intensivos de dos y tres días para grupos reducidos de directivos, dirigidos por el Dr. Dorian Kantor. Incluyen negociación, argumentación persuasiva y conversaciones profesionales difíciles, con simulaciones realistas y comentarios individuales.</p>
+<h1 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5.4vw, 74px); line-height: 1.08; letter-spacing: -.02em; max-width: 19ch;">Defiende una posición con argumentos más sólidos. <em style="display: block; color: #C89A5A;">Negocia con mayor control.</em></h1>
+<p class="kc-balance" style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; color: #E3DDD3; max-width: 58ch;">Intensivos de dos y tres días para entre uno y cinco directivos, dirigidos por el Dr. Dorian Kantor. Negociación, argumentación persuasiva y conversaciones profesionales difíciles, con simulaciones realistas y observaciones individuales.</p>
+<p style="margin: 0; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: clamp(20px, 1.9vw, 24px); line-height: 1.35; color: #C89A5A;">Para los momentos en los que te toca defender tu posición.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 8px; width: 100%;">
-<a href="#intensive-enquiry" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 18px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; text-align: center;">Hablemos del intensivo de su equipo</a>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 18px; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Reservar una llamada inicial</a>
+<a href="#intensive-enquiry" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 18px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; text-align: center;">Hablemos del intensivo para tu equipo</a>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="display: inline-block; flex: 1 1 260px; max-width: 340px; min-width: 0; box-sizing: border-box; padding: 15px 18px; color: #F1EDE6; border: 1.5px solid #F1EDE6; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-align: center;">Reservar una primera llamada</a>
 </div>
 </div>
 </div>
 <div aria-hidden="true" class="kc-hero__seam"></div>
 </section>
 <!-- ESSENTIAL FACTS -->
-<section aria-label="Datos esenciales" style="padding: 0 clamp(20px, 5vw, 48px) clamp(56px, 7vw, 88px);">
+<section aria-label="Información esencial" style="padding: 0 clamp(20px, 5vw, 48px) clamp(56px, 7vw, 88px);">
 <dl style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 1px; background: #E4DFD6; border: 1px solid #E4DFD6; border-radius: 4px; overflow: hidden;">
 <div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Duración</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">2 días, con un tercer día opcional</dd></div>
-<div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Grupo</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Hasta cinco directivos de una misma organización</dd></div>
-<div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Formato</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Privado y presencial, en sus oficinas o en Valencia</dd></div>
-<div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Dirección</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Personalmente, por el Dr. Dorian Kantor</dd></div>
+<div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Grupo</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">De 1 a 5 directivos de una misma organización</dd></div>
+<div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Formato</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Sesiones privadas y presenciales, en tus oficinas, en Valencia o en otra ciudad europea</dd></div>
+<div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Dirección</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Dr. Dorian Kantor, personalmente</dd></div>
 <div style="flex: 1 1 200px; box-sizing: border-box; background: #F8F6F2; padding: clamp(16px, 4vw, 26px) clamp(18px, 4vw, 24px);"><dt style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531; margin-bottom: 6px;">Idioma de trabajo</dt><dd style="margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 22px; line-height: 1.25;">Inglés, alemán, español o húngaro</dd></div>
 </dl>
 </section>
@@ -92,23 +119,23 @@ h1,h2,.kc-balance{text-wrap:balance}
 <section style="background: #EFEBE4; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px;">
 <div style="flex: 1 1 440px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>A quién va dirigido</p>
-<blockquote style="margin: 0 0 28px; padding-left: 24px; border-left: 3px solid #A87C3D; font-family: 'Spectral', Georgia, serif; font-size: clamp(24px, 2.3vw, 30px); line-height: 1.35;">“Nuestros directivos conocen el negocio y hablan el idioma de trabajo. Bajo presión, les cuesta defender una posición, cuestionar una propuesta o persuadir a interlocutores internacionales”.</blockquote>
-<p style="margin: 0 0 14px; font-weight: 600;">Participantes habituales</p>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>A quién se dirige</p>
+<blockquote style="margin: 0 0 28px; padding-left: 24px; border-left: 3px solid #A87C3D; font-family: 'Spectral', Georgia, serif; font-size: clamp(24px, 2.3vw, 30px); line-height: 1.35;">«Nuestros directivos conocen el negocio y hablan el idioma de trabajo. Bajo presión les cuesta defender una posición, cuestionar una propuesta o persuadir a sus contrapartes internacionales».</blockquote>
+<p style="margin: 0 0 14px; font-weight: 600;">Perfiles habituales</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid #D6CFC3;">
-<li style="padding: 12px 0; border-bottom: 1px solid #D6CFC3;">Directores comerciales y responsables sénior de cuentas</li>
+<li style="padding: 12px 0; border-bottom: 1px solid #D6CFC3;">Directores comerciales y responsables de grandes cuentas</li>
 <li style="padding: 12px 0; border-bottom: 1px solid #D6CFC3;">Directores de país y responsables de desarrollo de negocio internacional</li>
-<li style="padding: 12px 0; border-bottom: 1px solid #D6CFC3;">Directivos técnicos cuyas funciones exigen capacidad de persuasión además de conocimientos especializados</li>
+<li style="padding: 12px 0; border-bottom: 1px solid #D6CFC3;">Directivos de áreas técnicas cuyo cargo exige tanto capacidad de persuasión como conocimiento especializado</li>
 </ul>
 </div>
 <div style="flex: 1 1 380px;">
-<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Cuándo contratan las empresas un intensivo</p>
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Cuándo lo contrata un equipo</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px;">
-<li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Un equipo asume la gestión de cuentas internacionales</li>
+<li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Un equipo asume cuentas internacionales</li>
 <li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Se acercan renovaciones de contratos o negociaciones con distribuidores</li>
 <li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">La empresa se expande a un nuevo país</li>
-<li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Los directivos pasan a ocupar puestos que exigen mayor capacidad de persuasión y de planteamiento de objeciones</li>
-<li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Las recomendaciones no consiguen prosperar ante la dirección internacional</li>
+<li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Varios directivos pasan a cargos donde necesitan persuadir y cuestionar propuestas con mayor frecuencia</li>
+<li style="padding: 18px 22px; background: #F8F6F2; border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0;">Las recomendaciones no consiguen el respaldo de la dirección internacional</li>
 </ul>
 </div>
 </div>
@@ -117,37 +144,61 @@ h1,h2,.kc-balance{text-wrap:balance}
 <section style="padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Los intensivos<span style="width: 42px; height: 1px; background: #A87C3D;"></span></p>
-<h2 style="margin: 0 0 48px; text-align: center; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -.02em;">Dos programas, <em style="color: #A87C3D;">un método</em></h2>
+<h2 style="margin: 0 0 48px; text-align: center; font-family: 'Spectral', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; letter-spacing: -.02em;">Dos programas, <em style="color: #A87C3D;">un mismo método</em></h2>
 <div style="display: flex; flex-wrap: wrap; gap: 24px;">
 <article style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; padding: clamp(26px, 6.5vw, 44px) clamp(20px, 5vw, 38px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">01 · Programa principal</span>
 <h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.12;">Negociación y persuasión</h3>
-<p style="margin: 0; color: #6E675D;">Para directivos que se preparan para conversaciones comerciales difíciles: renovaciones, negociaciones con distribuidores, cuentas internacionales e interlocutores que plantean objeciones.</p>
+<p style="margin: 0; color: #6E675D;">Para directivos que se preparan para conversaciones comerciales difíciles: renovaciones, negociaciones con distribuidores, grandes cuentas internacionales y contrapartes que plantean objeciones.</p>
 <div style="margin-top: auto; padding-top: 26px; border-top: 2px solid #A87C3D; display: flex; flex-direction: column; gap: 10px;">
-<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Cada participante se lleva</p>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Qué se lleva cada participante</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; font-family: 'Spectral', Georgia, serif; font-size: clamp(21px, 1.9vw, 25px); line-height: 1.25; color: #23201C;">
-<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Un documento de preparación para la negociación</span></li>
-<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Un mapa de argumentos y objeciones</span></li>
+<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Guía de preparación para una negociación</span></li>
+<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Mapa de argumentos y objeciones</span></li>
 <li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Respuestas ensayadas</span></li>
-<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0 0;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Prioridades de desarrollo personal</span></li>
+<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0 0;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Prioridades individuales de mejora</span></li>
 </ul>
 </div>
 </article>
 <article style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; padding: clamp(26px, 6.5vw, 44px) clamp(20px, 5vw, 38px); background-color: #F8F6F2; background-image: linear-gradient(100deg, rgba(46,26,29,.055) 0%, rgba(168,124,61,.05) 18%, transparent 52%); border: 1px solid #E4DFD6; border-left: 6px solid #A87C3D; border-radius: 0 4px 4px 0; box-shadow: 0 2px 10px rgba(60,45,25,.05);">
 <span style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">02</span>
 <h3 style="margin: 0; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.12;">Persuasión y retórica para directivos</h3>
-<p style="margin: 0; color: #6E675D;">Para líderes que necesitan defender una propuesta y someterla a escrutinio: presentaciones ante consejos de administración, comunicación directiva e influencia sobre grupos de interés.</p>
+<p style="margin: 0; color: #6E675D;">Para quienes necesitan defender una propuesta y responder al escrutinio: presentaciones ante el consejo, comunicación directiva e influencia ante interlocutores clave.</p>
 <div style="margin-top: auto; padding-top: 26px; border-top: 2px solid #A87C3D; display: flex; flex-direction: column; gap: 10px;">
-<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Cada participante se lleva</p>
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Qué se lleva cada participante</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; font-family: 'Spectral', Georgia, serif; font-size: clamp(21px, 1.9vw, 25px); line-height: 1.25; color: #23201C;">
 <li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Una presentación o recomendación reformulada</span></li>
-<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Una introducción y un argumento más sólidos</span></li>
-<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Respuestas ensayadas para preguntas difíciles</span></li>
-<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0 0;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Comentarios individuales</span></li>
+<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Una apertura y un argumento más sólidos</span></li>
+<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E4DFD6;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Respuestas ensayadas a preguntas difíciles</span></li>
+<li style="display: flex; align-items: flex-start; gap: 16px; padding: 13px 0 0;"><span aria-hidden="true" style="flex: 0 0 18px; height: 1px; margin-top: .62em; background: #A87C3D;"></span><span style="flex: 1 1 0; min-width: 0;">Observaciones individuales</span></li>
 </ul>
 </div>
 </article>
 </div>
+</div>
+</section>
+<!-- PRICES -->
+<section id="prices" style="padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 48px);">
+<div style="max-width: 1200px; margin: 0 auto;">
+<p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Tarifas</p>
+<h2 style="margin: 0 0 36px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Una tarifa diaria que incluye la preparación y el seguimiento</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Grupo de 3 a 5 directivos</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 44px; line-height: 1; color: #23201C;">3000 €</span><span style="font-size: 15px; color: #6E675D;">por día, más IVA</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Intensivo de dos días: 6000 €</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">600 € por directivo al día en un grupo de cinco</li></ul>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #F8F6F2; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Individual o en pareja</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 44px; line-height: 1; color: #23201C;">2000 €</span><span style="font-size: 15px; color: #6E675D;">por día, más IVA</span></p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #E4DFD6;"><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">El mismo precio para uno o dos directivos</li><li style="padding: 8px 0; border-top: 1px solid #E4DFD6;">Intensivo de dos días: 4000 €</li></ul>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 5vw, 32px) clamp(20px, 5vw, 30px); background: #EFEBE4; border: 1px solid #E4DFD6; border-top: 3px solid #A87C3D; border-radius: 4px;">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #8A6531;">Incluido en todos los intensivos</p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; color: #4A443C; border-bottom: 1px solid #D6CFC3;"><li style="padding: 8px 0; border-top: 1px solid #D6CFC3;">Una reunión inicial con tu organización</li><li style="padding: 8px 0; border-top: 1px solid #D6CFC3;">Una entrevista con cada participante</li><li style="padding: 8px 0; border-top: 1px solid #D6CFC3;">Simulaciones a partir de tus casos reales</li><li style="padding: 8px 0; border-top: 1px solid #D6CFC3;">Dos sesiones de seguimiento después del intensivo</li><li style="padding: 8px 0; border-top: 1px solid #D6CFC3;">Un plan de mejora para cada participante</li></ul>
+</div>
+</div>
+<p style="margin: 24px 0 0; font-size: 15px; line-height: 1.55; color: #4A443C; max-width: 80ch;">Tarifas para empresas, sin IVA. El viaje y el espacio se facturan aparte. Los intensivos se realizan en tus oficinas, en Valencia o en otra ciudad europea.</p>
 </div>
 </section>
 <!-- SKILLS + METHOD -->
@@ -156,12 +207,12 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div style="flex: 1 1 380px;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #B0A79B;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Qué practican los participantes</p>
 <h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Contenido, expresión y práctica</h2>
-<p style="margin: 0; color: #E3DDD3;">Los participantes trabajan sobre situaciones reales que afrontarán próximamente y sobre casos comparativos. Así pueden identificar los principios que sustentan una buena respuesta y aplicarlos en la siguiente negociación. Cada ejercicio termina con comentarios directos.</p>
+<p style="margin: 0; color: #E3DDD3;">Los participantes trabajan con situaciones que pronto tendrán que afrontar y con casos que ofrecen un contraste. Así identifican qué hace eficaz una respuesta y pueden aplicar esos principios en su próxima negociación. Cada ejercicio termina con observaciones directas.</p>
 </div>
 <ul style="flex: 1 1 440px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid rgba(241,237,230,.18);">
-<li style="display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(241,237,230,.18);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C89A5A; flex: 0 0 110px;">Contenido</span><span>Construir argumentos en torno a los intereses y preparar una posición</span></li>
-<li style="display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(241,237,230,.18);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C89A5A; flex: 0 0 110px;">Expresión</span><span>Plantear propuestas, responder a objeciones y mantener el registro adecuado en una segunda lengua</span></li>
-<li style="display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(241,237,230,.18);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C89A5A; flex: 0 0 110px;">Práctica</span><span>Repetir bajo presión: preguntas, concesiones condicionadas y desacuerdos sin perder autoridad</span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(241,237,230,.18);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C89A5A; flex: 0 0 110px;">Contenido</span><span>Estructurar un argumento a partir de los intereses y preparar una posición</span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(241,237,230,.18);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C89A5A; flex: 0 0 110px;">Expresión</span><span>Formular propuestas, responder a objeciones y mantener el registro adecuado en un segundo idioma</span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(241,237,230,.18);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C89A5A; flex: 0 0 110px;">Práctica</span><span>Repetir bajo presión: formular preguntas, plantear concesiones condicionadas y expresar desacuerdo sin perder autoridad</span></li>
 </ul>
 </div>
 </section>
@@ -169,13 +220,13 @@ h1,h2,.kc-balance{text-wrap:balance}
 <section style="padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Cómo se desarrolla un intensivo</p>
-<h2 style="margin: 0 0 40px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">De su situación a una respuesta ensayada</h2>
+<h2 style="margin: 0 0 40px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12;">De tu situación a una respuesta ensayada</h2>
 <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid #D6CFC3;">
-<li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Antes</span><span style="font-size: 16px; color: #4A443C;">Reunión informativa con la empresa, breve entrevista con cada participante, selección de situaciones reales y ejercicio de evaluación inicial.</span></li>
-<li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Día 1</span><span style="font-size: 16px; color: #4A443C;">Preparación, intereses y posiciones, construcción del argumento, preguntas y primeras simulaciones.</span></li>
-<li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Día 2</span><span style="font-size: 16px; color: #4A443C;">Objeciones, presión, concesiones condicionadas, intercambios difíciles y práctica repetida con comentarios.</span></li>
+<li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Antes</span><span style="font-size: 16px; color: #4A443C;">Reunión inicial con la organización, entrevista breve con cada participante, selección de casos reales y ejercicio de diagnóstico.</span></li>
+<li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Día 1</span><span style="font-size: 16px; color: #4A443C;">Preparación, intereses y posiciones, construcción del argumento, formulación de preguntas y primeras simulaciones.</span></li>
+<li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Día 2</span><span style="font-size: 16px; color: #4A443C;">Objeciones, presión, concesiones condicionadas, intercambios difíciles y práctica repetida con observaciones.</span></li>
 <li style="flex: 1 1 210px; padding: 28px 24px 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Día 3 <span style="font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #6E675D;">opcional</span></span><span style="font-size: 16px; color: #4A443C;">Simulaciones complejas, adaptación intercultural, coordinación del equipo y casos propios de los participantes.</span></li>
-<li style="flex: 1 1 210px; padding: 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Después</span><span style="font-size: 16px; color: #4A443C;">Dos sesiones de seguimiento programadas y un plan de desarrollo conciso para cada participante.</span></li>
+<li style="flex: 1 1 210px; padding: 28px 0; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #D6CFC3;"><span style="font-family: 'Spectral', Georgia, serif; font-size: 22px; color: #8A6531;">Después</span><span style="font-size: 16px; color: #4A443C;">Dos sesiones programadas para aplicar lo aprendido y un plan de mejora breve para cada participante.</span></li>
 </ol>
 </div>
 </section>
@@ -183,18 +234,18 @@ h1,h2,.kc-balance{text-wrap:balance}
 <section style="background: #EFEBE4; padding: clamp(64px, 8vw, 104px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center;">
 <figure style="flex: 0 1 430px; margin: 0;">
-<img alt="Dr. Dorian Kantor presentando en español desde un atril" decoding="async" loading="lazy" src="/assets/img/site/kantor-conference-lectern-bogota-2024.jpg" style="box-sizing: border-box; display: block; width: 100%; object-fit: cover; border-radius: 0 4px 4px 0; border-left: 6px solid #A87C3D; box-shadow: 0 14px 34px rgba(46,26,29,.12); aspect-ratio: 4 / 5;"/>
-<figcaption style="margin: 10px 0 0; font-size: 13px; line-height: 1.45; color: #6E675D;">El Dr. Dorian Kantor presentando en español en una conferencia. Bogotá, Colombia, 2024.</figcaption>
+<img alt="El Dr. Dorian Kantor interviene en español desde un atril" decoding="async" loading="lazy" src="../assets/img/site/kantor-conference-lectern-bogota-2024.jpg" style="box-sizing: border-box; display: block; width: 100%; object-fit: cover; border-radius: 0 4px 4px 0; border-left: 6px solid #A87C3D; box-shadow: 0 14px 34px rgba(46,26,29,.12); aspect-ratio: 4 / 5;"/>
+<figcaption style="margin: 10px 0 0; font-size: 13px; line-height: 1.45; color: #6E675D;">El Dr. Dorian Kantor presenta una ponencia en español. Bogotá, Colombia, 2024.</figcaption>
 </figure>
 <div style="flex: 1 1 440px;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #6E675D;"><span style="width: 42px; height: 1px; background: #A87C3D;"></span>Quién lo dirige</p>
 <h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">El Dr. Dorian Kantor dirige personalmente cada intensivo</h2>
-<p style="margin: 0 0 14px;">Los participantes trabajan con simulaciones realistas de sus próximas negociaciones y situaciones profesionales de alto nivel. Aprenden a estructurar y defender sus argumentos, responder eficazmente a preguntas difíciles, interpretar a sus interlocutores y adaptar su enfoque bajo presión. Cada ronda incluye comentarios directos sobre el contenido y la exposición, con mejoras prácticas que pueden aplicar de inmediato.</p>
-<p style="margin: 0 0 14px;">El Dr. Kantor diseña y dirige cada simulación a partir de su experiencia de asesoramiento a las Fuerzas Armadas de Estados Unidos y Colombia y de su trabajo con directivos, embajadores, jueces y organizaciones del sector privado. Sus 20 años de experiencia docente orientan los comentarios estructurados que reciben los participantes: qué ha funcionado, qué conviene cambiar y cómo mejorar antes de la siguiente ronda.</p>
-<p style="margin: 0 0 14px;">Su experiencia en negociación abarca proyectos del sector público y privado, cooperación educativa, promoción de iniciativas legislativas y gestión editorial y de grupos de interés.</p>
-<p style="margin: 0 0 24px; font-weight: 500;">Los intensivos se imparten en inglés, alemán, español y húngaro.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px;"><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Freie Universität Berlin</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Pontificia Universidad Javeriana</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Fuerzas Armadas de Estados Unidos</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Fuerzas Armadas de Colombia</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Fundaciones políticas europeas</li></ul>
-<a href="/es/about.html" style="display: inline-block; margin-top: 20px; font-weight: 500; color: #8A6531;">Leer su biografía →</a>
+<p style="margin: 0 0 14px;">Los participantes ensayan sus próximas negociaciones y situaciones profesionales decisivas en simulaciones realistas. Aprenden a estructurar y defender sus argumentos, responder a preguntas difíciles, interpretar las reacciones de sus contrapartes y ajustar su estrategia bajo presión. Cada ronda incluye observaciones directas sobre el contenido y la exposición, con mejoras que pueden aplicar de inmediato.</p>
+<p style="margin: 0 0 14px;">El Dr. Kantor diseña y dirige cada simulación a partir de su experiencia asesorando a las Fuerzas Armadas de Estados Unidos y de Colombia y de su trabajo con directivos, embajadores, jueces y organizaciones privadas. Sus 20 años de docencia orientan las observaciones que recibe cada participante: qué funcionó, qué cambiar y cómo mejorar antes de la siguiente ronda.</p>
+<p style="margin: 0 0 14px;">Su experiencia en negociación abarca proyectos de los sectores público y privado, cooperación educativa, incidencia legislativa, gestión editorial y relaciones con interlocutores clave.</p>
+<p style="margin: 0 0 24px; font-weight: 500;">Los intensivos se ofrecen en inglés, alemán, español y húngaro.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px;"><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Freie Universität Berlin</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Pontificia Universidad Javeriana</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">US Armed Forces</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Colombian Armed Forces</li><li style="padding: 6px 12px; background: #F8F6F2; border: 1px solid #E4DFD6; border-radius: 2px;">Fundaciones políticas europeas</li></ul>
+<a href="about.html" style="display: inline-block; margin-top: 20px; font-weight: 500; color: #8A6531;">Leer su biografía completa →</a>
 </div>
 </div>
 </section>
@@ -204,31 +255,31 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 72px;">
 <div style="flex: 1 1 300px;">
 <h2 style="margin: 0 0 16px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15;">Preguntas prácticas</h2>
-<p style="margin: 0 0 16px; color: #4A443C; max-width: 34ch;">Si tiene alguna pregunta específica sobre su equipo, una breve llamada es la forma más rápida de resolverla.</p>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="font-weight: 500;">Reservar una llamada inicial →</a>
+<p style="margin: 0 0 16px; color: #4A443C; max-width: 34ch;">Si tienes una pregunta específica sobre tu equipo, podemos resolverla en una breve llamada.</p>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="font-weight: 500;">Reservar una primera llamada →</a>
 </div>
 <dl style="flex: 1 1 560px; margin: 0; display: flex; flex-direction: column; border-top: 1px solid #E4DFD6;">
-<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Cuánto cuesta un intensivo?</dt><dd style="margin: 0; color: #4A443C;">Los honorarios dependen de la duración, el tamaño del grupo y la preparación necesaria. Después de una primera conversación, proponemos unos honorarios fijos que incluyen la preparación, la impartición y el seguimiento. Los desplazamientos y el espacio se presupuestan por separado.</dd></div>
-<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Dónde se imparte?</dt><dd style="margin: 0; color: #4A443C;">En sus oficinas o en Valencia, donde nos encargamos de organizar el espacio.</dd></div>
-<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿En qué idioma?</dt><dd style="margin: 0; color: #4A443C;">En inglés, alemán, español o húngaro. Antes de confirmar la reserva, verificamos que todos los participantes puedan trabajar plenamente en el idioma elegido.</dd></div>
-<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Puede inscribirse un solo directivo?</dt><dd style="margin: 0; color: #4A443C;">Sí. La preparación individual se contrata a través de <a href="/es/consulting.html">Consultoría de Comunicación</a>, en un formato adaptado a una sola persona: Does It Land? para una fecha decisiva o Making the Case para un programa de tres meses.</dd></div>
-<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Qué ocurre con nuestros casos reales?</dt><dd style="margin: 0; color: #4A443C;">Se mantienen confidenciales. Acordamos cómo se comparte y gestiona el material antes de que comience el intensivo.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Cuánto cuesta un intensivo?</dt><dd style="margin: 0; color: #4A443C;">3000 € al día para un grupo de tres a cinco directivos y 2000 € al día para uno o dos. La tarifa incluye la preparación, el intensivo y el seguimiento. El viaje y el espacio se facturan aparte. Los precios excluyen el IVA.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Dónde se realiza?</dt><dd style="margin: 0; color: #4A443C;">En tus oficinas o en un espacio que coordinamos en Valencia o en otra ciudad europea.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿En qué idioma?</dt><dd style="margin: 0; color: #4A443C;">Inglés, alemán, español o húngaro. Antes de reservar, confirmamos que todas las personas puedan participar plenamente en el idioma elegido.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Puede reservarlo un solo directivo?</dt><dd style="margin: 0; color: #4A443C;">Sí. Los intensivos individuales y en pareja cuestan 2000 € al día. Para una preparación de varias semanas, la <a href="communication-consulting.html">Consultoría de Comunicación</a> ofrece Does It Land? para una intervención decisiva y Making the Case como programa de tres meses. Por ahora, ambos se ofrecen solo en inglés.</dd></div>
+<div style="padding: 20px 0; border-bottom: 1px solid #E4DFD6;"><dt style="font-weight: 600; margin-bottom: 6px;">¿Qué pasa con nuestros casos reales?</dt><dd style="margin: 0; color: #4A443C;">Son confidenciales. Antes del intensivo acordamos cómo se comparte y se maneja el material.</dd></div>
 </dl>
 </div>
 </section><section id="intensive-enquiry" style="background: #2E1A1D; color: #F1EDE6; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px;">
 <div style="flex: 1 1 340px;">
 <p style="margin: 0 0 16px; display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #B0A79B;"><span style="width: 42px; height: 1px; background: #C89A5A;"></span>Contacto</p>
-<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Hablemos del intensivo de su equipo</h2>
-<p style="margin: 0 0 32px; color: #E3DDD3;">Indíquenos quiénes participarían y qué situaciones necesitan afrontar. Le propondremos el alcance, la estructura y unos honorarios fijos.</p>
+<h2 style="margin: 0 0 20px; font-family: 'Spectral', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 40px); line-height: 1.15; color: #F1EDE6;">Hablemos del intensivo para tu equipo</h2>
+<p style="margin: 0 0 32px; color: #E3DDD3;">Cuéntanos quién participaría y qué situaciones necesita afrontar. Te propondremos un alcance, una estructura y una tarifa fija.</p>
 <div style="display: flex; flex-direction: column; gap: 14px; font-size: 16px;">
 <a href="mailto:info@kantor-communication.com" style="color: #F1EDE6;"><span style="color: #B0A79B;">Correo electrónico</span> info@kantor-communication.com</a>
-<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="color: #C89A5A; font-weight: 500;">Reservar una llamada inicial →</a>
+<a href="https://calendar.app.google/ZxqL2TCsLFPHtP5V9" style="color: #C89A5A; font-weight: 500;">Reservar una primera llamada →</a>
 </div>
 </div>
 <form action="/es/thanks" data-netlify="true" method="POST" name="intensives-enquiry" netlify-honeypot="bot-field" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 18px; font-size: 15px;">
-<input name="subject" type="hidden" value="KC Executive Intensives enquiry (ES)"/>
-<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Deje este campo vacío<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
+<input name="subject" type="hidden" value="KC Executive Intensives enquiry"/>
+<p aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; margin: 0;"><label>Deja este campo vacío<input autocomplete="off" name="bot-field" tabindex="-1" type="text"/></label></p>
 <input name="practice" type="hidden" value="Executive Intensives"/>
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Nombre<input autocomplete="name" name="name" required="" type="text"/></label>
@@ -237,16 +288,16 @@ h1,h2,.kc-balance{text-wrap:balance}
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Organización<input autocomplete="organization" name="organization" type="text"/></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Participantes
-            <select name="group_size"><option>2</option><option>3</option><option selected="">4</option><option>5</option></select>
+            <select name="group_size"><option>1</option><option>2</option><option>3</option><option selected="">4</option><option>5</option></select>
 </label>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 18px;">
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Idioma de trabajo
-            <select name="working_language"><option>Inglés</option><option>Alemán</option><option>Español</option><option>Aún no lo sé</option></select>
+            <select name="working_language"><option>English</option><option>Alemán</option><option>Español</option><option>Húngaro</option><option>Aún no lo sé</option></select>
 </label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Fechas preferidas (opcional)<input name="dates" type="text"/></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">Fechas de preferencia (opcional)<input name="dates" type="text"/></label>
 </div>
-<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">¿Qué situaciones necesita afrontar el equipo?<textarea name="situation"></textarea></label>
+<label style="display: flex; flex-direction: column; gap: 6px; color: #E3DDD3;">¿Qué necesita afrontar el equipo?<textarea name="situation"></textarea></label>
 <button style="flex: 0 0 auto; width: 100%; max-width: 280px; min-height: 48px; padding: 14px 28px; background: #F1EDE6; color: #2E1A1D; border: 1.5px solid #F1EDE6; border-radius: 1px; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; cursor: pointer;" type="submit">Enviar consulta</button>
 </form>
 </div>
@@ -254,14 +305,14 @@ h1,h2,.kc-balance{text-wrap:balance}
 <!-- FOOTER -->
 <footer style="background: #2E1A1D; color: #F1EDE6; padding: 48px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid rgba(241,237,230,.10);">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 14px; color: #B0A79B;">
-<div style="width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 20px; padding: 0 0 26px; margin: 0 0 14px; border-bottom: 1px solid rgba(241,237,230,.10);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C89A5A;">Trabaje con nosotros</span><span style="font-size: 15px; color: #E3DDD3;">Incorporamos formadores de idiomas y especialistas en comunicación con nivel nativo o bilingüe.</span><a href="/es/jobs.html" style="font-size: 15px; font-weight: 500; color: #C89A5A;">Ver puestos vacantes →</a></div>
-<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="/assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
-<span style="color: #E3DDD3;">Con sede en España y alcance global.</span>
+<div style="width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 20px; padding: 0 0 26px; margin: 0 0 14px; border-bottom: 1px solid rgba(241,237,230,.10);"><span style="font-size: 12px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #C89A5A;">Trabaja con nosotros</span><span style="font-size: 15px; color: #E3DDD3;">Buscamos docentes de idiomas y especialistas en comunicación con dominio nativo o bilingüe.</span><a href="jobs.html" style="font-size: 15px; font-weight: 500; color: #C89A5A;">Trabaja con nosotros →</a></div>
+<span style="display: inline-flex; align-items: center; gap: 10px; color: #F1EDE6; font-family: 'Spectral', Georgia, serif; font-size: 18px;"><img alt="" decoding="async" loading="lazy" src="../assets/img/kc-on-dark.png" style="width: 30px; height: 30px;"/><span><b style="font-weight: 600;">Kantor</b> Communication</span></span>
+<span style="color: #E3DDD3;">Con sede en España y alcance internacional.</span>
 <span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px;"><a href="mailto:info@kantor-communication.com" style="color: #B0A79B;">info@kantor-communication.com</a><a href="tel:+34711005345" style="color: #B0A79B;">España +34 711 005 345</a><a href="tel:+12025006818" style="color: #B0A79B;">EE. UU. +1 202 500 6818</a></span>
-<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="/faq.html" style="color: #B0A79B;">Preguntas frecuentes</a><a href="/es/jobs.html" style="color: #B0A79B;">Trabaje con nosotros</a><a href="/impressum.html" style="color: #B0A79B;">Aviso legal</a><a href="/datenschutz.html" style="color: #B0A79B;">Política de privacidad</a></span>
+<span style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;"><a href="faq.html" style="color: #B0A79B;">Preguntas frecuentes</a><a href="jobs.html" style="color: #B0A79B;">Trabaja con nosotros</a><a href="impressum.html" style="color: #B0A79B;">Aviso legal</a><a href="datenschutz.html" style="color: #B0A79B;">Política de privacidad</a></span>
 </div>
 </footer>
 </div>
-<script defer="" src="/assets/js/kc-2026.js"></script>
+<script defer="" src="../assets/js/kc-2026.js"></script>
 </body>
 </html>

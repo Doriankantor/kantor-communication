@@ -54,38 +54,6 @@
   to = "/faq.html"
   status = 302
   force = true
-# Spanish (November 2026): the redesigned pages are live under /es/. The FAQ and the
-# legal pages are not translated yet, so their old Spanish copies lead to English.
-[[redirects]]
-  from = "/es/faq.html"
-  to = "/faq.html"
-  status = 302
-  force = true
-[[redirects]]
-  from = "/es/faq"
-  to = "/faq.html"
-  status = 302
-  force = true
-[[redirects]]
-  from = "/es/impressum.html"
-  to = "/impressum.html"
-  status = 302
-  force = true
-[[redirects]]
-  from = "/es/impressum"
-  to = "/impressum.html"
-  status = 302
-  force = true
-[[redirects]]
-  from = "/es/datenschutz.html"
-  to = "/datenschutz.html"
-  status = 302
-  force = true
-[[redirects]]
-  from = "/es/datenschutz"
-  to = "/datenschutz.html"
-  status = 302
-  force = true
 [[redirects]]
   from = "/hu/faq.html"
   to = "/faq.html"
@@ -174,26 +142,6 @@
   status = 301
   force = true
 [[redirects]]
-  from = "/es/impressum.html"
-  to = "/impressum.html"
-  status = 301
-  force = true
-[[redirects]]
-  from = "/es/impressum"
-  to = "/impressum.html"
-  status = 301
-  force = true
-[[redirects]]
-  from = "/es/datenschutz.html"
-  to = "/datenschutz.html"
-  status = 301
-  force = true
-[[redirects]]
-  from = "/es/datenschutz"
-  to = "/datenschutz.html"
-  status = 301
-  force = true
-[[redirects]]
   from = "/hu/impressum.html"
   to = "/impressum.html"
   status = 301
@@ -211,5 +159,48 @@
 [[redirects]]
   from = "/hu/datenschutz"
   to = "/datenschutz.html"
+  status = 301
+  force = true
+
+# Spanish (December 2026): the new structure is translated and live under /es/.
+# The previous Spanish addresses lead to the new Spanish pages.
+[[redirects]]
+  from = "/es/consulting.html"
+  to = "/es/communication-consulting.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/consulting"
+  to = "/es/communication-consulting.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/education.html"
+  to = "/es/language-institute.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/education"
+  to = "/es/language-institute.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/marketing.html"
+  to = "/es/brand-marketing.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/marketing"
+  to = "/es/brand-marketing.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/language-immersion.html"
+  to = "/es/language-intensives.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/language-immersion"
+  to = "/es/language-intensives.html"
   status = 301
   force = true

@@ -47,6 +47,7 @@ img{max-width:100%}
 .kc-nav > a.kc-tab br{display:none}
 .kc-nav > a.kc-book{margin-top:18px;text-align:center;padding:14px 16px !important}
 .kc-nav .kc-lang{margin:14px 0 0 !important;align-self:flex-start}
+.kc-nav .kc-langmenu ul{left:0;right:auto}
 }
 
 /* German: long compound words break with hyphens on narrow screens */
